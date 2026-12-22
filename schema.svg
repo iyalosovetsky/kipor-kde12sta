@@ -585,7 +585,7 @@
 <text x="1082" y="1338" text-anchor="middle" font-size="12" fill="#333" font-weight="bold" transform="rotate(-90 1082 1338)">тиск масла</text>
 <text x="1108" y="1190" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >Brown 20#</text>
 <text x="700" y="1414" text-anchor="middle" font-size="12" fill="#555" font-weight="normal" >корпус (Yellow green 18#)</text>
-<text x="1380" y="905" text-anchor="middle" font-size="16" fill="#fff" font-weight="bold" transform="rotate(-90 1380 905)">ЦИФРОВИЙ МОДУЛЬ ПАНЕЛІ · Digital module PLY-MB-ATS-C</text>
+<text x="1380" y="905" text-anchor="middle" font-size="16" fill="#fff" font-weight="bold" transform="rotate(-90 1380 905)">ЦИФРОВИЙ МОДУЛЬ · PLY-MB-ATS-C, у нас KI-MB(ATS)-C2</text>
 <text x="1198" y="525" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >напруга L</text>
 <text x="1320" y="525" text-anchor="start" font-size="11" fill="#39d98a" font-weight="bold" >вхід</text>
 <text x="1198" y="565" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >напруга N</text>
@@ -630,7 +630,7 @@
 <text x="1412" y="884" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >до блока АВР — смуга внизу</text>
 <text x="1496" y="1120" text-anchor="middle" font-size="15" fill="#fff" font-weight="bold" transform="rotate(-90 1496 1120)">ДИСПЛЕЙ · PLY-MB-D</text>
 <text x="40" y="1446" text-anchor="start" font-size="16" fill="#111" font-weight="bold" >Що тут звідки</text>
-<text x="54" y="1472" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >• основа — KDE11000E/EA single phase: та сама родина панелі PLY-MB-ATS (у нас KI-MB(ATS)), ключ OFF / ON / START, окремий блок АВР (у нас KI-MB-ATS-S…);</text>
+<text x="54" y="1472" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >• основа — KDE11000E/EA single phase: та сама родина панелі (у нас модуль KI-MB(ATS)-C2 і дисплей KI-MB(ATS)-D2-1), ключ OFF / ON / START, блок АВР;</text>
 <text x="54" y="1494" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >• з KDE12E лишились вузли, яких на KDE11000E немає: свічки підігріву, датчик температури води, паливний електромагніт із двома обмотками;</text>
 <text x="54" y="1516" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >• нумерація контактів ключа й кольори дротів у нашому генераторі на місці не звірені.</text>
 <text x="40" y="1542" text-anchor="start" font-size="13" fill="#666" font-weight="normal" >Напрямок виводів модуля: зелений трикутник усередину — вхід, помаранчевий назовні — вихід (за підписами оригіналу: output / input / sample).</text>

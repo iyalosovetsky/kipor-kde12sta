@@ -328,7 +328,7 @@ text(700, YG + 24, "корпус (Yellow green 18#)", 12, "middle", "#555")
 
 # --- контролер
 block(KX, 470, 220, 870, "#16335f", "#0a1c38", 12)
-vtext(1380, 905, "ЦИФРОВИЙ МОДУЛЬ ПАНЕЛІ · Digital module PLY-MB-ATS-C", 16, "#fff", "bold")
+vtext(1380, 905, "ЦИФРОВИЙ МОДУЛЬ · PLY-MB-ATS-C, у нас KI-MB(ATS)-C2", 16, "#fff", "bold")
 IN_C, OUT_C = "#39d98a", "#ff9f43"
 
 
@@ -377,7 +377,7 @@ lay_wire.append(f'<path d="M {RX} 1180 H 1440" stroke="#222" stroke-width="16"/>
 # --- примітки під схемою
 NY = 1446
 text(40, NY, "Що тут звідки", 16, weight="bold")
-notes = ["основа — KDE11000E/EA single phase: та сама родина панелі PLY-MB-ATS (у нас KI-MB(ATS)), ключ OFF / ON / START, окремий блок АВР (у нас KI-MB-ATS-S…);",
+notes = ["основа — KDE11000E/EA single phase: та сама родина панелі (у нас модуль KI-MB(ATS)-C2 і дисплей KI-MB(ATS)-D2-1), ключ OFF / ON / START, блок АВР;",
          "з KDE12E лишились вузли, яких на KDE11000E немає: свічки підігріву, датчик температури води, паливний електромагніт із двома обмотками;",
          "нумерація контактів ключа й кольори дротів у нашому генераторі на місці не звірені."]
 for i, s_ in enumerate(notes):
