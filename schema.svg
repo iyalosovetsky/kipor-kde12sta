@@ -1,0 +1,591 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2500 1570" width="2500" height="1570" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<path d="M 360 180 L 980 180" fill="none" stroke="#222" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 360 180 L 980 180" fill="none" stroke="#d62f2f" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1040 180 L 1505 180" fill="none" stroke="#222" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1040 180 L 1505 180" fill="none" stroke="#d62f2f" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 360 290 L 1505 290" fill="none" stroke="#222" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 360 290 L 1505 290" fill="none" stroke="#3a3a3a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 60 380 L 1505 380" fill="none" stroke="#222" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 60 380 L 1505 380" fill="none" stroke="#2e9e4f" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 60 380 L 1505 380" fill="none" stroke="#f4d21f" stroke-width="8" stroke-linejoin="round" stroke-dasharray="9 11"/>
+<path d="M 60 380 L 60 1390" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 60 380 L 60 1390" fill="none" stroke="#2e9e4f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 60 380 L 60 1390" fill="none" stroke="#f4d21f" stroke-width="5" stroke-linejoin="round" stroke-dasharray="9 11"/>
+<path d="M 700 184 L 700 650 L 1180 650" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 700 184 L 700 650 L 1180 650" fill="none" stroke="#d62f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 760 184 L 760 610 L 1180 610" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 760 184 L 760 610 L 1180 610" fill="none" stroke="#4a5560" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 900 180 L 900 520 L 1180 520" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 900 180 L 900 520 L 1180 520" fill="none" stroke="#d62f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 840 290 L 840 560 L 1180 560" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 840 290 L 840 560 L 1180 560" fill="none" stroke="#3a3a3a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1170 180 L 1170 207" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1170 180 L 1170 207" fill="none" stroke="#d62f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1170 263 L 1170 290" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1170 263 L 1170 290" fill="none" stroke="#3a3a3a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1250 263 L 1250 380" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1250 263 L 1250 380" fill="none" stroke="#2e9e4f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1250 263 L 1250 380" fill="none" stroke="#f4d21f" stroke-width="4" stroke-linejoin="round" stroke-dasharray="9 11"/>
+<path d="M 105 345 L 105 700 L 1010 700" fill="none" stroke="#222" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 105 345 L 105 700 L 1010 700" fill="none" stroke="#2456c8" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 145 345 L 145 380" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 145 345 L 145 380" fill="none" stroke="#2e9e4f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 145 345 L 145 380" fill="none" stroke="#f4d21f" stroke-width="4" stroke-linejoin="round" stroke-dasharray="9 11"/>
+<path d="M 250 380 L 250 700" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 250 380 L 250 700" fill="none" stroke="#4a5560" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 400 380 L 400 700" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 400 380 L 400 700" fill="none" stroke="#4a5560" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 400 510 L 462 510 L 462 640 L 400 640" fill="none" stroke="#222" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 400 510 L 462 510 L 462 640 L 400 640" fill="none" stroke="#4a5560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 610 380 L 610 470" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 610 380 L 610 470" fill="none" stroke="#4a5560" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 640 580 L 640 700" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 640 580 L 640 700" fill="none" stroke="#2456c8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1070 700 L 1180 700" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1070 700 L 1180 700" fill="none" stroke="#1e8a4c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 150 780 L 330 780" fill="none" stroke="#222" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 150 780 L 330 780" fill="none" stroke="#d62f2f" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 330 780 L 330 1060 L 855 1060" fill="none" stroke="#222" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 330 780 L 330 1060 L 855 1060" fill="none" stroke="#d62f2f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 330 780 L 365 780" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 330 780 L 365 780" fill="none" stroke="#d62f2f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 435 780 L 700 780" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 435 780 L 700 780" fill="none" stroke="#8b4a2b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 770 780 L 1180 780" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 770 780 L 1180 780" fill="none" stroke="#9a9a9a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 330 840 L 365 840" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 330 840 L 365 840" fill="none" stroke="#d62f2f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 435 840 L 1180 840" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 435 840 L 1180 840" fill="none" stroke="#d62f2f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 150 780 L 150 1090" fill="none" stroke="#222" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 150 780 L 150 1090" fill="none" stroke="#d62f2f" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 150 1132 L 150 1215" fill="none" stroke="#222" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 150 1132 L 150 1215" fill="none" stroke="#d62f2f" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 150 1315 L 150 1390" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 150 1315 L 150 1390" fill="none" stroke="#2e9e4f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 150 1315 L 150 1390" fill="none" stroke="#f4d21f" stroke-width="5" stroke-linejoin="round" stroke-dasharray="9 11"/>
+<path d="M 1180 900 L 235 900 L 235 1082" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1180 900 L 235 900 L 235 1082" fill="none" stroke="#1e8a4c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 235 1133 L 235 1390" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 235 1133 L 235 1390" fill="none" stroke="#2e9e4f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 235 1133 L 235 1390" fill="none" stroke="#f4d21f" stroke-width="4" stroke-linejoin="round" stroke-dasharray="9 11"/>
+<path d="M 350 1210 L 440 1210" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 350 1210 L 440 1210" fill="none" stroke="#4a5560" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 350 1295 L 440 1295" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 350 1295 L 440 1295" fill="none" stroke="#4a5560" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1180 1000 L 400 1000 L 400 1210" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1180 1000 L 400 1000 L 400 1210" fill="none" stroke="#f08a24" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1180 950 L 372 950 L 372 1295" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1180 950 L 372 950 L 372 1295" fill="none" stroke="#4a5560" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 470 1060 L 470 1185" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 470 1060 L 470 1185" fill="none" stroke="#d62f2f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 470 1325 L 470 1390" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 470 1325 L 470 1390" fill="none" stroke="#2e9e4f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 470 1325 L 470 1390" fill="none" stroke="#f4d21f" stroke-width="5" stroke-linejoin="round" stroke-dasharray="9 11"/>
+<path d="M 640 1060 L 640 1200" fill="none" stroke="#222" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 640 1060 L 640 1200" fill="none" stroke="#d62f2f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 640 1268 L 640 1390" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 640 1268 L 640 1390" fill="none" stroke="#2e9e4f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 640 1268 L 640 1390" fill="none" stroke="#f4d21f" stroke-width="5" stroke-linejoin="round" stroke-dasharray="9 11"/>
+<path d="M 770 1060 L 770 1195" fill="none" stroke="#222" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 770 1060 L 770 1195" fill="none" stroke="#d62f2f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 770 1305 L 770 1390" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 770 1305 L 770 1390" fill="none" stroke="#2e9e4f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 770 1305 L 770 1390" fill="none" stroke="#f4d21f" stroke-width="5" stroke-linejoin="round" stroke-dasharray="9 11"/>
+<path d="M 855 1130 L 855 1200" fill="none" stroke="#222" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 855 1130 L 855 1200" fill="none" stroke="#f4f4f4" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 855 1130 L 580 1130 L 580 580" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 855 1130 L 580 1130 L 580 580" fill="none" stroke="#f4f4f4" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 855 1244 L 855 1390" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 855 1244 L 855 1390" fill="none" stroke="#2e9e4f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 855 1244 L 855 1390" fill="none" stroke="#f4d21f" stroke-width="4" stroke-linejoin="round" stroke-dasharray="9 11"/>
+<path d="M 1180 1070 L 950 1070 L 950 1185" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1180 1070 L 950 1070 L 950 1185" fill="none" stroke="#f4d21f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 950 1239 L 950 1390" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 950 1239 L 950 1390" fill="none" stroke="#2e9e4f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 950 1239 L 950 1390" fill="none" stroke="#f4d21f" stroke-width="4" stroke-linejoin="round" stroke-dasharray="9 11"/>
+<path d="M 1180 1140 L 1030 1140 L 1030 1235" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1180 1140 L 1030 1140 L 1030 1235" fill="none" stroke="#f4f4f4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1030 1280 L 1030 1390" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1030 1280 L 1030 1390" fill="none" stroke="#2e9e4f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1030 1280 L 1030 1390" fill="none" stroke="#f4d21f" stroke-width="4" stroke-linejoin="round" stroke-dasharray="9 11"/>
+<path d="M 1180 1200 L 1100 1200 L 1100 1245" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1180 1200 L 1100 1200 L 1100 1245" fill="none" stroke="#8b4a2b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1100 1290 L 1100 1390" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1100 1290 L 1100 1390" fill="none" stroke="#2e9e4f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1100 1290 L 1100 1390" fill="none" stroke="#f4d21f" stroke-width="4" stroke-linejoin="round" stroke-dasharray="9 11"/>
+<path d="M 60 1390 L 1150 1390 L 1150 1300 L 1180 1300" fill="none" stroke="#222" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 60 1390 L 1150 1390 L 1150 1300 L 1180 1300" fill="none" stroke="#2e9e4f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 60 1390 L 1150 1390 L 1150 1300 L 1180 1300" fill="none" stroke="#f4d21f" stroke-width="6" stroke-linejoin="round" stroke-dasharray="9 11"/>
+<path d="M 1400 540 L 1545 540 L 1545 860 L 1400 860" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1400 540 L 1545 540 L 1545 860 L 1400 860" fill="none" stroke="#9a9a9a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1400 640 L 1495 640 L 1495 800 L 1400 800" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1400 640 L 1495 640 L 1495 800 L 1400 800" fill="none" stroke="#9a9a9a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1440 540 L 1440 640" fill="none" stroke="#222" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1440 540 L 1440 640" fill="none" stroke="#4a5560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1495 540 L 1495 640" fill="none" stroke="#222" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1495 540 L 1495 640" fill="none" stroke="#4a5560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1400 1180 H 1440" stroke="#222" stroke-width="16"/>
+<path d="M 1690 620 L 1890 620" fill="none" stroke="#222" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1690 620 L 1890 620" fill="none" stroke="#d62f2f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1690 676 L 1890 676" fill="none" stroke="#222" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1690 676 L 1890 676" fill="none" stroke="#2e9e4f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1690 676 L 1890 676" fill="none" stroke="#f4d21f" stroke-width="7" stroke-linejoin="round" stroke-dasharray="9 11"/>
+<path d="M 1890 676 L 2050 676" fill="none" stroke="#222" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1890 676 L 2050 676" fill="none" stroke="#2e9e4f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1890 676 L 2050 676" fill="none" stroke="#f4d21f" stroke-width="7" stroke-linejoin="round" stroke-dasharray="9 11"/>
+<path d="M 1690 732 L 1890 732" fill="none" stroke="#222" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1690 732 L 1890 732" fill="none" stroke="#1e8a4c" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1890 732 H 2050" stroke="#222" stroke-width="4"/>
+<path d="M 1690 788 L 1890 788" fill="none" stroke="#222" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1690 788 L 1890 788" fill="none" stroke="#f4d21f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1890 788 H 2050" stroke="#222" stroke-width="4"/>
+<path d="M 1690 844 L 1890 844" fill="none" stroke="#222" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1690 844 L 1890 844" fill="none" stroke="#2456c8" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1890 844 H 1928 M 1962 844 H 2050" stroke="#222" stroke-width="4"/>
+<path d="M 1690 900 L 1890 900" fill="none" stroke="#222" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1690 900 L 1890 900" fill="none" stroke="#f4f4f4" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1890 900 H 2050" stroke="#222" stroke-width="4"/>
+<path d="M 1690 956 L 1890 956" fill="none" stroke="#222" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1690 956 L 1890 956" fill="none" stroke="#3a3a3a" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1890 956 H 2050" stroke="#222" stroke-width="4"/>
+<path d="M 1690 1012 L 1890 1012" fill="none" stroke="#222" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1690 1012 L 1890 1012" fill="none" stroke="#9a9a9a" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1890 1012 H 2050" stroke="#222" stroke-width="4"/>
+<path d="M 1690 1068 L 1890 1068" fill="none" stroke="#222" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1690 1068 L 1890 1068" fill="none" stroke="#8b4a2b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1890 1068 H 2050" stroke="#222" stroke-width="4"/>
+<path d="M 1690 1124 L 1890 1124" fill="none" stroke="#222" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1690 1124 L 1890 1124" fill="none" stroke="#f29bbd" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1890 1124 H 2050" stroke="#222" stroke-width="4"/>
+<path d="M 1690 1180 L 1890 1180" fill="none" stroke="#222" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1690 1180 L 1890 1180" fill="none" stroke="#f08a24" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1890 1180 H 2050" stroke="#222" stroke-width="4"/>
+<path d="M 1690 1236 H 1890" stroke="#aaa" stroke-width="3" stroke-dasharray="6 6"/>
+<path d="M 2050 676 V 1220" stroke="#222" stroke-width="5" stroke-linecap="round"/>
+<rect x="60" y="110" width="300" height="235" rx="10" fill="#1c4fa0" stroke="#0d2c5e" stroke-width="2"/>
+<rect x="85" y="170" width="80" height="150" rx="6" fill="#e9eef8" stroke="#0d2c5e" stroke-width="2"/>
+<path d="M 700 180 a 15 17 0 0 1 30 0 a 15 17 0 0 1 30 0" fill="none" stroke="#222" stroke-width="4"/>
+<circle cx="900" cy="180" r="7" fill="#222"/>
+<circle cx="840" cy="290" r="7" fill="#222"/>
+<rect x="980" y="171" width="60" height="18" fill="#fff"/>
+<path d="M 980 180 L 1037 163" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<circle cx="980" cy="180" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/><circle cx="1040" cy="180" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="1130" y="207" width="160" height="56" rx="8" fill="#444" stroke="#111" stroke-width="2"/>
+<circle cx="1170" cy="180" r="7" fill="#222"/>
+<circle cx="1170" cy="290" r="7" fill="#222"/>
+<circle cx="1250" cy="380" r="7" fill="#222"/>
+<circle cx="1515" cy="180" r="13" fill="#e7c65a" stroke="#7a6212" stroke-width="2"/><circle cx="1515" cy="180" r="5" fill="#555"/>
+<circle cx="1515" cy="290" r="13" fill="#e7c65a" stroke="#7a6212" stroke-width="2"/><circle cx="1515" cy="290" r="5" fill="#555"/>
+<circle cx="1515" cy="380" r="13" fill="#e7c65a" stroke="#7a6212" stroke-width="2"/><circle cx="1515" cy="380" r="5" fill="#555"/>
+<circle cx="145" cy="380" r="7" fill="#222"/>
+<circle cx="250" cy="380" r="7" fill="#222"/>
+<circle cx="250" cy="700" r="7" fill="#222"/>
+<rect x="225.0" y="512.0" width="50" height="56" fill="#fff" stroke="#222" stroke-width="3"/>
+<path d="M 225.0 568.0 L 275.0 512.0" stroke="#222" stroke-width="2"/>
+<circle cx="400" cy="380" r="7" fill="#222"/>
+<circle cx="400" cy="700" r="7" fill="#222"/>
+<rect x="391" y="430" width="18" height="50" fill="#fff"/>
+<path d="M 400 480 L 383 433" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<circle cx="400" cy="430" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/><circle cx="400" cy="480" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="400" cy="510" r="5" fill="#222"/>
+<circle cx="400" cy="640" r="5" fill="#222"/>
+<rect x="378.0" y="550.0" width="44" height="50" fill="#fff" stroke="#222" stroke-width="3"/>
+<path d="M 378.0 600.0 L 422.0 550.0" stroke="#222" stroke-width="2"/>
+<path d="M 448 588 h 28 l -14 -24 z" fill="#222"/><path d="M 448 562 h 28" stroke="#222" stroke-width="3"/>
+<circle cx="610" cy="380" r="7" fill="#222"/>
+<circle cx="640" cy="700" r="7" fill="#222"/>
+<rect x="545" y="470" width="130" height="110" rx="10" fill="#b3541e" stroke="#5e2a0c" stroke-width="2"/>
+<rect x="1010" y="691" width="60" height="18" fill="#fff"/>
+<path d="M 1010 700 L 1067 700" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1010" cy="700" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/><circle cx="1070" cy="700" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="330" cy="780" r="7" fill="#222"/>
+<circle cx="330" cy="840" r="7" fill="#222"/>
+<rect x="365.0" y="769.0" width="70" height="22" rx="5" fill="#e9e9e9" stroke="#222" stroke-width="2.5"/>
+<rect x="700" y="771" width="70" height="18" fill="#fff"/>
+<path d="M 700 780 L 767 763" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<circle cx="700" cy="780" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/><circle cx="770" cy="780" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="365.0" y="829.0" width="70" height="22" rx="5" fill="#e9e9e9" stroke="#222" stroke-width="2.5"/>
+<rect x="139.0" y="860.0" width="22" height="60" rx="5" fill="#e9e9e9" stroke="#222" stroke-width="2.5"/>
+<rect x="100" y="1068" width="180" height="84" rx="8" fill="none" stroke="#666" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="141" y="1090" width="18" height="42" fill="#fff"/>
+<path d="M 150 1132 L 133 1093" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<circle cx="150" cy="1090" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/><circle cx="150" cy="1132" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="105" y="1215" width="90" height="100" rx="10" fill="#7a1f6b" stroke="#3d0f36" stroke-width="2"/>
+<rect x="215.0" y="1087.0" width="40" height="46" fill="#fff" stroke="#222" stroke-width="3"/>
+<path d="M 215.0 1133.0 L 255.0 1087.0" stroke="#222" stroke-width="2"/>
+<rect x="250" y="1180" width="100" height="140" rx="10" fill="#1c4fa0" stroke="#0d2c5e" stroke-width="2"/>
+<circle cx="400" cy="1210" r="6" fill="#222"/>
+<circle cx="372" cy="1295" r="6" fill="#222"/>
+<rect x="440" y="1185" width="60" height="140" rx="10" fill="#2c6e49" stroke="#143824" stroke-width="2"/>
+<circle cx="470" cy="1060" r="7" fill="#222"/>
+<rect x="459.0" y="1065.0" width="22" height="60" rx="5" fill="#e9e9e9" stroke="#222" stroke-width="2.5"/>
+<rect x="461" y="1132" width="18" height="40" fill="#fff"/>
+<path d="M 470 1172 L 453 1135" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<circle cx="470" cy="1132" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/><circle cx="470" cy="1172" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="640" cy="1060" r="7" fill="#222"/>
+<path d="M 610 1200 h 60 M 624 1216 h 32 M 610 1250 h 60 M 624 1266 h 32" stroke="#222" stroke-width="5" stroke-linecap="round"/>
+<rect x="715" y="1165" width="190" height="180" rx="8" fill="none" stroke="#666" stroke-width="2" stroke-dasharray="8 6"/>
+<circle cx="770" cy="1060" r="7" fill="#222"/>
+<rect x="761" y="1195" width="18" height="40" fill="#fff"/>
+<path d="M 770 1235 L 753 1198" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<circle cx="770" cy="1195" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/><circle cx="770" cy="1235" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<path d="M 770 1235 v 14" stroke="#222" stroke-width="4"/><circle cx="770" cy="1277" r="28" fill="#fff" stroke="#222" stroke-width="3"/>
+<rect x="846" y="1075" width="18" height="40" fill="#fff"/>
+<path d="M 855 1115 L 838 1078" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<circle cx="855" cy="1075" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/><circle cx="855" cy="1115" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="855" cy="1130" r="7" fill="#222"/>
+<rect x="835.0" y="1200.0" width="40" height="44" fill="#fff" stroke="#222" stroke-width="3"/>
+<path d="M 835.0 1244.0 L 875.0 1200.0" stroke="#222" stroke-width="2"/>
+<path d="M 835 1222 H 790" stroke="#555" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="927.0" y="1187.0" width="46" height="52" fill="#fff" stroke="#222" stroke-width="3"/>
+<path d="M 927.0 1239.0 L 973.0 1187.0" stroke="#222" stroke-width="2"/>
+<rect x="1021" y="1235" width="18" height="45" fill="#fff"/>
+<path d="M 1030 1280 L 1013 1238" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1030" cy="1235" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/><circle cx="1030" cy="1280" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="1091" y="1245" width="18" height="45" fill="#fff"/>
+<path d="M 1100 1290 L 1100 1248" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1100" cy="1245" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/><circle cx="1100" cy="1290" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="150" cy="1390" r="7" fill="#222"/>
+<circle cx="235" cy="1390" r="7" fill="#222"/>
+<circle cx="470" cy="1390" r="7" fill="#222"/>
+<circle cx="640" cy="1390" r="7" fill="#222"/>
+<circle cx="770" cy="1390" r="7" fill="#222"/>
+<circle cx="855" cy="1390" r="7" fill="#222"/>
+<circle cx="950" cy="1390" r="7" fill="#222"/>
+<circle cx="1030" cy="1390" r="7" fill="#222"/>
+<circle cx="1100" cy="1390" r="7" fill="#222"/>
+<path d="M 60 1390 v 14 M 40 1404 h 40 M 47 1412 h 26 M 54 1420 h 12" stroke="#222" stroke-width="4" fill="none" stroke-linecap="round"/>
+<rect x="1180" y="470" width="220" height="870" rx="12" fill="#16335f" stroke="#0a1c38" stroke-width="2"/>
+<circle cx="1180" cy="520" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
+<circle cx="1180" cy="560" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
+<circle cx="1180" cy="610" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
+<circle cx="1180" cy="650" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
+<circle cx="1180" cy="700" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
+<circle cx="1180" cy="780" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
+<circle cx="1180" cy="840" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
+<circle cx="1180" cy="900" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
+<circle cx="1180" cy="950" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
+<circle cx="1180" cy="1000" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
+<circle cx="1180" cy="1070" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
+<circle cx="1180" cy="1140" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
+<circle cx="1180" cy="1200" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
+<circle cx="1180" cy="1300" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
+<rect x="1431" y="565" width="18" height="50" fill="#fff"/>
+<path d="M 1440 615 L 1423 568" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1440" cy="565" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/><circle cx="1440" cy="615" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="1486" y="565" width="18" height="50" fill="#fff"/>
+<path d="M 1495 615 L 1478 568" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1495" cy="565" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/><circle cx="1495" cy="615" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="1440" cy="540" r="5" fill="#222"/>
+<circle cx="1495" cy="540" r="5" fill="#222"/>
+<circle cx="1440" cy="640" r="5" fill="#222"/>
+<circle cx="1400" cy="540" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
+<circle cx="1400" cy="640" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
+<circle cx="1400" cy="800" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
+<circle cx="1400" cy="860" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
+<rect x="1440" y="980" width="100" height="280" rx="10" fill="#16335f" stroke="#0a1c38" stroke-width="2"/>
+<path d="M 1604 100 V 1540" stroke="#ccc" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="1830" cy="345" r="165" fill="#2f3430" stroke="#111" stroke-width="3"/>
+<circle cx="1830" cy="345" r="150" fill="none" stroke="#555" stroke-width="2"/>
+<circle cx="1830" cy="345" r="126" fill="#ecd6c3" stroke="#8d7763" stroke-width="2"/>
+<rect x="1680" y="336" width="22" height="18" fill="#111"/>
+<circle cx="1732.7" cy="333.1" r="17" fill="#d62f2f" stroke="#222" stroke-width="2"/>
+<circle cx="1732.7" cy="333.1" r="7" fill="#2b2b2b"/>
+<circle cx="1739.8" cy="383.3" r="17" fill="#2e9e4f" stroke="#222" stroke-width="2"/>
+<path d="M 1727.8 395.3 L 1751.8 371.3" stroke="#f4d21f" stroke-width="9"/>
+<circle cx="1739.8" cy="383.3" r="17" fill="none" stroke="#222" stroke-width="2"/>
+<circle cx="1739.8" cy="383.3" r="7" fill="#2b2b2b"/>
+<circle cx="1771.0" cy="423.3" r="17" fill="#1e8a4c" stroke="#222" stroke-width="2"/>
+<circle cx="1771.0" cy="423.3" r="7" fill="#2b2b2b"/>
+<circle cx="1818.1" cy="442.3" r="17" fill="#f4d21f" stroke="#222" stroke-width="2"/>
+<circle cx="1818.1" cy="442.3" r="7" fill="#2b2b2b"/>
+<circle cx="1868.3" cy="435.2" r="17" fill="#2456c8" stroke="#222" stroke-width="2"/>
+<circle cx="1868.3" cy="435.2" r="7" fill="#2b2b2b"/>
+<circle cx="1908.3" cy="404.0" r="17" fill="#f4f4f4" stroke="#222" stroke-width="2"/>
+<circle cx="1908.3" cy="404.0" r="7" fill="#2b2b2b"/>
+<circle cx="1927.3" cy="356.9" r="17" fill="#3a3a3a" stroke="#222" stroke-width="2"/>
+<circle cx="1927.3" cy="356.9" r="7" fill="#2b2b2b"/>
+<circle cx="1920.2" cy="306.7" r="17" fill="#9a9a9a" stroke="#222" stroke-width="2"/>
+<circle cx="1920.2" cy="306.7" r="7" fill="#2b2b2b"/>
+<circle cx="1889.0" cy="266.7" r="17" fill="#8b4a2b" stroke="#222" stroke-width="2"/>
+<circle cx="1889.0" cy="266.7" r="7" fill="#2b2b2b"/>
+<circle cx="1841.9" cy="247.7" r="17" fill="#f29bbd" stroke="#222" stroke-width="2"/>
+<circle cx="1841.9" cy="247.7" r="7" fill="#2b2b2b"/>
+<circle cx="1791.7" cy="254.8" r="17" fill="#f08a24" stroke="#222" stroke-width="2"/>
+<circle cx="1791.7" cy="254.8" r="7" fill="#2b2b2b"/>
+<circle cx="1751.7" cy="286.0" r="15" fill="#f7efe6" stroke="#8d7763" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="1751.7" cy="286.0" r="7" fill="#b9a995"/>
+<circle cx="1784.0" cy="344.2" r="12" fill="#f7efe6" stroke="#8d7763" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="1784.0" cy="344.2" r="6" fill="#b9a995"/>
+<circle cx="1815.0" cy="388.5" r="12" fill="#f7efe6" stroke="#8d7763" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="1815.0" cy="388.5" r="6" fill="#b9a995"/>
+<circle cx="1866.7" cy="372.7" r="12" fill="#f7efe6" stroke="#8d7763" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="1866.7" cy="372.7" r="6" fill="#b9a995"/>
+<circle cx="1867.7" cy="318.6" r="12" fill="#f7efe6" stroke="#8d7763" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="1867.7" cy="318.6" r="6" fill="#b9a995"/>
+<circle cx="1816.6" cy="301.0" r="12" fill="#f7efe6" stroke="#8d7763" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="1816.6" cy="301.0" r="6" fill="#b9a995"/>
+<circle cx="1662" cy="620" r="16" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="1890" y="606" width="110" height="28" rx="6" fill="#d9f2dd" stroke="#2a7a3a" stroke-width="2"/>
+<circle cx="1662" cy="676" r="16" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="1662" cy="732" r="16" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="1898" y="718" width="94" height="28" fill="#fff0c2" stroke="#222" stroke-width="2.5"/>
+<circle cx="1662" cy="788" r="16" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="1898" y="774" width="94" height="28" fill="#dfe9fb" stroke="#222" stroke-width="2.5"/>
+<circle cx="1662" cy="844" r="16" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="1928" cy="844" r="5" fill="#fff" stroke="#222" stroke-width="2.5"/><circle cx="1962" cy="844" r="5" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="1662" cy="900" r="16" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="1898" y="886" width="94" height="28" fill="#fff0c2" stroke="#222" stroke-width="2.5"/>
+<circle cx="1662" cy="956" r="16" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="1898" y="942" width="94" height="28" fill="#dfe9fb" stroke="#222" stroke-width="2.5"/>
+<circle cx="1662" cy="1012" r="16" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="1898" y="998" width="94" height="28" fill="#fff0c2" stroke="#222" stroke-width="2.5"/>
+<circle cx="1662" cy="1068" r="16" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="1898" y="1054" width="94" height="28" fill="#ffd7d2" stroke="#222" stroke-width="2.5"/>
+<circle cx="1662" cy="1124" r="16" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="1898" y="1110" width="94" height="28" fill="#ffd7d2" stroke="#222" stroke-width="2.5"/>
+<circle cx="1662" cy="1180" r="16" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="1898" y="1166" width="94" height="28" fill="#ffd7d2" stroke="#222" stroke-width="2.5"/>
+<circle cx="1662" cy="1236" r="16" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="2050" cy="676" r="5.5" fill="#222"/>
+<circle cx="2050" cy="732" r="5.5" fill="#222"/>
+<circle cx="2050" cy="788" r="5.5" fill="#222"/>
+<circle cx="2050" cy="844" r="5.5" fill="#222"/>
+<circle cx="2050" cy="900" r="5.5" fill="#222"/>
+<circle cx="2050" cy="956" r="5.5" fill="#222"/>
+<circle cx="2050" cy="1012" r="5.5" fill="#222"/>
+<circle cx="2050" cy="1068" r="5.5" fill="#222"/>
+<circle cx="2050" cy="1124" r="5.5" fill="#222"/>
+<circle cx="2050" cy="1180" r="5.5" fill="#222"/>
+<path d="M 2050 1220 v 14 M 2030 1234 h 40 M 2037 1242 h 26 M 2044 1250 h 12" stroke="#222" stroke-width="4" fill="none" stroke-linecap="round"/>
+<rect x="1640" y="1309" width="34" height="18" fill="#ffd7d2" stroke="#222" stroke-width="2"/>
+<rect x="1640" y="1333" width="34" height="18" fill="#fff0c2" stroke="#222" stroke-width="2"/>
+<rect x="1640" y="1357" width="34" height="18" fill="#dfe9fb" stroke="#222" stroke-width="2"/>
+<text x="40" y="44" text-anchor="start" font-size="24" fill="#111" font-weight="bold" >Kipor KDE12E — електрична схема (основа нашого KDE12STA) і роз'єм ATS I/O з припущеннями</text>
+<text x="40" y="72" text-anchor="start" font-size="15" fill="#555" font-weight="normal" >Ліворуч — схема з посібника (с. 22), кольори дротів як в оригіналі. Праворуч — вилка кабелю ATS I/O: що на якій жилі наміряно і чим це може бути.</text>
+<text x="210" y="138" text-anchor="middle" font-size="17" fill="#fff" font-weight="bold" >Генератор</text>
+<text x="125" y="252" text-anchor="middle" font-size="18" fill="#0d2c5e" font-weight="bold" >AVR</text>
+<text x="185" y="185" text-anchor="start" font-size="12" fill="#dbe6fb" font-weight="normal" >головна обмотка</text>
+<text x="185" y="215" text-anchor="start" font-size="12" fill="#b9c8e6" font-weight="normal" >обмотка збудження</text>
+<text x="185" y="235" text-anchor="start" font-size="12" fill="#b9c8e6" font-weight="normal" >допоміжна обмотка</text>
+<text x="185" y="255" text-anchor="start" font-size="12" fill="#b9c8e6" font-weight="normal" >вимірювальний відвід</text>
+<text x="348" y="185" text-anchor="end" font-size="14" fill="#fff" font-weight="bold" >L</text>
+<text x="348" y="295" text-anchor="end" font-size="14" fill="#fff" font-weight="bold" >N</text>
+<text x="400" y="168" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >червоний 6,0</text>
+<text x="400" y="278" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >чорний 6,0</text>
+<text x="930" y="368" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >жовто-зелений 6,0</text>
+<text x="66" y="760" text-anchor="start" font-size="11" fill="#555" font-weight="normal" transform="rotate(-90 78 760)">жовто-зелений 0,5</text>
+<text x="730" y="152" text-anchor="middle" font-size="12" fill="#333" font-weight="bold" >трансформатор струму</text>
+<text x="775" y="642" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >червоний 0,5</text>
+<text x="915" y="512" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >червоний 0,5</text>
+<text x="915" y="552" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >чорний 0,5</text>
+<text x="1010" y="154" text-anchor="middle" font-size="12" fill="#333" font-weight="bold" >автомат</text>
+<text x="1210" y="241" text-anchor="middle" font-size="13" fill="#fff" font-weight="bold" >розетки 2 × 16 А</text>
+<text x="1538" y="186" text-anchor="start" font-size="17" fill="#111" font-weight="bold" >L</text>
+<text x="1538" y="296" text-anchor="start" font-size="17" fill="#111" font-weight="bold" >N</text>
+<text x="1538" y="386" text-anchor="start" font-size="17" fill="#111" font-weight="bold" >E</text>
+<text x="1515" y="154" text-anchor="middle" font-size="12" fill="#333" font-weight="bold" >вихід</text>
+<text x="665" y="689" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >синій 1,0 — шина «ON» (+12 В під час роботи)</text>
+<text x="217.0" y="545" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >K1</text>
+<text x="420" y="452" text-anchor="start" font-size="12" fill="#333" font-weight="normal" >захист AVR</text>
+<text x="370.0" y="580" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >K2</text>
+<text x="610" y="512" text-anchor="middle" font-size="14" fill="#fff" font-weight="bold" >паливний</text>
+<text x="610" y="532" text-anchor="middle" font-size="14" fill="#fff" font-weight="bold" >електромагніт</text>
+<text x="580" y="572" text-anchor="middle" font-size="11" fill="#ffe0c9" font-weight="normal" >пуск</text>
+<text x="640" y="572" text-anchor="middle" font-size="11" fill="#ffe0c9" font-weight="normal" >утрим.</text>
+<text x="1040" y="674" text-anchor="middle" font-size="12" fill="#333" font-weight="bold" >аварійна кнопка</text>
+<text x="1082" y="722" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >зелений 1,0</text>
+<text x="165" y="768" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >червоний 6,0</text>
+<text x="400" y="762" text-anchor="middle" font-size="12" fill="#333" font-weight="bold" >FU3 · 5 А</text>
+<text x="450" y="802" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >коричневий 1,0</text>
+<text x="735" y="750" text-anchor="middle" font-size="14" fill="#b00020" font-weight="bold" >КЛЮЧ</text>
+<text x="735" y="804" text-anchor="middle" font-size="11" fill="#555" font-weight="normal" >Power Supply Switch</text>
+<text x="860" y="769" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >сірий 1,0</text>
+<text x="400" y="869" text-anchor="middle" font-size="12" fill="#333" font-weight="bold" >FU4 · 20 А</text>
+<text x="650" y="829" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >червоний 1,5</text>
+<text x="168" y="895" text-anchor="start" font-size="12" fill="#333" font-weight="bold" ></text>
+<text x="168" y="886" text-anchor="start" font-size="12" fill="#333" font-weight="bold" >FU1</text>
+<text x="168" y="902" text-anchor="start" font-size="12" fill="#333" font-weight="bold" >50 А</text>
+<text x="244" y="1060" text-anchor="start" font-size="11" fill="#333" font-weight="bold" >реле підігр.</text>
+<text x="150" y="1260" text-anchor="middle" font-size="13" fill="#fff" font-weight="bold" >свічки</text>
+<text x="150" y="1280" text-anchor="middle" font-size="13" fill="#fff" font-weight="bold" >підігріву</text>
+<text x="650" y="890" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >зелений 0,5</text>
+<text x="300" y="1238" text-anchor="middle" font-size="13" fill="#fff" font-weight="bold" >зарядний</text>
+<text x="300" y="1256" text-anchor="middle" font-size="13" fill="#fff" font-weight="bold" >генератор</text>
+<text x="300" y="1276" text-anchor="middle" font-size="11" fill="#b9c8e6" font-weight="normal" >(маховик)</text>
+<text x="650" y="990" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >помаранчевий 0,5</text>
+<text x="650" y="940" text-anchor="start" font-size="12" fill="#888" font-weight="normal" >без підпису на оригіналі</text>
+<text x="475" y="1255" text-anchor="middle" font-size="13" fill="#fff" font-weight="bold" transform="rotate(-90 475 1255)">регулятор</text>
+<text x="488" y="1100" text-anchor="start" font-size="12" fill="#333" font-weight="bold" ></text>
+<text x="490" y="1099" text-anchor="start" font-size="12" fill="#333" font-weight="bold" >FU2 · 20 А</text>
+<text x="490" y="1158" text-anchor="start" font-size="12" fill="#333" font-weight="normal" >контакт K1</text>
+<text x="598" y="1240" text-anchor="end" font-size="13" fill="#333" font-weight="bold" >АКБ 12 В</text>
+<text x="486" y="1049" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >червоний 2,5</text>
+<text x="810" y="1362" text-anchor="middle" font-size="13" fill="#333" font-weight="bold" >стартер</text>
+<text x="770" y="1284" text-anchor="middle" font-size="20" fill="#111" font-weight="bold" >M</text>
+<text x="873" y="1100" text-anchor="start" font-size="12" fill="#333" font-weight="normal" >конт. K3</text>
+<text x="864" y="1264" text-anchor="start" font-size="11" fill="#333" font-weight="normal" >втяг.</text>
+<text x="864" y="1278" text-anchor="start" font-size="11" fill="#333" font-weight="normal" >реле</text>
+<text x="650" y="1120" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >білий 1,5</text>
+<text x="866" y="1154" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >білий 2,5</text>
+<text x="981.0" y="1218" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >K3</text>
+<text x="1010" y="1060" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >жовтий 0,5</text>
+<text x="1012" y="1330" text-anchor="middle" font-size="12" fill="#333" font-weight="bold" transform="rotate(-90 1012 1330)">темп. води</text>
+<text x="1066" y="1130" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >білий 0,5</text>
+<text x="1082" y="1338" text-anchor="middle" font-size="12" fill="#333" font-weight="bold" transform="rotate(-90 1082 1338)">тиск масла</text>
+<text x="1108" y="1190" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >корич. 0,5</text>
+<text x="700" y="1414" text-anchor="middle" font-size="12" fill="#555" font-weight="normal" >корпус (жовто-зелений 0,5)</text>
+<text x="1380" y="905" text-anchor="middle" font-size="16" fill="#fff" font-weight="bold" transform="rotate(-90 1380 905)">КОНТРОЛЕР ПАНЕЛІ · Digital Panel Controller</text>
+<text x="1196" y="525" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >напруга L</text>
+<text x="1196" y="565" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >напруга N</text>
+<text x="1196" y="615" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >струм</text>
+<text x="1196" y="655" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >струм</text>
+<text x="1196" y="705" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >ON · робота</text>
+<text x="1196" y="785" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >+12 В з ключа</text>
+<text x="1196" y="845" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >+12 В АКБ</text>
+<text x="1196" y="905" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >підігрів</text>
+<text x="1196" y="955" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >заряд (2-й)</text>
+<text x="1196" y="1005" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >заряд Charge</text>
+<text x="1196" y="1075" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >пуск · Start</text>
+<text x="1196" y="1145" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >темп. води</text>
+<text x="1196" y="1205" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >тиск масла</text>
+<text x="1196" y="1305" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >корпус</text>
+<rect x="1303.0" y="828" width="58" height="24" rx="12" fill="#fff" stroke="#7b3fa0" stroke-width="2.5"/>
+<text x="1332" y="845" text-anchor="middle" font-size="13" fill="#5b2a7a" font-weight="bold" >ATS·A</text>
+<rect x="1303.0" y="988" width="58" height="24" rx="12" fill="#fff" stroke="#7b3fa0" stroke-width="2.5"/>
+<text x="1332" y="1005" text-anchor="middle" font-size="13" fill="#5b2a7a" font-weight="bold" >ATS·L</text>
+<rect x="1299.0" y="1128" width="66" height="24" rx="12" fill="#fff" stroke="#7b3fa0" stroke-width="2.5" stroke-dasharray="5 4"/>
+<text x="1332" y="1145" text-anchor="middle" font-size="13" fill="#5b2a7a" font-weight="bold" >ATS·F?</text>
+<rect x="1303.0" y="1188" width="58" height="24" rx="12" fill="#fff" stroke="#7b3fa0" stroke-width="2.5"/>
+<text x="1332" y="1205" text-anchor="middle" font-size="13" fill="#5b2a7a" font-weight="bold" >ATS·J</text>
+<rect x="1303.0" y="1288" width="58" height="24" rx="12" fill="#fff" stroke="#7b3fa0" stroke-width="2.5"/>
+<text x="1332" y="1305" text-anchor="middle" font-size="13" fill="#5b2a7a" font-weight="bold" >ATS·B</text>
+<rect x="667.0" y="1139" width="66" height="24" rx="12" fill="#fff" stroke="#7b3fa0" stroke-width="2.5" stroke-dasharray="5 4"/>
+<text x="700" y="1156" text-anchor="middle" font-size="13" fill="#5b2a7a" font-weight="bold" >ATS·K?</text>
+<text x="1410" y="528" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >Emergency Signal · сірий 0,5</text>
+<text x="1404" y="668" text-anchor="start" font-size="11" fill="#333" font-weight="normal" >авар.</text>
+<text x="1404" y="682" text-anchor="start" font-size="11" fill="#333" font-weight="normal" >кнопка</text>
+<text x="1512" y="596" text-anchor="start" font-size="13" fill="#333" font-weight="bold" >K2</text>
+<text x="1408" y="884" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >Overload Signal</text>
+<text x="1408" y="898" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >Output</text>
+<text x="1496" y="1120" text-anchor="middle" font-size="15" fill="#fff" font-weight="bold" transform="rotate(-90 1496 1120)">ДИСПЛЕЙ · Display</text>
+<text x="40" y="1452" text-anchor="start" font-size="16" fill="#111" font-weight="bold" >Чим наш KDE12STA відрізняється від цієї схеми</text>
+<text x="54" y="1478" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >• панель KI-MB(ATS)-D2-1 замість цього контролера: є режими MANUAL / AUTO та індикатори ELE.VOLT, ELE SUPPLY, GEN SUPPLY;</text>
+<text x="54" y="1500" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >• ключ має положення START (тут — лише вимикач живлення, стартер вмикає контролер через K3);</text>
+<text x="54" y="1522" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >• є роз'єм ATS I/O з входом контролю мережі й керуванням контакторами — на схемі KDE12E цього немає взагалі.</text>
+<text x="40" y="1556" text-anchor="start" font-size="13" fill="#666" font-weight="normal" >Тонкі темно-сірі лінії — дроти, колір яких на оригіналі не підписаний. Механічні зв'язки реле не показані: котушка й контакт підписані однаково (K1, K2, K3).</text>
+<text x="1640" y="128" text-anchor="start" font-size="19" fill="#111" font-weight="bold" >Роз'єм ATS I/O — MIL 20-29, 17 контактів</text>
+<text x="1640" y="150" text-anchor="start" font-size="13" fill="#555" font-weight="normal" >Торець вилки кабелю (з гніздами), як на фото photos/ats-plug-face.png</text>
+<text x="1830" y="351" text-anchor="middle" font-size="13" fill="#8d7763" font-weight="bold" >20-29</text>
+<text x="1643.4" y="329.1" text-anchor="middle" font-size="19" fill="#111" font-weight="bold" >A</text>
+<text x="1656.9" y="425.5" text-anchor="middle" font-size="19" fill="#111" font-weight="bold" >B</text>
+<text x="1716.9" y="502.1" text-anchor="middle" font-size="19" fill="#111" font-weight="bold" >C</text>
+<text x="1807.1" y="538.6" text-anchor="middle" font-size="19" fill="#111" font-weight="bold" >D</text>
+<text x="1903.5" y="525.1" text-anchor="middle" font-size="19" fill="#111" font-weight="bold" >E</text>
+<text x="1980.1" y="465.1" text-anchor="middle" font-size="19" fill="#111" font-weight="bold" >F</text>
+<text x="2016.6" y="374.9" text-anchor="middle" font-size="19" fill="#111" font-weight="bold" >G</text>
+<text x="2003.1" y="278.5" text-anchor="middle" font-size="19" fill="#111" font-weight="bold" >H</text>
+<text x="1943.1" y="201.9" text-anchor="middle" font-size="19" fill="#111" font-weight="bold" >J</text>
+<text x="1852.9" y="165.4" text-anchor="middle" font-size="19" fill="#111" font-weight="bold" >K</text>
+<text x="1756.5" y="178.9" text-anchor="middle" font-size="19" fill="#111" font-weight="bold" >L</text>
+<text x="1679.9" y="238.9" text-anchor="middle" font-size="19" fill="#111" font-weight="bold" >M</text>
+<text x="1758.0" y="348.7" text-anchor="middle" font-size="13" fill="#6b5a49" font-weight="bold" >N</text>
+<text x="1806.6" y="418.1" text-anchor="middle" font-size="13" fill="#6b5a49" font-weight="bold" >P</text>
+<text x="1887.5" y="393.3" text-anchor="middle" font-size="13" fill="#6b5a49" font-weight="bold" >R</text>
+<text x="1889.0" y="308.7" text-anchor="middle" font-size="13" fill="#6b5a49" font-weight="bold" >S</text>
+<text x="1808.9" y="281.1" text-anchor="middle" font-size="13" fill="#6b5a49" font-weight="bold" >T</text>
+<text x="2065" y="210" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >Зовнішнє коло A…M</text>
+<text x="2065" y="232" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >11 жил і один пропуск; колір кільця — колір жили</text>
+<text x="2065" y="276" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >Внутрішнє коло N, P, R, S, T</text>
+<text x="2065" y="298" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >жил немає (у кабелі не дзвоняться)</text>
+<text x="2065" y="342" text-anchor="start" font-size="14" fill="#b00020" font-weight="bold" >ПРИПУЩЕННЯ про відлік</text>
+<text x="2065" y="364" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >червона = A, далі за абеткою —</text>
+<text x="2065" y="386" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >проти годинникової з боку гнізд.</text>
+<text x="2065" y="408" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >Порядок жил записано, початок — ні:</text>
+<text x="2065" y="430" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >якщо червона не на A, усе коло</text>
+<text x="2065" y="452" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >зсувається (START у schema.py).</text>
+<rect x="2065" y="488" width="58" height="24" rx="12" fill="#fff" stroke="#7b3fa0" stroke-width="2.5"/>
+<text x="2094" y="505" text-anchor="middle" font-size="13" fill="#5b2a7a" font-weight="bold" >ATS·J</text>
+<text x="2135" y="505" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >колір і замір збігаються зі схемою</text>
+<rect x="2065" y="522" width="66" height="24" rx="12" fill="#fff" stroke="#7b3fa0" stroke-width="2.5" stroke-dasharray="5 4"/>
+<text x="2098" y="539" text-anchor="middle" font-size="13" fill="#5b2a7a" font-weight="bold" >ATS·F?</text>
+<text x="2143" y="539" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >слабке припущення</text>
+<text x="1648" y="574" text-anchor="start" font-size="12" fill="#666" font-weight="bold" >конт.</text>
+<text x="1690" y="574" text-anchor="start" font-size="12" fill="#666" font-weight="bold" >жила, напруга до корпусу</text>
+<text x="1945" y="574" text-anchor="middle" font-size="12" fill="#666" font-weight="bold" >опір до корпусу</text>
+<text x="2080" y="574" text-anchor="start" font-size="12" fill="#666" font-weight="bold" >чим це може бути</text>
+<text x="1662" y="626" text-anchor="middle" font-size="17" fill="#111" font-weight="bold" >A</text>
+<text x="1694" y="608" text-anchor="start" font-size="13" fill="#222" font-weight="bold" >червона</text>
+<text x="1884" y="608" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >12,6 В</text>
+<text x="1945.0" y="625" text-anchor="middle" font-size="13" fill="#1d5a2a" font-weight="bold" >джерело</text>
+<text x="2080" y="617" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >✔ +12 В від АКБ</text>
+<text x="2080" y="635" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >на KDE12E червоний = +12 В контролера</text>
+<text x="1662" y="682" text-anchor="middle" font-size="17" fill="#111" font-weight="bold" >B</text>
+<text x="1694" y="664" text-anchor="start" font-size="13" fill="#222" font-weight="bold" >жовто-зелена</text>
+<text x="1884" y="664" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >0 В</text>
+<text x="1945.0" y="664" text-anchor="middle" font-size="12" fill="#555" font-weight="normal" >це і є корпус</text>
+<text x="2080" y="681" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >✔ земля (корпус)</text>
+<text x="1662" y="738" text-anchor="middle" font-size="17" fill="#111" font-weight="bold" >C</text>
+<text x="1694" y="720" text-anchor="start" font-size="13" fill="#222" font-weight="bold" >зелена</text>
+<text x="1884" y="720" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >0,3 В</text>
+<text x="1945.0" y="737" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >23 кОм</text>
+<text x="2080" y="729" text-anchor="start" font-size="14" fill="#555" font-weight="normal" >невідомо — добавка АВР</text>
+<text x="2080" y="747" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >не «підігрів»: там була б низькоомна котушка реле</text>
+<text x="1662" y="794" text-anchor="middle" font-size="17" fill="#111" font-weight="bold" >D</text>
+<text x="1694" y="776" text-anchor="start" font-size="13" fill="#222" font-weight="bold" >жовта</text>
+<text x="1884" y="776" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >1,4 В</text>
+<text x="1945.0" y="793" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >10 МОм</text>
+<text x="2080" y="785" text-anchor="start" font-size="14" fill="#555" font-weight="normal" >невідомо — кандидат на вхід контролю мережі</text>
+<text x="2080" y="803" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >не «пуск»: там була б котушка реле K3</text>
+<text x="1662" y="850" text-anchor="middle" font-size="17" fill="#111" font-weight="bold" >E</text>
+<text x="1694" y="832" text-anchor="start" font-size="13" fill="#222" font-weight="bold" >синя</text>
+<text x="1884" y="832" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >6,9 В</text>
+<text x="1945.0" y="832" text-anchor="middle" font-size="13" fill="#111" font-weight="bold" >обрив (∞)</text>
+<text x="2080" y="841" text-anchor="start" font-size="14" fill="#555" font-weight="normal" >невідомо — вихід, що «висить»</text>
+<text x="2080" y="859" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >можливо, керування контактором шафи АВР</text>
+<text x="1662" y="906" text-anchor="middle" font-size="17" fill="#111" font-weight="bold" >F</text>
+<text x="1694" y="888" text-anchor="start" font-size="13" fill="#222" font-weight="bold" >біла</text>
+<text x="1884" y="888" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >0,9 В</text>
+<text x="1945.0" y="905" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >57 кОм</text>
+<text x="2080" y="897" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >датчик температури води?</text>
+<text x="2080" y="915" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >холодний — розімкнений; або пара з сірою — вхід мережі</text>
+<text x="1662" y="962" text-anchor="middle" font-size="17" fill="#111" font-weight="bold" >G</text>
+<text x="1694" y="944" text-anchor="start" font-size="13" fill="#222" font-weight="bold" >чорна</text>
+<text x="1884" y="944" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >0,9 В</text>
+<text x="1945.0" y="961" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >5 МОм</text>
+<text x="2080" y="953" text-anchor="start" font-size="14" fill="#555" font-weight="normal" >невідомо — кандидат на вхід контролю мережі</text>
+<text x="2080" y="971" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >мегаоми типові для прямого вимірювання 230 В</text>
+<text x="1662" y="1018" text-anchor="middle" font-size="17" fill="#111" font-weight="bold" >H</text>
+<text x="1694" y="1000" text-anchor="start" font-size="13" fill="#222" font-weight="bold" >сіра</text>
+<text x="1884" y="1000" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >0,9 В</text>
+<text x="1945.0" y="1017" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >57 кОм</text>
+<text x="2080" y="1009" text-anchor="start" font-size="14" fill="#555" font-weight="normal" >невідомо — симетрична з білою</text>
+<text x="2080" y="1027" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >пара біла + сіра — кандидат на вхід мережі</text>
+<text x="1662" y="1074" text-anchor="middle" font-size="17" fill="#111" font-weight="bold" >J</text>
+<text x="1694" y="1056" text-anchor="start" font-size="13" fill="#222" font-weight="bold" >коричнева</text>
+<text x="1884" y="1056" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >0,1 В</text>
+<text x="1945.0" y="1073" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >0 Ом</text>
+<text x="2080" y="1065" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >✔ датчик тиску масла</text>
+<text x="2080" y="1083" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >на заглушеному двигуні замкнений на корпус</text>
+<text x="1662" y="1130" text-anchor="middle" font-size="17" fill="#111" font-weight="bold" >K</text>
+<text x="1694" y="1112" text-anchor="start" font-size="13" fill="#222" font-weight="bold" >рожева</text>
+<text x="1884" y="1112" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >0,1 В</text>
+<text x="1945.0" y="1129" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >0 Ом</text>
+<text x="2080" y="1121" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >невідомо — можливо, втягувальне реле стартера</text>
+<text x="2080" y="1139" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >на KDE12E рожевого немає; у KDE7000T «pink — K3, starter»</text>
+<text x="1662" y="1186" text-anchor="middle" font-size="17" fill="#111" font-weight="bold" >L</text>
+<text x="1694" y="1168" text-anchor="start" font-size="13" fill="#222" font-weight="bold" >помаранчева</text>
+<text x="1884" y="1168" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >0,1 В</text>
+<text x="1945.0" y="1185" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >1 Ом</text>
+<text x="2080" y="1177" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >✔ «Charge» — обмотка зарядного генератора</text>
+<text x="2080" y="1195" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >близько 1 Ом до корпусу через обмотку</text>
+<text x="1662" y="1242" text-anchor="middle" font-size="17" fill="#111" font-weight="bold" >M</text>
+<text x="1696" y="1225" text-anchor="start" font-size="13" fill="#777" font-weight="normal" >пропуск — жили немає</text>
+<text x="1684" y="1323" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >0…1 Ом — на корпусі через контакт або обмотку</text>
+<text x="1684" y="1347" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >кОм — вхід електроніки</text>
+<text x="1684" y="1371" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >МОм — високоомний вимірювальний вхід</text>
+<text x="1640" y="1406" text-anchor="start" font-size="13" fill="#666" font-weight="normal" >Заміри — зі збережених записів (літо 2026). Умови (ключ ON чи OFF, двигун) у записах не вказані.</text>
+<text x="1640" y="1426" text-anchor="start" font-size="13" fill="#666" font-weight="normal" >Розкладка літер — із фото вилки; відповідність «жила → літера» ще треба звірити на розкритій вилці.</text>
+</svg>
