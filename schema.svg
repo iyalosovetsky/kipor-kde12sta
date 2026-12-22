@@ -1068,7 +1068,7 @@
 <text x="80" y="3518" text-anchor="start" font-size="12" fill="#c9d6f2" font-weight="normal" >одне мале реле</text>
 <text x="324" y="3011" text-anchor="middle" font-size="14" fill="#16305f" font-weight="bold" >1</text>
 <text x="524" y="3002" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >3 широкі ножі (2 + 1), штирі</text>
-<text x="524" y="3021" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >2 чорні, зелена → силові лінії: живлення, корпус, шина ON — здогад</text>
+<text x="524" y="3021" text-anchor="start" font-size="13" fill="#b00020" font-weight="bold" >2 чорні, зелена — від двох трансформаторів → входи 230 В: генератор і мережа</text>
 <text x="324" y="3073" text-anchor="middle" font-size="14" fill="#16305f" font-weight="bold" >2</text>
 <text x="524" y="3064" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >2 × 2, гніздо</text>
 <text x="524" y="3083" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >темні (чорні або коричневі) → не визначено</text>
@@ -1086,19 +1086,19 @@
 <text x="524" y="3331" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >синя, зелена, червона → основний джгут генератора</text>
 <text x="324" y="3383" text-anchor="middle" font-size="14" fill="#16305f" font-weight="bold" >7</text>
 <text x="524" y="3374" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >3 контакти (2 + 1), гніздо</text>
-<text x="524" y="3393" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >жили не видно → пара до колодки 1 за формою; не визначено</text>
+<text x="524" y="3393" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >жили не видно → така сама форма, як у колодки 1; не визначено</text>
 <text x="324" y="3445" text-anchor="middle" font-size="14" fill="#16305f" font-weight="bold" >8</text>
 <text x="524" y="3436" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >3 × 3, гніздо</text>
 <text x="524" y="3455" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >зелена, червона, темна, синя, фіолетова → основний джгут генератора</text>
 <text x="324" y="3507" text-anchor="middle" font-size="14" fill="#16305f" font-weight="bold" >9</text>
 <text x="524" y="3498" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >2 × 2, штирі, окремий пучок</text>
-<text x="524" y="3517" text-anchor="start" font-size="13" fill="#b00020" font-weight="bold" >сині й чорні, 4 жили → два входи 230 В: генератор і мережа</text>
+<text x="524" y="3517" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >сині й чорні, 4 жили — від малого реле → контакти реле; куди — не визначено</text>
 <text x="80" y="3590" text-anchor="start" font-size="15" fill="#fff" font-weight="bold" >A1 · ДИСПЛЕЙ</text>
 <text x="80" y="3610" text-anchor="start" font-size="13" fill="#c9d6f2" font-weight="normal" >KI-MB(ATS)-D2-1</text>
 <text x="324" y="3600" text-anchor="middle" font-size="14" fill="#16305f" font-weight="bold" >D</text>
 <text x="524" y="3591" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >2 контакти — окрема колодка на самому дисплеї</text>
 <text x="524" y="3610" text-anchor="start" font-size="13" fill="#b00020" font-weight="bold" >червона + чорна → Start Signal Input (контакт 3 ключа) і корпус</text>
-<text x="60" y="3658" text-anchor="start" font-size="13" fill="#666" font-weight="normal" >Для C2 показано кольори жил, які видно на фото й відео; кількість точна лише для колодки 9 і дисплея.</text>
+<text x="60" y="3658" text-anchor="start" font-size="13" fill="#666" font-weight="normal" >Для C2 показано кольори жил, які видно на фото й відео; кількість точна лише для колодок 1, 9 і дисплея.</text>
 <text x="60" y="3678" text-anchor="start" font-size="13" fill="#666" font-weight="normal" >За схемою KDE16STA у модуля з дисплеєм 16 ліній — трьох колодок на 9 + 9 + 6 місць для них вистачає; решта — АВР.</text>
 <text x="1320" y="2994" text-anchor="start" font-size="17" fill="#fff" font-weight="bold" >БЛОК АВР</text>
 <text x="1320" y="3016" text-anchor="start" font-size="17" fill="#fff" font-weight="bold" >KI-MB-ATS-S2</text>
@@ -1129,7 +1129,7 @@
 <text x="1824" y="3419" text-anchor="start" font-size="12" fill="#1e8a4c" font-weight="normal" >найпевніше: дві пари біля двох реле</text>
 <text x="1300" y="3482" text-anchor="start" font-size="16" fill="#111" font-weight="bold" >Що з цього випливає</text>
 <text x="1300" y="3508" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• За схемою KDE11000E/EA у блока АВР 12 ліній і сигнал керування на панель; якщо сигнал керування — 4 жили, виходить 16. Сходиться.</text>
-<text x="1300" y="3530" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• Колодка 9 модуля C2: окремий чорно-синій пучок, два трансформатори, панель показує ELE.VOLT — схоже, мережу міряє сам модуль C2.</text>
+<text x="1300" y="3530" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• У модулі C2 два вимірювальні трансформатори, а панель показує ELE.VOLT — схоже, мережу міряє сам модуль. Їхні дроти (чорні й зелений) ідуть до колодки 1.</text>
 <text x="1300" y="3552" text-anchor="start" font-size="13" fill="#b00020" font-weight="normal" >• Тоді вхід контролю мережі на ATS I/O — первинна обмотка малого трансформатора: між двома жилами сотні Ом — одиниці кОм, до корпусу — обрив.</text>
 <text x="1300" y="3574" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• Дисплей має окрему колодку на 2 контакти; за схемою KDE16STA у дисплея рівно дві зовнішні лінії — сигнал «пуск» від ключа й корпус.</text>
 <text x="1300" y="3596" text-anchor="start" font-size="13" fill="#b00020" font-weight="normal" >• Не перевірено: це фото чужих блоків; контакти, кольори й те, де блок АВР стоїть у KDE12STA, треба звіряти на нашому генераторі.</text>
