@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2500 3730" width="2500" height="3730" font-family="DejaVu Sans, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2500 3770" width="2500" height="3770" font-family="DejaVu Sans, Arial, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
 <path d="M 360 180 L 980 180" fill="none" stroke="#222" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 360 180 L 980 180" fill="none" stroke="#d62f2f" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
@@ -1058,7 +1058,7 @@
 <text x="1760" y="2778" text-anchor="start" font-size="13" fill="#b00020" font-weight="normal" >Не перевірено: кольори й нумерацію на нашому ключі треба звірити на місці.</text>
 <text x="1760" y="2800" text-anchor="start" font-size="13" fill="#555" font-weight="normal" >Трифазна KDE12000EA3/TA3 (с. 29) має такий самий блок АВР і такий самий ключ.</text>
 <text x="40" y="2894" text-anchor="start" font-size="22" fill="#111" font-weight="bold" >Колодки модулів — за фото й відео продавців: ідея компонування, не наш екземпляр</text>
-<text x="40" y="2920" text-anchor="start" font-size="15" fill="#555" font-weight="normal" >Жили модулів однотонні, на схемах — кольори джгута генератора, тож колір до кольору не зіставляється: зіставлено групи ліній. Кольори й розкладка в нашому генераторі можуть бути трохи інші.</text>
+<text x="40" y="2920" text-anchor="start" font-size="15" fill="#555" font-weight="normal" >Зіставлено групи ліній і ті кольори, що збігаються з підписаними на схемі KDE11000E/EA. Кольори й розкладка в нашому генераторі можуть бути трохи інші.</text>
 <text x="80" y="2996" text-anchor="start" font-size="17" fill="#fff" font-weight="bold" >A0 · МОДУЛЬ</text>
 <text x="80" y="3018" text-anchor="start" font-size="17" fill="#fff" font-weight="bold" >KI-MB(ATS)-C2</text>
 <text x="80" y="3044" text-anchor="start" font-size="12" fill="#c9d6f2" font-weight="normal" >9 колодок, близько 43 місць</text>
@@ -1080,7 +1080,7 @@
 <text x="524" y="3207" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >жили не видно → пара: вимір струму або аварійна кнопка</text>
 <text x="324" y="3259" text-anchor="middle" font-size="14" fill="#16305f" font-weight="bold" >5</text>
 <text x="524" y="3250" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >3 × 3, штирі</text>
-<text x="524" y="3269" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >синя, 2 червоні, чорна, зелена, помаранчева → основний джгут генератора</text>
+<text x="524" y="3269" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >синя, 2 червоні, чорна, зелена, помаранчева → основний джгут; помаранчева — ON від ключа (Orange 18#)</text>
 <text x="324" y="3321" text-anchor="middle" font-size="14" fill="#16305f" font-weight="bold" >6</text>
 <text x="524" y="3312" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >2 × 3, гніздо</text>
 <text x="524" y="3331" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >синя, зелена, червона → основний джгут генератора</text>
@@ -1089,7 +1089,7 @@
 <text x="524" y="3393" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >жили не видно → така сама форма, як у колодки 1; не визначено</text>
 <text x="324" y="3445" text-anchor="middle" font-size="14" fill="#16305f" font-weight="bold" >8</text>
 <text x="524" y="3436" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >3 × 3, гніздо</text>
-<text x="524" y="3455" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >зелена, червона, темна, синя, фіолетова → основний джгут генератора</text>
+<text x="524" y="3455" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >зелена, червона, темна, синя, фіолетова → основний джгут; фіолетові — аварійна кнопка (Purple 20#)</text>
 <text x="324" y="3507" text-anchor="middle" font-size="14" fill="#16305f" font-weight="bold" >9</text>
 <text x="524" y="3498" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >2 × 2, штирі, окремий пучок</text>
 <text x="524" y="3517" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >сині й чорні, 4 жили — від малого реле → контакти реле; куди — не визначено</text>
@@ -1100,6 +1100,9 @@
 <text x="524" y="3610" text-anchor="start" font-size="13" fill="#b00020" font-weight="bold" >червона + чорна → Start Signal Input (контакт 3 ключа) і корпус</text>
 <text x="60" y="3658" text-anchor="start" font-size="13" fill="#666" font-weight="normal" >Для C2 показано кольори жил, які видно на фото й відео; кількість точна лише для колодок 1, 9 і дисплея.</text>
 <text x="60" y="3678" text-anchor="start" font-size="13" fill="#666" font-weight="normal" >За схемою KDE16STA у модуля з дисплеєм 16 ліній — трьох колодок на 9 + 9 + 6 місць для них вистачає; решта — АВР.</text>
+<text x="60" y="3706" text-anchor="start" font-size="13" fill="#1e8a4c" font-weight="normal" >Кольори, що збігаються зі схемою KDE11000E/EA: дві фіолетові — аварійна кнопка (Purple 20# × 2); одна помаранчева — ON від ключа (Orange 18#);</text>
+<text x="60" y="3726" text-anchor="start" font-size="13" fill="#1e8a4c" font-weight="normal" >одна біла (є в одному з двох екземплярів) — +12 В (White 18#). Синіх жил у панелі на схемі немає — на C2 вони йдуть від реле, тобто це лінії АВР.</text>
+<text x="60" y="3746" text-anchor="start" font-size="13" fill="#666" font-weight="normal" >Червоних, чорних, зелених і сіро-коричневих жил більше, ніж ліній цих кольорів на схемі, — їх однозначно не зіставити.</text>
 <text x="1320" y="2994" text-anchor="start" font-size="17" fill="#fff" font-weight="bold" >БЛОК АВР</text>
 <text x="1320" y="3016" text-anchor="start" font-size="17" fill="#fff" font-weight="bold" >KI-MB-ATS-S2</text>
 <text x="1320" y="3038" text-anchor="start" font-size="12" fill="#d9cdf0" font-weight="normal" >4 колодки, 16–17 жил на 18 місць</text>
