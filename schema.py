@@ -16,23 +16,24 @@ INNER = {"N": 179, "P": 251, "R": 323, "S": 35, "T": 107}  # кути за фо�
 
 C = dict(red="#d62f2f", black="#3a3a3a", blue="#2456c8", brown="#8b4a2b", grey="#9a9a9a",
          green="#1e8a4c", orange="#f08a24", yellow="#f4d21f", white="#f4f4f4", pink="#f29bbd",
-         yg="#2e9e4f", unk="#4a5560")
+         yg="#2e9e4f", unk="#4a5560", purple="#8e44ad")
 
 # ключ, назва, напруга, опір, клас опору, упевненість, припущення (2 рядки)
 #   клас: src — джерело, gnd — земля, low — 0…1 Ом, k — кОм, m — МОм, open — обрив
-#   упевненість: ok — колір і замір збігаються зі схемою KDE12E; weak — слабке; none — невідомо
+#   упевненість: ok — замір однозначний; weak — припущення за характером заміру; none — не пояснено
+#   Кольори кабелю з кольорами внутрішнього джгута не зіставляються — лише заміри.
 WIRES = [
-    ("red", "червона", "12,6 В", "", "src", "ok", ("+12 В від АКБ", "на KDE12E червоний = +12 В контролера")),
-    ("yg", "жовто-зелена", "0 В", "", "gnd", "ok", ("земля (корпус)", "")),
-    ("green", "зелена", "0,3 В", "23 кОм", "k", "none", ("невідомо — добавка АВР", "не «підігрів»: там була б низькоомна котушка реле")),
-    ("yellow", "жовта", "1,4 В", "10 МОм", "m", "none", ("невідомо — кандидат на вхід контролю мережі", "не «пуск»: там була б котушка реле K3")),
-    ("blue", "синя", "6,9 В", "обрив", "open", "none", ("невідомо — вихід, що «висить»", "можливо, керування контактором шафи АВР")),
-    ("white", "біла", "0,9 В", "57 кОм", "k", "weak", ("датчик температури води?", "холодний — розімкнений; або пара з сірою — вхід мережі")),
-    ("black", "чорна", "0,9 В", "5 МОм", "m", "none", ("невідомо — кандидат на вхід контролю мережі", "мегаоми типові для прямого вимірювання 230 В")),
-    ("grey", "сіра", "0,9 В", "57 кОм", "k", "none", ("невідомо — симетрична з білою", "пара біла + сіра — кандидат на вхід мережі")),
-    ("brown", "коричнева", "0,1 В", "0 Ом", "low", "ok", ("датчик тиску масла", "на заглушеному двигуні замкнений на корпус")),
-    ("pink", "рожева", "0,1 В", "0 Ом", "low", "weak", ("можливо, втягувальне реле стартера", "KDE11000E: Pink 20# — starting electric magnet")),
-    ("orange", "помаранчева", "0,1 В", "1 Ом", "low", "ok", ("«Charge» — обмотка зарядного генератора", "близько 1 Ом до корпусу через обмотку")),
+    ("red", "червона", "12,6 В", "", "src", "ok", ("+ АКБ (DC charging output)", "напруга акумулятора")),
+    ("yg", "жовто-зелена", "0 В", "", "gnd", "ok", ("корпус", "")),
+    ("green", "зелена", "0,3 В", "23 кОм", "k", "none", ("вихід на котушку контактора?", "«зайва»: не вхід виміру й не корпус; призначення неясне")),
+    ("yellow", "жовта", "1,4 В", "10 МОм", "m", "weak", ("вхід контролю мережі (Citizen AC input)", "пара з чорною: мегаоми — вхід виміру; найкращий кандидат")),
+    ("blue", "синя", "6,9 В", "обрив", "open", "weak", ("вихід на котушку контактора KM1 / KM2", "розімкнений контакт реле: обрив і «плаваюча» напруга")),
+    ("white", "біла", "0,9 В", "57 кОм", "k", "weak", ("зарядка ~15 В (AC charging input)?", "пара з сірою: входи випрямляча; запасний кандидат на мережу")),
+    ("black", "чорна", "0,9 В", "5 МОм", "m", "weak", ("вхід контролю мережі (Citizen AC input)", "пара з жовтою")),
+    ("grey", "сіра", "0,9 В", "57 кОм", "k", "weak", ("зарядка ~15 В (AC charging input)?", "пара з білою: показники точно такі самі")),
+    ("brown", "коричнева", "0,1 В", "0 Ом", "low", "none", ("на корпусі — не лінія блока АВР", "спільний дріт котушок контакторів або датчик тиску масла")),
+    ("pink", "рожева", "0,1 В", "0 Ом", "low", "none", ("на корпусі — не лінія блока АВР", "спільний дріт котушок або втягувальне реле стартера")),
+    ("orange", "помаранчева", "0,1 В", "1 Ом", "low", "none", ("1 Ом до корпусу — не лінія блока АВР", "обмотка: зарядна (Charge) або головна, якщо N на корпусі")),
     (None, "пропуск", "", "", "none", "none", ("жили немає", "")),
 ]
 _i0 = OUTER.index(START)
@@ -61,6 +62,13 @@ def wire(points, color, w=5, dashed=False, lay=None):
     L.append(f'<path d="{d}" fill="none" stroke="{base}" stroke-width="{w}" stroke-linejoin="round" stroke-linecap="round"{dash}/>')
     if color == "yg":
         L.append(f'<path d="{d}" fill="none" stroke="#f4d21f" stroke-width="{w}" stroke-linejoin="round" stroke-dasharray="9 11"/>')
+
+
+def wire2(points, c1, c2, w=5):
+    """Двоколірна жила: основний колір c1 зі смужками c2."""
+    wire(points, c1, w)
+    d = "M " + " L ".join(f"{x} {y}" for x, y in points)
+    lay_wire.append(f'<path d="{d}" fill="none" stroke="{C[c2]}" stroke-width="{w}" stroke-linejoin="round" stroke-dasharray="10 12"/>')
 
 
 def dot(x, y, r=7):
@@ -128,8 +136,8 @@ YON, YKEY, YP12, YPRE, YCH2, YCH, YST, YWT, YOIL = 700, 780, 840, 900, 950, 1000
 YPLUS, YW, YG = 1060, 1130, 1390
 KX = 1180  # лівий край контролера
 
-text(40, 44, "Kipor KDE12E — електрична схема (основа нашого KDE12STA) і роз'єм ATS I/O з припущеннями", 24, weight="bold")
-text(40, 72, "Ліворуч — схема з посібника (с. 22), кольори дротів як в оригіналі. Праворуч — вилка кабелю ATS I/O: що на якій жилі наміряно і чим це може бути.", 15, fill="#555")
+text(40, 44, "Kipor KDE12STA — робоча схема: основа KDE11000E/EA з АВР, двигунна частина з KDE12E, роз'єм ATS I/O", 24, weight="bold")
+text(40, 72, "Ліворуч — за схемою KDE11000E/EA single phase (document.pdf, с. 25): кольори й калібри дротів звідти (18# = AWG 18). Позначене «KDE12E» — з посібника KDE12 (с. 22). Праворуч — вилка кабелю ATS I/O із замірами.", 15, fill="#555")
 
 # --- генератор
 block(60, 110, 300, 235, "#1c4fa0", "#0d2c5e")
@@ -149,22 +157,22 @@ wire([(1040, YL), (1505, YL)], "red", 8)
 wire([(360, YN), (1505, YN)], "black", 8)
 wire([(60, YE), (1505, YE)], "yg", 8)
 wire([(60, YE), (60, YG)], "yg", 5)
-text(400, YL - 12, "червоний 6,0", 12, fill="#555")
-text(400, YN - 12, "чорний 6,0", 12, fill="#555")
-text(930, YE - 12, "жовто-зелений 6,0", 12, fill="#555")
-text(66, 760, "жовто-зелений 0,5", 11, fill="#555", extra='transform="rotate(-90 78 760)"')
+text(400, YL - 12, "Red 10#", 12, fill="#555")
+text(400, YN - 12, "Black 10#", 12, fill="#555")
+text(930, YE - 12, "Yellow green 12#", 12, fill="#555")
+text(66, 760, "Yellow green 18#", 11, fill="#555", extra='transform="rotate(-90 78 760)"')
 # трансформатор струму
 lay_part.append(f'<path d="M 700 {YL} a 15 17 0 0 1 30 0 a 15 17 0 0 1 30 0" fill="none" stroke="#222" stroke-width="4"/>')
 text(730, YL - 28, "трансформатор струму", 12, "middle", "#333", "bold")
-wire([(700, YL + 4), (700, 650), (KX, 650)], "red", 4)
-wire([(760, YL + 4), (760, 610), (KX, 610)], "unk", 4)
-text(775, 642, "червоний 0,5", 11, fill="#555")
+wire([(700, YL + 4), (700, 650), (KX, 650)], "grey", 4)
+wire([(760, YL + 4), (760, 610), (KX, 610)], "grey", 4)
+text(775, 642, "Gray 20# × 2", 11, fill="#555")
 # відводи напруги
 wire([(900, YL), (900, 520), (KX, 520)], "red", 4)
 wire([(840, YN), (840, 560), (KX, 560)], "black", 4)
 dot(900, YL); dot(840, YN)
-text(915, 512, "червоний 0,5", 11, fill="#555")
-text(915, 552, "чорний 0,5", 11, fill="#555")
+text(915, 512, "Red 20#", 11, fill="#555")
+text(915, 552, "Black 20#", 11, fill="#555")
 # автомат
 contact_h(980, 1040, YL)
 text(1010, YL - 26, "автомат", 12, "middle", "#333", "bold")
@@ -183,14 +191,14 @@ text(1515, YL - 26, "вихід", 12, "middle", "#333", "bold")
 # --- AVR: живлення від шини ON і корпус
 wire([(105, 345), (105, YON), (1010, YON)], "blue", 6)
 wire([(145, 345), (145, YE)], "yg", 4); dot(145, YE)
-text(665, YON - 11, "синій 1,0 — шина «ON» (+12 В під час роботи)", 12, fill="#555")
+text(665, YON - 11, "Blue 18# — шина «ON» (+12 В під час роботи)", 12, fill="#555")
 # K1
 wire([(250, YE), (250, YON)], "unk", 4); dot(250, YE); dot(250, YON)
 coil(250, 540, label="K1")
 # захист AVR + K2 з діодом
 wire([(400, YE), (400, YON)], "unk", 4); dot(400, YE); dot(400, YON)
 contact_v(400, 430, 480)
-text(420, 452, "захист AVR", 12, fill="#333")
+text(420, 446, "A0 · на KDE12E —", 11, fill="#333"); text(420, 460, "захист AVR", 11, fill="#333")
 wire([(400, 510), (462, 510), (462, 640), (400, 640)], "unk", 3)
 dot(400, 510, 5); dot(400, 640, 5)
 coil(400, 575, 44, 50, "K2")
@@ -201,38 +209,45 @@ wire([(640, 580), (640, YON)], "blue", 5); dot(640, YON)
 block(545, 470, 130, 110, "#b3541e", "#5e2a0c")
 text(610, 512, "паливний", 14, "middle", "#fff", "bold")
 text(610, 532, "електромагніт", 14, "middle", "#fff", "bold")
-text(580, 572, "пуск", 11, "middle", "#ffe0c9"); text(640, 572, "утрим.", 11, "middle", "#ffe0c9")
+text(610, 492, "KDE12E", 10, "middle", "#ffe0c9"); text(580, 572, "пуск", 11, "middle", "#ffe0c9"); text(640, 572, "утрим.", 11, "middle", "#ffe0c9")
 # аварійна кнопка в шині ON
 contact_h(1010, 1070, YON, closed=True)
 text(1040, YON - 26, "аварійна кнопка", 12, "middle", "#333", "bold")
 wire([(1070, YON), (KX, YON)], "green", 5)
-text(1082, YON + 22, "зелений 1,0", 11, fill="#555")
+text(1082, YON + 22, "Green 18#", 11, fill="#555")
 
 # --- плюс АКБ, запобіжники, ключ
 wire([(150, YKEY), (330, YKEY)], "red", 8)
-text(165, YKEY - 12, "червоний 6,0", 12, fill="#555")
+text(165, YKEY - 12, "+ АКБ", 12, fill="#555")
 wire([(330, YKEY), (330, YPLUS), (855, YPLUS)], "red", 6)
 dot(330, YKEY); dot(330, YP12)
 wire([(330, YKEY), (365, YKEY)], "red", 5)
-fuse(400, YKEY, "FU3 · 5 А")
-wire([(435, YKEY), (700, YKEY)], "brown", 5)
-text(450, YKEY + 22, "коричневий 1,0", 11, fill="#555")
-contact_h(700, 770, YKEY)
-text(735, YKEY - 30, "КЛЮЧ", 14, "middle", "#b00020", "bold")
-text(735, YKEY + 24, "Power Supply Switch", 11, "middle", "#555")
-wire([(770, YKEY), (KX, YKEY)], "grey", 5)
-text(860, YKEY - 11, "сірий 1,0", 12, fill="#555")
+fuse(400, YKEY, "FU1")
+wire([(435, YKEY), (695, YKEY)], "white", 5)
+text(450, YKEY + 22, "White 18#", 11, fill="#555")
+# ключ на три положення (як на KDE11000E/EA, с. 25): ON — 1–2, START — 1–2–3
+lay_part.append(f'<rect x="695" y="{YKEY-26}" width="80" height="52" rx="10" fill="#fff3f3" stroke="#b00020" stroke-width="3"/>')
+for x, y in ((695, YKEY), (775, YKEY), (735, YKEY + 26)):
+    lay_part.append(f'<circle cx="{x}" cy="{y}" r="6" fill="#fff" stroke="#b00020" stroke-width="2.5"/>')
+text(735, YKEY - 34, "КЛЮЧ  OFF · ON · START", 14, "middle", "#b00020", "bold")
+text(707, YKEY + 5, "1", 13, weight="bold"); text(763, YKEY + 5, "2", 13, "end", weight="bold"); text(735, YKEY + 14, "3", 13, "middle", weight="bold")
+text(790, YKEY + 22, "ON: 1–2 · START: 1–2–3", 11, fill="#555")
+wire([(775, YKEY), (KX, YKEY)], "orange", 5)
+text(980, YKEY - 11, "Orange 18#", 12, fill="#555")
+wire([(735, YKEY + 26), (735, 870), (832, 870), (832, 1148), (855, 1148)], "pink", 4)
+dot(855, 1148, 6)
+text(842, 890, "Pink 20# — стартер у положенні START", 11, fill="#555")
 wire([(330, YP12), (365, YP12)], "red", 5)
-fuse(400, YP12, "FU4 · 20 А", ly=47)
-wire([(435, YP12), (KX, YP12)], "red", 5)
-text(650, YP12 - 11, "червоний 1,5", 12, fill="#555")
+fuse(400, YP12, "FU2", ly=47)
+wire([(435, YP12), (KX, YP12)], "white", 5)
+text(540, YP12 - 11, "White 18#", 12, fill="#555")
 
 # --- підігрів
 wire([(150, YKEY), (150, 1090)], "red", 8)
 fuse(150, 890, "", vertical=True)
-text(168, 886, "FU1", 12, fill="#333", weight="bold"); text(168, 902, "50 А", 12, fill="#333", weight="bold")
+text(168, 886, "50 А", 12, fill="#333", weight="bold"); text(168, 902, "KDE12E", 11, fill="#555")
 block(100, 1068, 180, 84, "none", "#666", 8, dashed=True)
-text(244, 1060, "реле підігр.", 11, fill="#333", weight="bold")
+text(288, 1100, "реле підігр.", 11, fill="#333", weight="bold"); text(288, 1115, "KDE12E", 11, fill="#555")
 contact_v(150, 1090, 1132)
 wire([(150, 1132), (150, 1215)], "red", 8)
 block(105, 1215, 90, 100, "#7a1f6b", "#3d0f36")
@@ -241,22 +256,22 @@ wire([(150, 1315), (150, YG)], "yg", 5)
 wire([(KX, YPRE), (235, YPRE), (235, 1082)], "green", 4)
 coil(235, 1110, 40, 46)
 wire([(235, 1133), (235, YG)], "yg", 4)
-text(650, YPRE - 10, "зелений 0,5", 12, fill="#555")
+text(650, YPRE - 10, "зелений 0,5 · KDE12E", 12, fill="#555")
 
 # --- зарядка
 block(250, 1180, 100, 140, "#1c4fa0", "#0d2c5e")
 text(300, 1238, "зарядний", 13, "middle", "#fff", "bold"); text(300, 1256, "генератор", 13, "middle", "#fff", "bold")
 text(300, 1276, "(маховик)", 11, "middle", "#b9c8e6")
 wire([(350, 1210), (440, 1210)], "unk", 4); wire([(350, 1295), (440, 1295)], "unk", 4)
-wire([(KX, YCH), (400, YCH), (400, 1210)], "orange", 4); dot(400, 1210, 6)
-wire([(KX, YCH2), (372, YCH2), (372, 1295)], "unk", 4); dot(372, 1295, 6)
-text(650, YCH - 10, "помаранчевий 0,5", 12, fill="#555")
-text(650, YCH2 - 10, "без підпису на оригіналі", 12, fill="#888")
+wire2([(KX, YCH), (400, YCH), (400, 1210)], "purple", "orange", 4); dot(400, 1210, 6)
+wire([(832, YCH2), (KX, YCH2)], "pink", 3); dot(832, YCH2, 5)
+text(850, YCH - 10, "Purple orange 18# — AC voltage sample", 12, fill="#555")
+text(900, YCH2 - 10, "Pink 20# — Starting signal input", 12, fill="#555")
 block(440, 1185, 60, 140, "#2c6e49", "#143824")
 vtext(475, 1255, "регулятор", 13, "#fff", "bold")
 wire([(470, YPLUS), (470, 1185)], "red", 5); dot(470, YPLUS)
 fuse(470, 1095, "", vertical=True)
-text(490, 1099, "FU2 · 20 А", 12, fill="#333", weight="bold")
+text(490, 1099, "FU3", 12, fill="#333", weight="bold")
 contact_v(470, 1132, 1172)
 text(490, 1158, "контакт K1", 12, fill="#333")
 wire([(470, 1325), (470, YG)], "yg", 5)
@@ -266,7 +281,7 @@ wire([(640, YPLUS), (640, 1200)], "red", 6); dot(640, YPLUS)
 lay_part.append('<path d="M 610 1200 h 60 M 624 1216 h 32 M 610 1250 h 60 M 624 1266 h 32" stroke="#222" stroke-width="5" stroke-linecap="round"/>')
 wire([(640, 1268), (640, YG)], "yg", 5)
 text(598, 1240, "АКБ 12 В", 13, "end", "#333", "bold")
-text(486, YPLUS - 11, "червоний 2,5", 12, fill="#555")
+text(486, YPLUS - 11, "Red 14#", 12, fill="#555")
 
 # --- стартер
 block(715, 1165, 190, 180, "none", "#666", 8, dashed=True)
@@ -277,82 +292,98 @@ lay_part.append('<path d="M 770 1235 v 14" stroke="#222" stroke-width="4"/><circ
 text(770, 1284, "M", 20, "middle", weight="bold")
 wire([(770, 1305), (770, YG)], "yg", 5)
 contact_v(855, 1075, 1115)
-text(873, 1100, "конт. K3", 12, fill="#333")
-wire([(855, YW), (855, 1200)], "white", 6)
+text(873, 1098, "конт. K3", 12, fill="#333")
+wire([(855, 1115), (855, 1200)], "green", 6)
 wire([(855, YW), (580, YW), (580, 580)], "white", 5)
 dot(855, YW)
 coil(855, 1222, 40, 44)
 text(864, 1264, "втяг.", 11, fill="#333"); text(864, 1278, "реле", 11, fill="#333")
 wire([(855, 1244), (855, YG)], "yg", 4)
 lay_part.append('<path d="M 835 1222 H 790" stroke="#555" stroke-width="2" stroke-dasharray="5 4"/>')
-text(650, YW - 10, "білий 1,5", 12, fill="#555")
-text(866, YW + 24, "білий 2,5", 11, fill="#555")
+text(572, 672, "білий 1,5 · KDE12E", 11, "end", "#555")
+text(873, 1114, "Green 14#", 11, fill="#555")
 
 # --- K3, датчики
-wire([(KX, YST), (950, YST), (950, 1185)], "yellow", 4)
+wire([(KX, YST), (950, YST), (950, 1185)], "grey", 4)
 coil(950, 1213, 46, 52, "K3", side="right")
 wire([(950, 1239), (950, YG)], "yg", 4)
-text(1010, YST - 10, "жовтий 0,5", 12, fill="#555")
+text(1010, YST - 10, "Gray 18#", 12, fill="#555")
 wire([(KX, YWT), (1030, YWT), (1030, 1235)], "white", 4)
 contact_v(1030, 1235, 1280)
 wire([(1030, 1280), (1030, YG)], "yg", 4)
 vtext(1012, 1330, "темп. води", 12, "#333", "bold")
-text(1066, YWT - 10, "білий 0,5", 12, fill="#555")
+text(1040, YWT - 10, "білий 0,5 · KDE12E", 11, fill="#555")
 wire([(KX, YOIL), (1100, YOIL), (1100, 1245)], "brown", 4)
 contact_v(1100, 1245, 1290, closed=True)
 wire([(1100, 1290), (1100, YG)], "yg", 4)
 vtext(1082, 1338, "тиск масла", 12, "#333", "bold")
-text(1108, YOIL - 10, "корич. 0,5", 11, fill="#555")
+text(1108, YOIL - 10, "Brown 20#", 11, fill="#555")
 
 # --- шина корпусу
 wire([(60, YG), (1150, YG), (1150, 1300), (KX, 1300)], "yg", 6)
 for x in (150, 235, 470, 640, 770, 855, 950, 1030, 1100):
     dot(x, YG)
 ground(60, YG)
-text(700, YG + 24, "корпус (жовто-зелений 0,5)", 12, "middle", "#555")
+text(700, YG + 24, "корпус (Yellow green 18#)", 12, "middle", "#555")
 
 # --- контролер
 block(KX, 470, 220, 870, "#16335f", "#0a1c38", 12)
-vtext(1380, 905, "КОНТРОЛЕР ПАНЕЛІ · Digital Panel Controller", 16, "#fff", "bold")
-pins = [(520, "напруга L"), (560, "напруга N"), (610, "струм"), (650, "струм"), (YON, "ON · робота"),
-        (YKEY, "+12 В з ключа"), (YP12, "+12 В АКБ"), (YPRE, "підігрів"), (YCH2, "заряд (2-й)"),
-        (YCH, "заряд Charge"), (YST, "пуск · Start"), (YWT, "темп. води"), (YOIL, "тиск масла"), (1300, "корпус")]
-for y, s in pins:
-    lay_part.append(f'<circle cx="{KX}" cy="{y}" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>')
-    text(KX + 16, y + 5, s, 13, fill="#fff", weight="bold")
+vtext(1380, 905, "ЦИФРОВИЙ МОДУЛЬ ПАНЕЛІ · Digital module PLY-MB-ATS-C", 16, "#fff", "bold")
+IN_C, OUT_C = "#39d98a", "#ff9f43"
+
+
+def pin_dir(x, y, d, right=False):
+    """Вивід контролера: трикутник усередину — вхід, назовні — вихід, кружок — корпус."""
+    if d == "g":
+        lay_part.append(f'<circle cx="{x}" cy="{y}" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>')
+        return
+    inward = (d == "in")
+    to_right = inward != right            # вістря праворуч?
+    a, b = (x - 10, x + 11) if to_right else (x + 10, x - 11)
+    lay_part.append(f'<path d="M {a} {y-10} L {b} {y} L {a} {y+10} Z" fill="{IN_C if inward else OUT_C}" stroke="#111" stroke-width="2" stroke-linejoin="round"/>')
+
+
+pins = [(520, "напруга L", "in"), (560, "напруга N", "in"), (610, "струм", "in"), (650, "струм", "in"),
+        (YON, "ON · робота", "out"), (YKEY, "ON / +12 В", "in"), (YP12, "+12 В АКБ", "in"), (YPRE, "підігрів·KDE12E", "out"),
+        (YCH2, "сигнал START", "in"), (YCH, "маховик W4", "in"), (YST, "ST · пуск", "out"),
+        (YWT, "t° води·KDE12E", "in"), (YOIL, "тиск масла", "in"), (1300, "корпус", "g")]
+for y, s_, d in pins:
+    pin_dir(KX, y, d)
+    text(KX + 18, y + 5, s_, 13, fill="#fff", weight="bold")
+    if d != "g":
+        text(KX + 140, y + 21 if y in (YP12, YCH, YOIL, YPRE, YWT) else y + 5, "вхід" if d == "in" else "вихід", 11, fill=IN_C if d == "in" else OUT_C, weight="bold")
 badge(KX + 152, YP12, "red")
 badge(KX + 152, YCH, "orange")
-badge(KX + 152, YWT, "white")
 badge(KX + 152, YOIL, "brown")
 badge(KX + 152, 1300, "yg")
-badge(700, 1151, "pink")
-# аварійний сигнал: 2-й контакт аварійної кнопки ∥ контакт K2
+badge(775, 1166, "pink")
+# Jerk signal input: другий контакт аварійної кнопки SB
 RX = KX + 220
-wire([(RX, 540), (1545, 540), (1545, 860), (RX, 860)], "grey", 4)
-wire([(RX, 640), (1495, 640), (1495, 800), (RX, 800)], "grey", 4)
-wire([(1440, 540), (1440, 640)], "unk", 3); wire([(1495, 540), (1495, 640)], "unk", 3)
-contact_v(1440, 565, 615); contact_v(1495, 565, 615)
-dot(1440, 540, 5); dot(1495, 540, 5); dot(1440, 640, 5)
-text(1410, 528, "Emergency Signal · сірий 0,5", 11, fill="#555")
-text(1404, 668, "авар.", 11, fill="#333"); text(1404, 682, "кнопка", 11, fill="#333")
-text(1512, 596, "K2", 13, fill="#333", weight="bold")
-text(1408, 884, "Overload Signal", 11, fill="#555"); text(1408, 898, "Output", 11, fill="#555")
-for y in (540, 640, 800, 860):
-    lay_part.append(f'<circle cx="{RX}" cy="{y}" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>')
+wire([(RX, 540), (1480, 540), (1480, 556)], "purple", 4)
+wire([(1480, 604), (1480, 620), (RX, 620)], "purple", 4)
+contact_v(1480, 556, 604)
+text(1412, 526, "Jerk signal input · Purple 20#", 11, fill="#555")
+text(1500, 576, "SB — 2-й контакт", 11, fill="#333"); text(1500, 590, "аварійної кнопки", 11, fill="#333")
+pin_dir(RX, 540, "in", right=True); pin_dir(RX, 620, "in", right=True)
+# Controlling signal — до блока АВР
+lay_wire.append(f'<path d="M {RX} 860 H 1500" stroke="#5b3f8c" stroke-width="14"/>')
+pin_dir(RX, 860, "g")
+text(1412, 842, "Controlling signal", 11, fill="#555"); text(1412, 884, "до блока АВР — смуга внизу", 11, fill="#555")
 # дисплей
 block(1440, 980, 100, 280, "#16335f", "#0a1c38", 10)
-vtext(1496, 1120, "ДИСПЛЕЙ · Display", 15, "#fff", "bold")
+vtext(1496, 1120, "ДИСПЛЕЙ · PLY-MB-D", 15, "#fff", "bold")
 lay_wire.append(f'<path d="M {RX} 1180 H 1440" stroke="#222" stroke-width="16"/>')
 
 # --- примітки під схемою
-NY = 1452
-text(40, NY, "Чим наш KDE12STA відрізняється від цієї схеми", 16, weight="bold")
-notes = ["панель KI-MB(ATS)-D2-1 замість цього контролера: є режими MANUAL / AUTO та індикатори ELE.VOLT, ELE SUPPLY, GEN SUPPLY;",
-         "ключ має положення START, як на KDE11000E/EA — див. унизу (тут — лише вимикач живлення, стартер вмикає контролер через K3);",
-         "є роз'єм ATS I/O з входом контролю мережі й керуванням контакторами — на KDE12E цього немає; лінії блока АВР — унизу."]
-for i, s in enumerate(notes):
-    text(54, NY + 26 + i * 22, "• " + s, 14, fill="#333")
-text(40, NY + 104, "Тонкі темно-сірі лінії — дроти, колір яких на оригіналі не підписаний. Механічні зв'язки реле не показані: котушка й контакт підписані однаково (K1, K2, K3).", 13, fill="#666")
+NY = 1446
+text(40, NY, "Що тут звідки", 16, weight="bold")
+notes = ["основа — KDE11000E/EA single phase: та сама родина панелі PLY-MB-ATS (у нас KI-MB(ATS)), ключ OFF / ON / START, окремий блок АВР (у нас KI-MB-ATS-S…);",
+         "з KDE12E лишились вузли, яких на KDE11000E немає: свічки підігріву, датчик температури води, паливний електромагніт із двома обмотками;",
+         "нумерація контактів ключа й кольори дротів у нашому генераторі на місці не звірені."]
+for i, s_ in enumerate(notes):
+    text(54, NY + 26 + i * 22, "• " + s_, 14, fill="#333")
+text(40, NY + 96, "Напрямок виводів модуля: зелений трикутник усередину — вхід, помаранчевий назовні — вихід (за підписами оригіналу: output / input / sample).", 13, fill="#666")
+text(40, NY + 116, "Тонкі темно-сірі лінії — дроти без підпису кольору. Механічні зв'язки реле не показані: котушка й контакт підписані однаково (K1, K2, K3).", 13, fill="#666")
 
 # ================================================================= ПРАВА ЧАСТИНА: роз'єм ATS I/O
 PX = 1640
@@ -411,10 +442,10 @@ for i, (s, wgt, col) in enumerate(ex):
 ly0 = 500
 lay_text.append(f'<rect x="{EXx}" y="{ly0-12}" width="58" height="24" rx="12" fill="#fff" stroke="#7b3fa0" stroke-width="2.5"/>')
 text(EXx + 29, ly0 + 5, "ATS·J", 13, "middle", "#5b2a7a", "bold")
-text(EXx + 70, ly0 + 5, "колір і замір збігаються зі схемою", 13, fill="#333")
+text(EXx + 70, ly0 + 5, "замір однозначний", 13, fill="#333")
 lay_text.append(f'<rect x="{EXx}" y="{ly0+22}" width="66" height="24" rx="12" fill="#fff" stroke="#7b3fa0" stroke-width="2.5" stroke-dasharray="5 4"/>')
 text(EXx + 33, ly0 + 39, "ATS·F?", 13, "middle", "#5b2a7a", "bold")
-text(EXx + 78, ly0 + 39, "слабке припущення", 13, fill="#333")
+text(EXx + 78, ly0 + 39, "припущення за характером заміру", 13, fill="#333")
 
 # таблиця: жила → напруга → опір до корпусу → припущення
 TY0, DY = 620, 56
@@ -422,7 +453,7 @@ XL, XW1, XW2, XR1, XR2, XRAIL, XT = PX + 22, PX + 50, PX + 250, PX + 250, PX + 3
 text(XL - 14, TY0 - 46, "конт.", 12, fill="#666", weight="bold")
 text(XW1, TY0 - 46, "жила, напруга до корпусу", 12, fill="#666", weight="bold")
 text(XR1 + 55, TY0 - 46, "опір до корпусу", 12, "middle", "#666", "bold")
-text(XT, TY0 - 46, "чим це може бути", 12, fill="#666", weight="bold")
+text(XT, TY0 - 46, "яка це лінія блока АВР (за замірами)", 12, fill="#666", weight="bold")
 RFILL = {"low": "#ffd7d2", "k": "#fff0c2", "m": "#dfe9fb"}
 rail_y = []
 for i, l in enumerate(OUTER):
@@ -574,19 +605,11 @@ for i, t_ in enumerate(unv):
 
 
 # ================================================================= БЛОК АВР І КЛЮЧ: за схемою KDE11000E/EA
-C["purple"] = "#8e44ad"
 AY = 2150
 lay_part.append(f'<path d="M 40 {AY} H {W-40}" stroke="#ccc" stroke-width="2" stroke-dasharray="6 6"/>')
 text(40, AY + 44, "Блок АВР і ключ — за схемою KDE11000E/EA single phase (document.pdf, с. 25)", 22, weight="bold")
-text(40, AY + 70, "На KDE11000E блок АВР — окремий модуль. У нашого KDE12STA його роль, імовірно, виконує панель KI-MB(ATS), а ці лінії виведені на роз'єм ATS I/O (припущення).", 15, fill="#555")
+text(40, AY + 70, "Блок АВР — окремий модуль PLY-MB-ATS-S1 усередині генератора (у нашій родині — KI-MB-ATS-S…). Контактори KM1, KM2 і трансформатор TC у нас, імовірно, у зовнішній шафі, а лінії до них ідуть через роз'єм ATS I/O (припущення).", 15, fill="#555")
 text(40, AY + 92, "Кольори — внутрішнього джгута Kipor (двоколірні жили); у подовжувальному кабелі жили однотонні, тож колір до кольору не зіставляється.", 15, fill="#555")
-
-
-def wire2(points, c1, c2, w=5):
-    """Двоколірна жила: основний колір c1 зі смужками c2."""
-    wire(points, c1, w)
-    d = "M " + " L ".join(f"{x} {y}" for x, y in points)
-    lay_wire.append(f'<path d="{d}" fill="none" stroke="{C[c2]}" stroke-width="{w}" stroke-linejoin="round" stroke-dasharray="10 12"/>')
 
 
 MX, MW = 1000, 330
@@ -632,9 +655,9 @@ def contactor(ya, name, role, c_in, n_in, c_mid, n_mid, c_ret, n_ret, nc_name, p
 
 
 contactor(AY + 255, "KM1", "контактор мережі", ("brown", "blue"), "Brown blue 20#", ("orange", "blue"), "Orange blue 20#",
-          ("purple", "grey"), "Purple gray 20#", "KM2", "котушка KM1", "Citizen supplying output")
+          ("purple", "grey"), "Purple gray 20#", "KM2", "Citizen supplying output", "живлення котушки KM1")
 contactor(AY + 345, "KM2", "контактор генератора", ("yellow", "blue"), "Yellow blue 20#", ("pink", "blue"), "Pink blue 20#",
-          ("purple", "black"), "Purple black 20#", "KM1", "котушка KM2", "Generator supplying output")
+          ("purple", "black"), "Purple black 20#", "KM1", "Generator supplying output", "живлення котушки KM2")
 
 # 7–8: зарядка АКБ від мережі, ~15 В
 y7, y8 = AY + 435, AY + 467
@@ -675,11 +698,8 @@ block(1440, AY + 225, 170, 150, "#16335f", "#0a1c38", 10)
 text(1525, AY + 290, "ПАНЕЛЬ", 16, "middle", "#fff", "bold")
 text(1525, AY + 312, "Digital panel display", 12, "middle", "#c9d6ee")
 text(1385, AY + 280, "Controlling signal", 12, "middle", "#555")
-text(1350, AY + 430, "Разом 12 ліній; у нашому кабелі", 13, fill="#333")
-text(1350, AY + 450, "11 жил і один пропуск.", 13, fill="#333")
-text(1350, AY + 480, "Напруга генератора на роз'ємі нам", 13, fill="#333")
-text(1350, AY + 500, "може бути не потрібна: панель", 13, fill="#333")
-text(1350, AY + 520, "вимірює її всередині.", 13, fill="#333")
+for i_, t_ in enumerate(["Лінії генератора (2) лишаються", "всередині. На роз'єм мають іти 10:", "+ АКБ, корпус, KM1 × 2, KM2 × 2,", "зарядка × 2, мережа × 2.", "У нашому кабелі — 11 жил."]):
+    text(1350, AY + 430 + i_ * 21, t_, 13, fill="#333")
 
 # --- ключ SA
 KX0, KY0 = 1760, AY + 150

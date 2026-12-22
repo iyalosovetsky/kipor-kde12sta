@@ -13,9 +13,9 @@
 <path d="M 60 380 L 60 1390" fill="none" stroke="#2e9e4f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 60 380 L 60 1390" fill="none" stroke="#f4d21f" stroke-width="5" stroke-linejoin="round" stroke-dasharray="9 11"/>
 <path d="M 700 184 L 700 650 L 1180 650" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 700 184 L 700 650 L 1180 650" fill="none" stroke="#d62f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 700 184 L 700 650 L 1180 650" fill="none" stroke="#9a9a9a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 760 184 L 760 610 L 1180 610" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 760 184 L 760 610 L 1180 610" fill="none" stroke="#4a5560" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 760 184 L 760 610 L 1180 610" fill="none" stroke="#9a9a9a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 900 180 L 900 520 L 1180 520" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 900 180 L 900 520 L 1180 520" fill="none" stroke="#d62f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 840 290 L 840 560 L 1180 560" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
@@ -50,14 +50,16 @@
 <path d="M 330 780 L 330 1060 L 855 1060" fill="none" stroke="#d62f2f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 330 780 L 365 780" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 330 780 L 365 780" fill="none" stroke="#d62f2f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 435 780 L 700 780" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 435 780 L 700 780" fill="none" stroke="#8b4a2b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 770 780 L 1180 780" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 770 780 L 1180 780" fill="none" stroke="#9a9a9a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 435 780 L 695 780" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 435 780 L 695 780" fill="none" stroke="#f4f4f4" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 775 780 L 1180 780" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 775 780 L 1180 780" fill="none" stroke="#f08a24" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 735 806 L 735 870 L 832 870 L 832 1148 L 855 1148" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 735 806 L 735 870 L 832 870 L 832 1148 L 855 1148" fill="none" stroke="#f29bbd" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 330 840 L 365 840" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 330 840 L 365 840" fill="none" stroke="#d62f2f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 435 840 L 1180 840" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 435 840 L 1180 840" fill="none" stroke="#d62f2f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 435 840 L 1180 840" fill="none" stroke="#f4f4f4" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 150 780 L 150 1090" fill="none" stroke="#222" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 150 780 L 150 1090" fill="none" stroke="#d62f2f" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 150 1132 L 150 1215" fill="none" stroke="#222" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
@@ -75,9 +77,10 @@
 <path d="M 350 1295 L 440 1295" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 350 1295 L 440 1295" fill="none" stroke="#4a5560" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 1180 1000 L 400 1000 L 400 1210" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 1180 1000 L 400 1000 L 400 1210" fill="none" stroke="#f08a24" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 1180 950 L 372 950 L 372 1295" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 1180 950 L 372 950 L 372 1295" fill="none" stroke="#4a5560" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1180 1000 L 400 1000 L 400 1210" fill="none" stroke="#8e44ad" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1180 1000 L 400 1000 L 400 1210" fill="none" stroke="#f08a24" stroke-width="4" stroke-linejoin="round" stroke-dasharray="10 12"/>
+<path d="M 832 950 L 1180 950" fill="none" stroke="#222" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 832 950 L 1180 950" fill="none" stroke="#f29bbd" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 470 1060 L 470 1185" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 470 1060 L 470 1185" fill="none" stroke="#d62f2f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 470 1325 L 470 1390" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
@@ -93,15 +96,15 @@
 <path d="M 770 1305 L 770 1390" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 770 1305 L 770 1390" fill="none" stroke="#2e9e4f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 770 1305 L 770 1390" fill="none" stroke="#f4d21f" stroke-width="5" stroke-linejoin="round" stroke-dasharray="9 11"/>
-<path d="M 855 1130 L 855 1200" fill="none" stroke="#222" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 855 1130 L 855 1200" fill="none" stroke="#f4f4f4" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 855 1115 L 855 1200" fill="none" stroke="#222" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 855 1115 L 855 1200" fill="none" stroke="#1e8a4c" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 855 1130 L 580 1130 L 580 580" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 855 1130 L 580 1130 L 580 580" fill="none" stroke="#f4f4f4" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 855 1244 L 855 1390" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 855 1244 L 855 1390" fill="none" stroke="#2e9e4f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 855 1244 L 855 1390" fill="none" stroke="#f4d21f" stroke-width="4" stroke-linejoin="round" stroke-dasharray="9 11"/>
 <path d="M 1180 1070 L 950 1070 L 950 1185" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 1180 1070 L 950 1070 L 950 1185" fill="none" stroke="#f4d21f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1180 1070 L 950 1070 L 950 1185" fill="none" stroke="#9a9a9a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 950 1239 L 950 1390" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 950 1239 L 950 1390" fill="none" stroke="#2e9e4f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 950 1239 L 950 1390" fill="none" stroke="#f4d21f" stroke-width="4" stroke-linejoin="round" stroke-dasharray="9 11"/>
@@ -118,14 +121,11 @@
 <path d="M 60 1390 L 1150 1390 L 1150 1300 L 1180 1300" fill="none" stroke="#222" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 60 1390 L 1150 1390 L 1150 1300 L 1180 1300" fill="none" stroke="#2e9e4f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 60 1390 L 1150 1390 L 1150 1300 L 1180 1300" fill="none" stroke="#f4d21f" stroke-width="6" stroke-linejoin="round" stroke-dasharray="9 11"/>
-<path d="M 1400 540 L 1545 540 L 1545 860 L 1400 860" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 1400 540 L 1545 540 L 1545 860 L 1400 860" fill="none" stroke="#9a9a9a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 1400 640 L 1495 640 L 1495 800 L 1400 800" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 1400 640 L 1495 640 L 1495 800 L 1400 800" fill="none" stroke="#9a9a9a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 1440 540 L 1440 640" fill="none" stroke="#222" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 1440 540 L 1440 640" fill="none" stroke="#4a5560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 1495 540 L 1495 640" fill="none" stroke="#222" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 1495 540 L 1495 640" fill="none" stroke="#4a5560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1400 540 L 1480 540 L 1480 556" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1400 540 L 1480 540 L 1480 556" fill="none" stroke="#8e44ad" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1480 604 L 1480 620 L 1400 620" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1480 604 L 1480 620 L 1400 620" fill="none" stroke="#8e44ad" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1400 860 H 1500" stroke="#5b3f8c" stroke-width="14"/>
 <path d="M 1400 1180 H 1440" stroke="#222" stroke-width="16"/>
 <path d="M 1690 620 L 1890 620" fill="none" stroke="#222" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 1690 620 L 1890 620" fill="none" stroke="#d62f2f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
@@ -267,9 +267,11 @@
 <circle cx="330" cy="780" r="7" fill="#222"/>
 <circle cx="330" cy="840" r="7" fill="#222"/>
 <rect x="365.0" y="769.0" width="70" height="22" rx="5" fill="#e9e9e9" stroke="#222" stroke-width="2.5"/>
-<rect x="700" y="771" width="70" height="18" fill="#fff"/>
-<path d="M 700 780 L 767 763" stroke="#222" stroke-width="4" stroke-linecap="round"/>
-<circle cx="700" cy="780" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/><circle cx="770" cy="780" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="695" y="754" width="80" height="52" rx="10" fill="#fff3f3" stroke="#b00020" stroke-width="3"/>
+<circle cx="695" cy="780" r="6" fill="#fff" stroke="#b00020" stroke-width="2.5"/>
+<circle cx="775" cy="780" r="6" fill="#fff" stroke="#b00020" stroke-width="2.5"/>
+<circle cx="735" cy="806" r="6" fill="#fff" stroke="#b00020" stroke-width="2.5"/>
+<circle cx="855" cy="1148" r="6" fill="#222"/>
 <rect x="365.0" y="829.0" width="70" height="22" rx="5" fill="#e9e9e9" stroke="#222" stroke-width="2.5"/>
 <rect x="139.0" y="860.0" width="22" height="60" rx="5" fill="#e9e9e9" stroke="#222" stroke-width="2.5"/>
 <rect x="100" y="1068" width="180" height="84" rx="8" fill="none" stroke="#666" stroke-width="2" stroke-dasharray="8 6"/>
@@ -281,7 +283,7 @@
 <path d="M 215.0 1133.0 L 255.0 1087.0" stroke="#222" stroke-width="2"/>
 <rect x="250" y="1180" width="100" height="140" rx="10" fill="#1c4fa0" stroke="#0d2c5e" stroke-width="2"/>
 <circle cx="400" cy="1210" r="6" fill="#222"/>
-<circle cx="372" cy="1295" r="6" fill="#222"/>
+<circle cx="832" cy="950" r="5" fill="#222"/>
 <rect x="440" y="1185" width="60" height="140" rx="10" fill="#2c6e49" stroke="#143824" stroke-width="2"/>
 <circle cx="470" cy="1060" r="7" fill="#222"/>
 <rect x="459.0" y="1065.0" width="22" height="60" rx="5" fill="#e9e9e9" stroke="#222" stroke-width="2.5"/>
@@ -322,32 +324,25 @@
 <circle cx="1100" cy="1390" r="7" fill="#222"/>
 <path d="M 60 1390 v 14 M 40 1404 h 40 M 47 1412 h 26 M 54 1420 h 12" stroke="#222" stroke-width="4" fill="none" stroke-linecap="round"/>
 <rect x="1180" y="470" width="220" height="870" rx="12" fill="#16335f" stroke="#0a1c38" stroke-width="2"/>
-<circle cx="1180" cy="520" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
-<circle cx="1180" cy="560" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
-<circle cx="1180" cy="610" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
-<circle cx="1180" cy="650" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
-<circle cx="1180" cy="700" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
-<circle cx="1180" cy="780" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
-<circle cx="1180" cy="840" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
-<circle cx="1180" cy="900" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
-<circle cx="1180" cy="950" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
-<circle cx="1180" cy="1000" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
-<circle cx="1180" cy="1070" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
-<circle cx="1180" cy="1140" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
-<circle cx="1180" cy="1200" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
+<path d="M 1170 510 L 1191 520 L 1170 530 Z" fill="#39d98a" stroke="#111" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 1170 550 L 1191 560 L 1170 570 Z" fill="#39d98a" stroke="#111" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 1170 600 L 1191 610 L 1170 620 Z" fill="#39d98a" stroke="#111" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 1170 640 L 1191 650 L 1170 660 Z" fill="#39d98a" stroke="#111" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 1190 690 L 1169 700 L 1190 710 Z" fill="#ff9f43" stroke="#111" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 1170 770 L 1191 780 L 1170 790 Z" fill="#39d98a" stroke="#111" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 1170 830 L 1191 840 L 1170 850 Z" fill="#39d98a" stroke="#111" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 1190 890 L 1169 900 L 1190 910 Z" fill="#ff9f43" stroke="#111" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 1170 940 L 1191 950 L 1170 960 Z" fill="#39d98a" stroke="#111" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 1170 990 L 1191 1000 L 1170 1010 Z" fill="#39d98a" stroke="#111" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 1190 1060 L 1169 1070 L 1190 1080 Z" fill="#ff9f43" stroke="#111" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 1170 1130 L 1191 1140 L 1170 1150 Z" fill="#39d98a" stroke="#111" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 1170 1190 L 1191 1200 L 1170 1210 Z" fill="#39d98a" stroke="#111" stroke-width="2" stroke-linejoin="round"/>
 <circle cx="1180" cy="1300" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
-<rect x="1431" y="565" width="18" height="50" fill="#fff"/>
-<path d="M 1440 615 L 1423 568" stroke="#222" stroke-width="4" stroke-linecap="round"/>
-<circle cx="1440" cy="565" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/><circle cx="1440" cy="615" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/>
-<rect x="1486" y="565" width="18" height="50" fill="#fff"/>
-<path d="M 1495 615 L 1478 568" stroke="#222" stroke-width="4" stroke-linecap="round"/>
-<circle cx="1495" cy="565" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/><circle cx="1495" cy="615" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/>
-<circle cx="1440" cy="540" r="5" fill="#222"/>
-<circle cx="1495" cy="540" r="5" fill="#222"/>
-<circle cx="1440" cy="640" r="5" fill="#222"/>
-<circle cx="1400" cy="540" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
-<circle cx="1400" cy="640" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
-<circle cx="1400" cy="800" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
+<rect x="1471" y="556" width="18" height="48" fill="#fff"/>
+<path d="M 1480 604 L 1463 559" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<circle cx="1480" cy="556" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/><circle cx="1480" cy="604" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<path d="M 1410 530 L 1389 540 L 1410 550 Z" fill="#39d98a" stroke="#111" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 1410 610 L 1389 620 L 1410 630 Z" fill="#39d98a" stroke="#111" stroke-width="2" stroke-linejoin="round"/>
 <circle cx="1400" cy="860" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
 <rect x="1440" y="980" width="100" height="280" rx="10" fill="#16335f" stroke="#0a1c38" stroke-width="2"/>
 <path d="M 1604 100 V 1575" stroke="#ccc" stroke-width="2" stroke-dasharray="6 6"/>
@@ -509,8 +504,8 @@
 <rect x="1760" y="2496" width="26" height="12" rx="3" fill="#d62f2f" stroke="#222" stroke-width="1.5"/>
 <rect x="1760" y="2520" width="26" height="12" rx="3" fill="#f08a24" stroke="#222" stroke-width="1.5"/>
 <rect x="1760" y="2544" width="26" height="12" rx="3" fill="#f29bbd" stroke="#222" stroke-width="1.5"/>
-<text x="40" y="44" text-anchor="start" font-size="24" fill="#111" font-weight="bold" >Kipor KDE12E — електрична схема (основа нашого KDE12STA) і роз'єм ATS I/O з припущеннями</text>
-<text x="40" y="72" text-anchor="start" font-size="15" fill="#555" font-weight="normal" >Ліворуч — схема з посібника (с. 22), кольори дротів як в оригіналі. Праворуч — вилка кабелю ATS I/O: що на якій жилі наміряно і чим це може бути.</text>
+<text x="40" y="44" text-anchor="start" font-size="24" fill="#111" font-weight="bold" >Kipor KDE12STA — робоча схема: основа KDE11000E/EA з АВР, двигунна частина з KDE12E, роз'єм ATS I/O</text>
+<text x="40" y="72" text-anchor="start" font-size="15" fill="#555" font-weight="normal" >Ліворуч — за схемою KDE11000E/EA single phase (document.pdf, с. 25): кольори й калібри дротів звідти (18# = AWG 18). Позначене «KDE12E» — з посібника KDE12 (с. 22). Праворуч — вилка кабелю ATS I/O із замірами.</text>
 <text x="210" y="138" text-anchor="middle" font-size="17" fill="#fff" font-weight="bold" >Генератор</text>
 <text x="125" y="252" text-anchor="middle" font-size="18" fill="#0d2c5e" font-weight="bold" >AVR</text>
 <text x="185" y="185" text-anchor="start" font-size="12" fill="#dbe6fb" font-weight="normal" >головна обмотка</text>
@@ -519,109 +514,127 @@
 <text x="185" y="255" text-anchor="start" font-size="12" fill="#b9c8e6" font-weight="normal" >вимірювальний відвід</text>
 <text x="348" y="185" text-anchor="end" font-size="14" fill="#fff" font-weight="bold" >L</text>
 <text x="348" y="295" text-anchor="end" font-size="14" fill="#fff" font-weight="bold" >N</text>
-<text x="400" y="168" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >червоний 6,0</text>
-<text x="400" y="278" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >чорний 6,0</text>
-<text x="930" y="368" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >жовто-зелений 6,0</text>
-<text x="66" y="760" text-anchor="start" font-size="11" fill="#555" font-weight="normal" transform="rotate(-90 78 760)">жовто-зелений 0,5</text>
+<text x="400" y="168" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >Red 10#</text>
+<text x="400" y="278" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >Black 10#</text>
+<text x="930" y="368" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >Yellow green 12#</text>
+<text x="66" y="760" text-anchor="start" font-size="11" fill="#555" font-weight="normal" transform="rotate(-90 78 760)">Yellow green 18#</text>
 <text x="730" y="152" text-anchor="middle" font-size="12" fill="#333" font-weight="bold" >трансформатор струму</text>
-<text x="775" y="642" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >червоний 0,5</text>
-<text x="915" y="512" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >червоний 0,5</text>
-<text x="915" y="552" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >чорний 0,5</text>
+<text x="775" y="642" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >Gray 20# × 2</text>
+<text x="915" y="512" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >Red 20#</text>
+<text x="915" y="552" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >Black 20#</text>
 <text x="1010" y="154" text-anchor="middle" font-size="12" fill="#333" font-weight="bold" >автомат</text>
 <text x="1210" y="241" text-anchor="middle" font-size="13" fill="#fff" font-weight="bold" >розетки 2 × 16 А</text>
 <text x="1538" y="186" text-anchor="start" font-size="17" fill="#111" font-weight="bold" >L</text>
 <text x="1538" y="296" text-anchor="start" font-size="17" fill="#111" font-weight="bold" >N</text>
 <text x="1538" y="386" text-anchor="start" font-size="17" fill="#111" font-weight="bold" >E</text>
 <text x="1515" y="154" text-anchor="middle" font-size="12" fill="#333" font-weight="bold" >вихід</text>
-<text x="665" y="689" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >синій 1,0 — шина «ON» (+12 В під час роботи)</text>
+<text x="665" y="689" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >Blue 18# — шина «ON» (+12 В під час роботи)</text>
 <text x="217.0" y="545" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >K1</text>
-<text x="420" y="452" text-anchor="start" font-size="12" fill="#333" font-weight="normal" >захист AVR</text>
+<text x="420" y="446" text-anchor="start" font-size="11" fill="#333" font-weight="normal" >A0 · на KDE12E —</text>
+<text x="420" y="460" text-anchor="start" font-size="11" fill="#333" font-weight="normal" >захист AVR</text>
 <text x="370.0" y="580" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >K2</text>
 <text x="610" y="512" text-anchor="middle" font-size="14" fill="#fff" font-weight="bold" >паливний</text>
 <text x="610" y="532" text-anchor="middle" font-size="14" fill="#fff" font-weight="bold" >електромагніт</text>
+<text x="610" y="492" text-anchor="middle" font-size="10" fill="#ffe0c9" font-weight="normal" >KDE12E</text>
 <text x="580" y="572" text-anchor="middle" font-size="11" fill="#ffe0c9" font-weight="normal" >пуск</text>
 <text x="640" y="572" text-anchor="middle" font-size="11" fill="#ffe0c9" font-weight="normal" >утрим.</text>
 <text x="1040" y="674" text-anchor="middle" font-size="12" fill="#333" font-weight="bold" >аварійна кнопка</text>
-<text x="1082" y="722" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >зелений 1,0</text>
-<text x="165" y="768" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >червоний 6,0</text>
-<text x="400" y="762" text-anchor="middle" font-size="12" fill="#333" font-weight="bold" >FU3 · 5 А</text>
-<text x="450" y="802" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >коричневий 1,0</text>
-<text x="735" y="750" text-anchor="middle" font-size="14" fill="#b00020" font-weight="bold" >КЛЮЧ</text>
-<text x="735" y="804" text-anchor="middle" font-size="11" fill="#555" font-weight="normal" >Power Supply Switch</text>
-<text x="860" y="769" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >сірий 1,0</text>
-<text x="400" y="869" text-anchor="middle" font-size="12" fill="#333" font-weight="bold" >FU4 · 20 А</text>
-<text x="650" y="829" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >червоний 1,5</text>
+<text x="1082" y="722" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >Green 18#</text>
+<text x="165" y="768" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >+ АКБ</text>
+<text x="400" y="762" text-anchor="middle" font-size="12" fill="#333" font-weight="bold" >FU1</text>
+<text x="450" y="802" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >White 18#</text>
+<text x="735" y="746" text-anchor="middle" font-size="14" fill="#b00020" font-weight="bold" >КЛЮЧ  OFF · ON · START</text>
+<text x="707" y="785" text-anchor="start" font-size="13" fill="#111" font-weight="bold" >1</text>
+<text x="763" y="785" text-anchor="end" font-size="13" fill="#111" font-weight="bold" >2</text>
+<text x="735" y="794" text-anchor="middle" font-size="13" fill="#111" font-weight="bold" >3</text>
+<text x="790" y="802" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >ON: 1–2 · START: 1–2–3</text>
+<text x="980" y="769" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >Orange 18#</text>
+<text x="842" y="890" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >Pink 20# — стартер у положенні START</text>
+<text x="400" y="869" text-anchor="middle" font-size="12" fill="#333" font-weight="bold" >FU2</text>
+<text x="540" y="829" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >White 18#</text>
 <text x="168" y="895" text-anchor="start" font-size="12" fill="#333" font-weight="bold" ></text>
-<text x="168" y="886" text-anchor="start" font-size="12" fill="#333" font-weight="bold" >FU1</text>
-<text x="168" y="902" text-anchor="start" font-size="12" fill="#333" font-weight="bold" >50 А</text>
-<text x="244" y="1060" text-anchor="start" font-size="11" fill="#333" font-weight="bold" >реле підігр.</text>
+<text x="168" y="886" text-anchor="start" font-size="12" fill="#333" font-weight="bold" >50 А</text>
+<text x="168" y="902" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >KDE12E</text>
+<text x="288" y="1100" text-anchor="start" font-size="11" fill="#333" font-weight="bold" >реле підігр.</text>
+<text x="288" y="1115" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >KDE12E</text>
 <text x="150" y="1260" text-anchor="middle" font-size="13" fill="#fff" font-weight="bold" >свічки</text>
 <text x="150" y="1280" text-anchor="middle" font-size="13" fill="#fff" font-weight="bold" >підігріву</text>
-<text x="650" y="890" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >зелений 0,5</text>
+<text x="650" y="890" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >зелений 0,5 · KDE12E</text>
 <text x="300" y="1238" text-anchor="middle" font-size="13" fill="#fff" font-weight="bold" >зарядний</text>
 <text x="300" y="1256" text-anchor="middle" font-size="13" fill="#fff" font-weight="bold" >генератор</text>
 <text x="300" y="1276" text-anchor="middle" font-size="11" fill="#b9c8e6" font-weight="normal" >(маховик)</text>
-<text x="650" y="990" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >помаранчевий 0,5</text>
-<text x="650" y="940" text-anchor="start" font-size="12" fill="#888" font-weight="normal" >без підпису на оригіналі</text>
+<text x="850" y="990" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >Purple orange 18# — AC voltage sample</text>
+<text x="900" y="940" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >Pink 20# — Starting signal input</text>
 <text x="475" y="1255" text-anchor="middle" font-size="13" fill="#fff" font-weight="bold" transform="rotate(-90 475 1255)">регулятор</text>
 <text x="488" y="1100" text-anchor="start" font-size="12" fill="#333" font-weight="bold" ></text>
-<text x="490" y="1099" text-anchor="start" font-size="12" fill="#333" font-weight="bold" >FU2 · 20 А</text>
+<text x="490" y="1099" text-anchor="start" font-size="12" fill="#333" font-weight="bold" >FU3</text>
 <text x="490" y="1158" text-anchor="start" font-size="12" fill="#333" font-weight="normal" >контакт K1</text>
 <text x="598" y="1240" text-anchor="end" font-size="13" fill="#333" font-weight="bold" >АКБ 12 В</text>
-<text x="486" y="1049" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >червоний 2,5</text>
+<text x="486" y="1049" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >Red 14#</text>
 <text x="810" y="1362" text-anchor="middle" font-size="13" fill="#333" font-weight="bold" >стартер</text>
 <text x="770" y="1284" text-anchor="middle" font-size="20" fill="#111" font-weight="bold" >M</text>
-<text x="873" y="1100" text-anchor="start" font-size="12" fill="#333" font-weight="normal" >конт. K3</text>
+<text x="873" y="1098" text-anchor="start" font-size="12" fill="#333" font-weight="normal" >конт. K3</text>
 <text x="864" y="1264" text-anchor="start" font-size="11" fill="#333" font-weight="normal" >втяг.</text>
 <text x="864" y="1278" text-anchor="start" font-size="11" fill="#333" font-weight="normal" >реле</text>
-<text x="650" y="1120" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >білий 1,5</text>
-<text x="866" y="1154" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >білий 2,5</text>
+<text x="572" y="672" text-anchor="end" font-size="11" fill="#555" font-weight="normal" >білий 1,5 · KDE12E</text>
+<text x="873" y="1114" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >Green 14#</text>
 <text x="981.0" y="1218" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >K3</text>
-<text x="1010" y="1060" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >жовтий 0,5</text>
+<text x="1010" y="1060" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >Gray 18#</text>
 <text x="1012" y="1330" text-anchor="middle" font-size="12" fill="#333" font-weight="bold" transform="rotate(-90 1012 1330)">темп. води</text>
-<text x="1066" y="1130" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >білий 0,5</text>
+<text x="1040" y="1130" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >білий 0,5 · KDE12E</text>
 <text x="1082" y="1338" text-anchor="middle" font-size="12" fill="#333" font-weight="bold" transform="rotate(-90 1082 1338)">тиск масла</text>
-<text x="1108" y="1190" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >корич. 0,5</text>
-<text x="700" y="1414" text-anchor="middle" font-size="12" fill="#555" font-weight="normal" >корпус (жовто-зелений 0,5)</text>
-<text x="1380" y="905" text-anchor="middle" font-size="16" fill="#fff" font-weight="bold" transform="rotate(-90 1380 905)">КОНТРОЛЕР ПАНЕЛІ · Digital Panel Controller</text>
-<text x="1196" y="525" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >напруга L</text>
-<text x="1196" y="565" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >напруга N</text>
-<text x="1196" y="615" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >струм</text>
-<text x="1196" y="655" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >струм</text>
-<text x="1196" y="705" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >ON · робота</text>
-<text x="1196" y="785" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >+12 В з ключа</text>
-<text x="1196" y="845" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >+12 В АКБ</text>
-<text x="1196" y="905" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >підігрів</text>
-<text x="1196" y="955" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >заряд (2-й)</text>
-<text x="1196" y="1005" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >заряд Charge</text>
-<text x="1196" y="1075" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >пуск · Start</text>
-<text x="1196" y="1145" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >темп. води</text>
-<text x="1196" y="1205" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >тиск масла</text>
-<text x="1196" y="1305" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >корпус</text>
+<text x="1108" y="1190" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >Brown 20#</text>
+<text x="700" y="1414" text-anchor="middle" font-size="12" fill="#555" font-weight="normal" >корпус (Yellow green 18#)</text>
+<text x="1380" y="905" text-anchor="middle" font-size="16" fill="#fff" font-weight="bold" transform="rotate(-90 1380 905)">ЦИФРОВИЙ МОДУЛЬ ПАНЕЛІ · Digital module PLY-MB-ATS-C</text>
+<text x="1198" y="525" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >напруга L</text>
+<text x="1320" y="525" text-anchor="start" font-size="11" fill="#39d98a" font-weight="bold" >вхід</text>
+<text x="1198" y="565" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >напруга N</text>
+<text x="1320" y="565" text-anchor="start" font-size="11" fill="#39d98a" font-weight="bold" >вхід</text>
+<text x="1198" y="615" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >струм</text>
+<text x="1320" y="615" text-anchor="start" font-size="11" fill="#39d98a" font-weight="bold" >вхід</text>
+<text x="1198" y="655" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >струм</text>
+<text x="1320" y="655" text-anchor="start" font-size="11" fill="#39d98a" font-weight="bold" >вхід</text>
+<text x="1198" y="705" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >ON · робота</text>
+<text x="1320" y="705" text-anchor="start" font-size="11" fill="#ff9f43" font-weight="bold" >вихід</text>
+<text x="1198" y="785" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >ON / +12 В</text>
+<text x="1320" y="785" text-anchor="start" font-size="11" fill="#39d98a" font-weight="bold" >вхід</text>
+<text x="1198" y="845" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >+12 В АКБ</text>
+<text x="1320" y="861" text-anchor="start" font-size="11" fill="#39d98a" font-weight="bold" >вхід</text>
+<text x="1198" y="905" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >підігрів·KDE12E</text>
+<text x="1320" y="921" text-anchor="start" font-size="11" fill="#ff9f43" font-weight="bold" >вихід</text>
+<text x="1198" y="955" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >сигнал START</text>
+<text x="1320" y="955" text-anchor="start" font-size="11" fill="#39d98a" font-weight="bold" >вхід</text>
+<text x="1198" y="1005" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >маховик W4</text>
+<text x="1320" y="1021" text-anchor="start" font-size="11" fill="#39d98a" font-weight="bold" >вхід</text>
+<text x="1198" y="1075" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >ST · пуск</text>
+<text x="1320" y="1075" text-anchor="start" font-size="11" fill="#ff9f43" font-weight="bold" >вихід</text>
+<text x="1198" y="1145" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >t° води·KDE12E</text>
+<text x="1320" y="1161" text-anchor="start" font-size="11" fill="#39d98a" font-weight="bold" >вхід</text>
+<text x="1198" y="1205" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >тиск масла</text>
+<text x="1320" y="1221" text-anchor="start" font-size="11" fill="#39d98a" font-weight="bold" >вхід</text>
+<text x="1198" y="1305" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >корпус</text>
 <rect x="1303.0" y="828" width="58" height="24" rx="12" fill="#fff" stroke="#7b3fa0" stroke-width="2.5"/>
 <text x="1332" y="845" text-anchor="middle" font-size="13" fill="#5b2a7a" font-weight="bold" >ATS·A</text>
-<rect x="1303.0" y="988" width="58" height="24" rx="12" fill="#fff" stroke="#7b3fa0" stroke-width="2.5"/>
-<text x="1332" y="1005" text-anchor="middle" font-size="13" fill="#5b2a7a" font-weight="bold" >ATS·L</text>
-<rect x="1299.0" y="1128" width="66" height="24" rx="12" fill="#fff" stroke="#7b3fa0" stroke-width="2.5" stroke-dasharray="5 4"/>
-<text x="1332" y="1145" text-anchor="middle" font-size="13" fill="#5b2a7a" font-weight="bold" >ATS·F?</text>
-<rect x="1303.0" y="1188" width="58" height="24" rx="12" fill="#fff" stroke="#7b3fa0" stroke-width="2.5"/>
-<text x="1332" y="1205" text-anchor="middle" font-size="13" fill="#5b2a7a" font-weight="bold" >ATS·J</text>
+<rect x="1299.0" y="988" width="66" height="24" rx="12" fill="#fff" stroke="#7b3fa0" stroke-width="2.5" stroke-dasharray="5 4"/>
+<text x="1332" y="1005" text-anchor="middle" font-size="13" fill="#5b2a7a" font-weight="bold" >ATS·L?</text>
+<rect x="1299.0" y="1188" width="66" height="24" rx="12" fill="#fff" stroke="#7b3fa0" stroke-width="2.5" stroke-dasharray="5 4"/>
+<text x="1332" y="1205" text-anchor="middle" font-size="13" fill="#5b2a7a" font-weight="bold" >ATS·J?</text>
 <rect x="1303.0" y="1288" width="58" height="24" rx="12" fill="#fff" stroke="#7b3fa0" stroke-width="2.5"/>
 <text x="1332" y="1305" text-anchor="middle" font-size="13" fill="#5b2a7a" font-weight="bold" >ATS·B</text>
-<rect x="667.0" y="1139" width="66" height="24" rx="12" fill="#fff" stroke="#7b3fa0" stroke-width="2.5" stroke-dasharray="5 4"/>
-<text x="700" y="1156" text-anchor="middle" font-size="13" fill="#5b2a7a" font-weight="bold" >ATS·K?</text>
-<text x="1410" y="528" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >Emergency Signal · сірий 0,5</text>
-<text x="1404" y="668" text-anchor="start" font-size="11" fill="#333" font-weight="normal" >авар.</text>
-<text x="1404" y="682" text-anchor="start" font-size="11" fill="#333" font-weight="normal" >кнопка</text>
-<text x="1512" y="596" text-anchor="start" font-size="13" fill="#333" font-weight="bold" >K2</text>
-<text x="1408" y="884" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >Overload Signal</text>
-<text x="1408" y="898" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >Output</text>
-<text x="1496" y="1120" text-anchor="middle" font-size="15" fill="#fff" font-weight="bold" transform="rotate(-90 1496 1120)">ДИСПЛЕЙ · Display</text>
-<text x="40" y="1452" text-anchor="start" font-size="16" fill="#111" font-weight="bold" >Чим наш KDE12STA відрізняється від цієї схеми</text>
-<text x="54" y="1478" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >• панель KI-MB(ATS)-D2-1 замість цього контролера: є режими MANUAL / AUTO та індикатори ELE.VOLT, ELE SUPPLY, GEN SUPPLY;</text>
-<text x="54" y="1500" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >• ключ має положення START, як на KDE11000E/EA — див. унизу (тут — лише вимикач живлення, стартер вмикає контролер через K3);</text>
-<text x="54" y="1522" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >• є роз'єм ATS I/O з входом контролю мережі й керуванням контакторами — на KDE12E цього немає; лінії блока АВР — унизу.</text>
-<text x="40" y="1556" text-anchor="start" font-size="13" fill="#666" font-weight="normal" >Тонкі темно-сірі лінії — дроти, колір яких на оригіналі не підписаний. Механічні зв'язки реле не показані: котушка й контакт підписані однаково (K1, K2, K3).</text>
+<rect x="742.0" y="1154" width="66" height="24" rx="12" fill="#fff" stroke="#7b3fa0" stroke-width="2.5" stroke-dasharray="5 4"/>
+<text x="775" y="1171" text-anchor="middle" font-size="13" fill="#5b2a7a" font-weight="bold" >ATS·K?</text>
+<text x="1412" y="526" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >Jerk signal input · Purple 20#</text>
+<text x="1500" y="576" text-anchor="start" font-size="11" fill="#333" font-weight="normal" >SB — 2-й контакт</text>
+<text x="1500" y="590" text-anchor="start" font-size="11" fill="#333" font-weight="normal" >аварійної кнопки</text>
+<text x="1412" y="842" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >Controlling signal</text>
+<text x="1412" y="884" text-anchor="start" font-size="11" fill="#555" font-weight="normal" >до блока АВР — смуга внизу</text>
+<text x="1496" y="1120" text-anchor="middle" font-size="15" fill="#fff" font-weight="bold" transform="rotate(-90 1496 1120)">ДИСПЛЕЙ · PLY-MB-D</text>
+<text x="40" y="1446" text-anchor="start" font-size="16" fill="#111" font-weight="bold" >Що тут звідки</text>
+<text x="54" y="1472" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >• основа — KDE11000E/EA single phase: та сама родина панелі PLY-MB-ATS (у нас KI-MB(ATS)), ключ OFF / ON / START, окремий блок АВР (у нас KI-MB-ATS-S…);</text>
+<text x="54" y="1494" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >• з KDE12E лишились вузли, яких на KDE11000E немає: свічки підігріву, датчик температури води, паливний електромагніт із двома обмотками;</text>
+<text x="54" y="1516" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >• нумерація контактів ключа й кольори дротів у нашому генераторі на місці не звірені.</text>
+<text x="40" y="1542" text-anchor="start" font-size="13" fill="#666" font-weight="normal" >Напрямок виводів модуля: зелений трикутник усередину — вхід, помаранчевий назовні — вихід (за підписами оригіналу: output / input / sample).</text>
+<text x="40" y="1562" text-anchor="start" font-size="13" fill="#666" font-weight="normal" >Тонкі темно-сірі лінії — дроти без підпису кольору. Механічні зв'язки реле не показані: котушка й контакт підписані однаково (K1, K2, K3).</text>
 <text x="1640" y="128" text-anchor="start" font-size="19" fill="#111" font-weight="bold" >Роз'єм ATS I/O — MIL 20-29, 17 контактів</text>
 <text x="1640" y="150" text-anchor="start" font-size="13" fill="#555" font-weight="normal" >Торець вилки кабелю (з гніздами), як на фото photos/ats-plug-face.png</text>
 <text x="1830" y="351" text-anchor="middle" font-size="13" fill="#8d7763" font-weight="bold" >20-29</text>
@@ -654,79 +667,79 @@
 <text x="2065" y="452" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >зсувається (START у schema.py).</text>
 <rect x="2065" y="488" width="58" height="24" rx="12" fill="#fff" stroke="#7b3fa0" stroke-width="2.5"/>
 <text x="2094" y="505" text-anchor="middle" font-size="13" fill="#5b2a7a" font-weight="bold" >ATS·J</text>
-<text x="2135" y="505" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >колір і замір збігаються зі схемою</text>
+<text x="2135" y="505" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >замір однозначний</text>
 <rect x="2065" y="522" width="66" height="24" rx="12" fill="#fff" stroke="#7b3fa0" stroke-width="2.5" stroke-dasharray="5 4"/>
 <text x="2098" y="539" text-anchor="middle" font-size="13" fill="#5b2a7a" font-weight="bold" >ATS·F?</text>
-<text x="2143" y="539" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >слабке припущення</text>
+<text x="2143" y="539" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >припущення за характером заміру</text>
 <text x="1648" y="574" text-anchor="start" font-size="12" fill="#666" font-weight="bold" >конт.</text>
 <text x="1690" y="574" text-anchor="start" font-size="12" fill="#666" font-weight="bold" >жила, напруга до корпусу</text>
 <text x="1945" y="574" text-anchor="middle" font-size="12" fill="#666" font-weight="bold" >опір до корпусу</text>
-<text x="2080" y="574" text-anchor="start" font-size="12" fill="#666" font-weight="bold" >чим це може бути</text>
+<text x="2080" y="574" text-anchor="start" font-size="12" fill="#666" font-weight="bold" >яка це лінія блока АВР (за замірами)</text>
 <text x="1662" y="626" text-anchor="middle" font-size="17" fill="#111" font-weight="bold" >A</text>
 <text x="1694" y="608" text-anchor="start" font-size="13" fill="#222" font-weight="bold" >червона</text>
 <text x="1884" y="608" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >12,6 В</text>
 <text x="1945.0" y="625" text-anchor="middle" font-size="13" fill="#1d5a2a" font-weight="bold" >джерело</text>
-<text x="2080" y="617" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >✔ +12 В від АКБ</text>
-<text x="2080" y="635" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >на KDE12E червоний = +12 В контролера</text>
+<text x="2080" y="617" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >✔ + АКБ (DC charging output)</text>
+<text x="2080" y="635" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >напруга акумулятора</text>
 <text x="1662" y="682" text-anchor="middle" font-size="17" fill="#111" font-weight="bold" >B</text>
 <text x="1694" y="664" text-anchor="start" font-size="13" fill="#222" font-weight="bold" >жовто-зелена</text>
 <text x="1884" y="664" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >0 В</text>
 <text x="1945.0" y="664" text-anchor="middle" font-size="12" fill="#555" font-weight="normal" >це і є корпус</text>
-<text x="2080" y="681" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >✔ земля (корпус)</text>
+<text x="2080" y="681" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >✔ корпус</text>
 <text x="1662" y="738" text-anchor="middle" font-size="17" fill="#111" font-weight="bold" >C</text>
 <text x="1694" y="720" text-anchor="start" font-size="13" fill="#222" font-weight="bold" >зелена</text>
 <text x="1884" y="720" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >0,3 В</text>
 <text x="1945.0" y="737" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >23 кОм</text>
-<text x="2080" y="729" text-anchor="start" font-size="14" fill="#555" font-weight="normal" >невідомо — добавка АВР</text>
-<text x="2080" y="747" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >не «підігрів»: там була б низькоомна котушка реле</text>
+<text x="2080" y="729" text-anchor="start" font-size="14" fill="#555" font-weight="normal" >вихід на котушку контактора?</text>
+<text x="2080" y="747" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >«зайва»: не вхід виміру й не корпус; призначення неясне</text>
 <text x="1662" y="794" text-anchor="middle" font-size="17" fill="#111" font-weight="bold" >D</text>
 <text x="1694" y="776" text-anchor="start" font-size="13" fill="#222" font-weight="bold" >жовта</text>
 <text x="1884" y="776" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >1,4 В</text>
 <text x="1945.0" y="793" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >10 МОм</text>
-<text x="2080" y="785" text-anchor="start" font-size="14" fill="#555" font-weight="normal" >невідомо — кандидат на вхід контролю мережі</text>
-<text x="2080" y="803" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >не «пуск»: там була б котушка реле K3</text>
+<text x="2080" y="785" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >вхід контролю мережі (Citizen AC input)</text>
+<text x="2080" y="803" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >пара з чорною: мегаоми — вхід виміру; найкращий кандидат</text>
 <text x="1662" y="850" text-anchor="middle" font-size="17" fill="#111" font-weight="bold" >E</text>
 <text x="1694" y="832" text-anchor="start" font-size="13" fill="#222" font-weight="bold" >синя</text>
 <text x="1884" y="832" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >6,9 В</text>
 <text x="1945.0" y="832" text-anchor="middle" font-size="13" fill="#111" font-weight="bold" >обрив (∞)</text>
-<text x="2080" y="841" text-anchor="start" font-size="14" fill="#555" font-weight="normal" >невідомо — вихід, що «висить»</text>
-<text x="2080" y="859" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >можливо, керування контактором шафи АВР</text>
+<text x="2080" y="841" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >вихід на котушку контактора KM1 / KM2</text>
+<text x="2080" y="859" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >розімкнений контакт реле: обрив і «плаваюча» напруга</text>
 <text x="1662" y="906" text-anchor="middle" font-size="17" fill="#111" font-weight="bold" >F</text>
 <text x="1694" y="888" text-anchor="start" font-size="13" fill="#222" font-weight="bold" >біла</text>
 <text x="1884" y="888" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >0,9 В</text>
 <text x="1945.0" y="905" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >57 кОм</text>
-<text x="2080" y="897" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >датчик температури води?</text>
-<text x="2080" y="915" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >холодний — розімкнений; або пара з сірою — вхід мережі</text>
+<text x="2080" y="897" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >зарядка ~15 В (AC charging input)?</text>
+<text x="2080" y="915" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >пара з сірою: входи випрямляча; запасний кандидат на мережу</text>
 <text x="1662" y="962" text-anchor="middle" font-size="17" fill="#111" font-weight="bold" >G</text>
 <text x="1694" y="944" text-anchor="start" font-size="13" fill="#222" font-weight="bold" >чорна</text>
 <text x="1884" y="944" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >0,9 В</text>
 <text x="1945.0" y="961" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >5 МОм</text>
-<text x="2080" y="953" text-anchor="start" font-size="14" fill="#555" font-weight="normal" >невідомо — кандидат на вхід контролю мережі</text>
-<text x="2080" y="971" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >мегаоми типові для прямого вимірювання 230 В</text>
+<text x="2080" y="953" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >вхід контролю мережі (Citizen AC input)</text>
+<text x="2080" y="971" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >пара з жовтою</text>
 <text x="1662" y="1018" text-anchor="middle" font-size="17" fill="#111" font-weight="bold" >H</text>
 <text x="1694" y="1000" text-anchor="start" font-size="13" fill="#222" font-weight="bold" >сіра</text>
 <text x="1884" y="1000" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >0,9 В</text>
 <text x="1945.0" y="1017" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >57 кОм</text>
-<text x="2080" y="1009" text-anchor="start" font-size="14" fill="#555" font-weight="normal" >невідомо — симетрична з білою</text>
-<text x="2080" y="1027" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >пара біла + сіра — кандидат на вхід мережі</text>
+<text x="2080" y="1009" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >зарядка ~15 В (AC charging input)?</text>
+<text x="2080" y="1027" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >пара з білою: показники точно такі самі</text>
 <text x="1662" y="1074" text-anchor="middle" font-size="17" fill="#111" font-weight="bold" >J</text>
 <text x="1694" y="1056" text-anchor="start" font-size="13" fill="#222" font-weight="bold" >коричнева</text>
 <text x="1884" y="1056" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >0,1 В</text>
 <text x="1945.0" y="1073" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >0 Ом</text>
-<text x="2080" y="1065" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >✔ датчик тиску масла</text>
-<text x="2080" y="1083" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >на заглушеному двигуні замкнений на корпус</text>
+<text x="2080" y="1065" text-anchor="start" font-size="14" fill="#555" font-weight="normal" >на корпусі — не лінія блока АВР</text>
+<text x="2080" y="1083" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >спільний дріт котушок контакторів або датчик тиску масла</text>
 <text x="1662" y="1130" text-anchor="middle" font-size="17" fill="#111" font-weight="bold" >K</text>
 <text x="1694" y="1112" text-anchor="start" font-size="13" fill="#222" font-weight="bold" >рожева</text>
 <text x="1884" y="1112" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >0,1 В</text>
 <text x="1945.0" y="1129" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >0 Ом</text>
-<text x="2080" y="1121" text-anchor="start" font-size="14" fill="#333" font-weight="normal" >можливо, втягувальне реле стартера</text>
-<text x="2080" y="1139" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >KDE11000E: Pink 20# — starting electric magnet</text>
+<text x="2080" y="1121" text-anchor="start" font-size="14" fill="#555" font-weight="normal" >на корпусі — не лінія блока АВР</text>
+<text x="2080" y="1139" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >спільний дріт котушок або втягувальне реле стартера</text>
 <text x="1662" y="1186" text-anchor="middle" font-size="17" fill="#111" font-weight="bold" >L</text>
 <text x="1694" y="1168" text-anchor="start" font-size="13" fill="#222" font-weight="bold" >помаранчева</text>
 <text x="1884" y="1168" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >0,1 В</text>
 <text x="1945.0" y="1185" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >1 Ом</text>
-<text x="2080" y="1177" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >✔ «Charge» — обмотка зарядного генератора</text>
-<text x="2080" y="1195" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >близько 1 Ом до корпусу через обмотку</text>
+<text x="2080" y="1177" text-anchor="start" font-size="14" fill="#555" font-weight="normal" >1 Ом до корпусу — не лінія блока АВР</text>
+<text x="2080" y="1195" text-anchor="start" font-size="12" fill="#777" font-weight="normal" >обмотка: зарядна (Charge) або головна, якщо N на корпусі</text>
 <text x="1662" y="1242" text-anchor="middle" font-size="17" fill="#111" font-weight="bold" >M</text>
 <text x="1696" y="1225" text-anchor="start" font-size="13" fill="#777" font-weight="normal" >пропуск — жили немає</text>
 <text x="1684" y="1323" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >0…1 Ом — на корпусі через контакт або обмотку</text>
@@ -794,7 +807,7 @@
 <text x="1950" y="2094" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• навантаження контакту G-start (тому котушка 12 В);</text>
 <text x="1950" y="2114" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• чи вистачить струму RSD_12V_out для котушки.</text>
 <text x="40" y="2194" text-anchor="start" font-size="22" fill="#111" font-weight="bold" >Блок АВР і ключ — за схемою KDE11000E/EA single phase (document.pdf, с. 25)</text>
-<text x="40" y="2220" text-anchor="start" font-size="15" fill="#555" font-weight="normal" >На KDE11000E блок АВР — окремий модуль. У нашого KDE12STA його роль, імовірно, виконує панель KI-MB(ATS), а ці лінії виведені на роз'єм ATS I/O (припущення).</text>
+<text x="40" y="2220" text-anchor="start" font-size="15" fill="#555" font-weight="normal" >Блок АВР — окремий модуль PLY-MB-ATS-S1 усередині генератора (у нашій родині — KI-MB-ATS-S…). Контактори KM1, KM2 і трансформатор TC у нас, імовірно, у зовнішній шафі, а лінії до них ідуть через роз'єм ATS I/O (припущення).</text>
 <text x="40" y="2242" text-anchor="start" font-size="15" fill="#555" font-weight="normal" >Кольори — внутрішнього джгута Kipor (двоколірні жили); у подовжувальному кабелі жили однотонні, тож колір до кольору не зіставляється.</text>
 <text x="1310" y="2288" text-anchor="end" font-size="18" fill="#fff" font-weight="bold" >БЛОК АВР</text>
 <text x="1310" y="2304" text-anchor="end" font-size="11" fill="#d9cdf0" font-weight="normal" >ATS controlling module</text>
@@ -809,16 +822,16 @@
 <text x="655" y="2391" text-anchor="middle" font-size="11" fill="#333" font-weight="bold" >KM2 (НЗ) — блокування</text>
 <text x="830" y="2396" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >Brown blue 20#</text>
 <text x="830" y="2457" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >Purple gray 20#</text>
-<text x="1016" y="2410" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >котушка KM1</text>
-<text x="1016" y="2442" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >Citizen supplying output</text>
+<text x="1016" y="2410" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >Citizen supplying output</text>
+<text x="1016" y="2442" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >живлення котушки KM1</text>
 <text x="240" y="2507" text-anchor="end" font-size="15" fill="#111" font-weight="bold" >KM2</text>
 <text x="240" y="2525" text-anchor="end" font-size="12" fill="#555" font-weight="normal" >контактор генератора</text>
 <text x="400" y="2486" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >Pink blue 20#</text>
 <text x="655" y="2481" text-anchor="middle" font-size="11" fill="#333" font-weight="bold" >KM1 (НЗ) — блокування</text>
 <text x="830" y="2486" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >Yellow blue 20#</text>
 <text x="830" y="2547" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >Purple black 20#</text>
-<text x="1016" y="2500" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >котушка KM2</text>
-<text x="1016" y="2532" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >Generator supplying output</text>
+<text x="1016" y="2500" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >Generator supplying output</text>
+<text x="1016" y="2532" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >живлення котушки KM2</text>
 <text x="625" y="2599" text-anchor="middle" font-size="15" fill="#111" font-weight="bold" >TC</text>
 <text x="625" y="2617" text-anchor="middle" font-size="12" fill="#333" font-weight="normal" >220 / 15 В</text>
 <text x="830" y="2637" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >Blue white 20#</text>
@@ -843,11 +856,11 @@
 <text x="1525" y="2440" text-anchor="middle" font-size="16" fill="#fff" font-weight="bold" >ПАНЕЛЬ</text>
 <text x="1525" y="2462" text-anchor="middle" font-size="12" fill="#c9d6ee" font-weight="normal" >Digital panel display</text>
 <text x="1385" y="2430" text-anchor="middle" font-size="12" fill="#555" font-weight="normal" >Controlling signal</text>
-<text x="1350" y="2580" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >Разом 12 ліній; у нашому кабелі</text>
-<text x="1350" y="2600" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >11 жил і один пропуск.</text>
-<text x="1350" y="2630" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >Напруга генератора на роз'ємі нам</text>
-<text x="1350" y="2650" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >може бути не потрібна: панель</text>
-<text x="1350" y="2670" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >вимірює її всередині.</text>
+<text x="1350" y="2580" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >Лінії генератора (2) лишаються</text>
+<text x="1350" y="2601" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >всередині. На роз'єм мають іти 10:</text>
+<text x="1350" y="2622" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >+ АКБ, корпус, KM1 × 2, KM2 × 2,</text>
+<text x="1350" y="2643" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >зарядка × 2, мережа × 2.</text>
+<text x="1350" y="2664" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >У нашому кабелі — 11 жил.</text>
 <text x="1760" y="2300" text-anchor="start" font-size="17" fill="#111" font-weight="bold" >Ключ SA — 5 контактів: OFF / ON / START (як у нас)</text>
 <text x="1895.0" y="2348" text-anchor="middle" font-size="16" fill="#111" font-weight="bold" >1</text>
 <text x="1965.0" y="2348" text-anchor="middle" font-size="16" fill="#111" font-weight="bold" >2</text>
