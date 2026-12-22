@@ -5,7 +5,7 @@ import math
 import sys
 
 out = sys.argv[1] if len(sys.argv) > 1 else "schema.svg"
-W, H = 2500, 2850
+W, H = 2500, 3640
 
 # ---------------------------------------------------------------- дані
 # Жили подовжувального кабелю в тому порядку, як їх записано влітку:
@@ -735,6 +735,125 @@ for i, t_ in enumerate(["• реле «запалювання» замикає 
     text(KX0, ky2 + 24 + i * 22, t_, 13, fill="#333")
 text(KX0, ky2 + 130, "Не перевірено: кольори й нумерацію на нашому ключі треба звірити на місці.", 13, fill="#b00020")
 text(KX0, ky2 + 152, "Трифазна KDE12000EA3/TA3 (с. 29) має такий самий блок АВР і такий самий ключ.", 13, fill="#555")
+
+# ================================================================= КОЛОДКИ МОДУЛІВ: за фото продавців
+CY0 = 2850
+lay_part.append(f'<path d="M 40 {CY0} H {W-40}" stroke="#ccc" stroke-width="2" stroke-dasharray="6 6"/>')
+text(40, CY0 + 44, "Колодки модулів — за фото продавців: ідея компонування, не наш екземпляр", 22, weight="bold")
+text(40, CY0 + 70, "Жили модулів однотонні, на схемах — кольори джгута генератора, тож колір до кольору не зіставляється: зіставлено групи ліній. Кольори й розкладка в нашому генераторі можуть бути трохи інші.", 15, fill="#555")
+
+
+def conn_face(x, cy, cols, rows, kind, n=None):
+    """Колодка з лицьового боку. kind: m — штирі, f — гніздо, wide — два широкі ножі, t — 2 + 1.
+    n — скільки контактів зайнято (решта місць порожні)."""
+    cs = 16
+    if kind == "wide":
+        w, h = 52, 34
+    else:
+        w, h = cols * cs + 12, rows * cs + 12
+    lay_part.append(f'<rect x="{x}" y="{cy-h/2}" width="{w}" height="{h}" rx="5" fill="#f6f3e6" stroke="#222" stroke-width="2.5"/>')
+    if kind == "wide":
+        for k in range(2):
+            lay_part.append(f'<rect x="{x+13+k*20}" y="{cy-10}" width="6" height="20" fill="#c9a227" stroke="#6b5510" stroke-width="1"/>')
+        return w
+    cells = [(c, r) for r in range(rows) for c in range(cols)]
+    if kind == "t":
+        cells = [(0, 0), (1, 0), (0.5, 1)]
+    for i, (c, r) in enumerate(cells):
+        px, py = x + 6 + c * cs + cs / 2, cy - h / 2 + 6 + r * cs + cs / 2
+        if n is not None and i >= n:
+            lay_part.append(f'<rect x="{px-4}" y="{py-4}" width="8" height="8" fill="none" stroke="#bbb" stroke-width="1"/>')
+        elif kind == "m":
+            lay_part.append(f'<rect x="{px-2.5}" y="{py-5.5}" width="5" height="11" fill="#c9a227" stroke="#6b5510" stroke-width="1"/>')
+        else:
+            lay_part.append(f'<rect x="{px-4.5}" y="{py-4.5}" width="9" height="9" fill="#555" stroke="#222" stroke-width="1"/>')
+    return w
+
+
+def pigtail(x1, x2, cy, cols_):
+    """Пучок жил від модуля до колодки; порожній список — жили на фото не видно."""
+    if not cols_:
+        wire([(x1, cy), (x2, cy)], "unk", 3, dashed=True)
+        return
+    n = len(cols_)
+    for k, c in enumerate(cols_):
+        y = cy + (k - (n - 1) / 2) * 9
+        wire([(x1, y), (x2, y)], c, 4)
+
+
+# --- модуль керування C2
+QX, QT, QW = 60, CY0 + 112, 230
+ROW = 62
+QB = QT + 9 * ROW + 26
+block(QX, QT, QW, QB - QT, "#16305f", "#0b1b3a", 12)
+text(QX + 20, QT + 34, "A0 · МОДУЛЬ", 17, fill="#fff", weight="bold")
+text(QX + 20, QT + 56, "KI-MB(ATS)-C2", 17, fill="#fff", weight="bold")
+text(QX + 20, QT + 82, "9 колодок, близько 43 місць", 12, fill="#c9d6f2")
+text(QX + 20, QT + 100, "+ шлейф на дисплей A1", 12, fill="#c9d6f2")
+text(QX + 20, QB - 62, "усередині: два однакові", 12, fill="#c9d6f2")
+text(QX + 20, QB - 45, "малі трансформатори,", 12, fill="#c9d6f2")
+text(QX + 20, QB - 28, "одне мале реле", 12, fill="#c9d6f2")
+C2CON = [
+    ("1", "2 широкі ножі, штирі", (2, 1, "wide"), ["black", "black"], "товсті чорні", "силова пара — не визначено", None),
+    ("2", "2 × 2, гніздо", (2, 2, "f"), ["green"], "зелені", "не визначено", None),
+    ("3", "2 × 2, штирі, з паперовою биркою", (2, 2, "m"), [], "жили не видно", "не визначено; єдина позначена колодка", None),
+    ("4", "2 контакти, мала", (2, 1, "m"), [], "жили не видно", "пара: вимір струму або аварійна кнопка", None),
+    ("5", "3 × 3, штирі", (3, 3, "m"), ["red", "black", "green"], "червоні, чорні, зелені", "основний джгут генератора", None),
+    ("6", "2 × 3, гніздо", (3, 2, "f"), [], "жили не видно", "основний джгут генератора", None),
+    ("7", "3 контакти (2 + 1), гніздо", (2, 2, "t"), [], "жили не видно", "не визначено", None),
+    ("8", "3 × 3, гніздо", (3, 3, "f"), ["red", "black"], "червоні, чорні", "основний джгут генератора", None),
+    ("9", "2 × 2, штирі, окремий пучок", (2, 2, "m"), ["black", "black", "blue", "blue"], "2 чорні + 2 сині", "два входи 230 В: генератор і мережа", "key"),
+]
+FX = 440
+for i, (num, form, (cc, rr, kind), cols_, seen, what, mark) in enumerate(C2CON):
+    cy = QT + 44 + i * ROW
+    pigtail(QX + QW, FX, cy, cols_)
+    fw = conn_face(FX, cy, cc, rr, kind)
+    lay_part.append(f'<circle cx="{QX+QW+34}" cy="{cy}" r="14" fill="#fff" stroke="#16305f" stroke-width="2.5"/>')
+    text(QX + QW + 34, cy + 5, num, 14, "middle", "#16305f", "bold")
+    text(FX + 84, cy - 4, form, 14, weight="bold")
+    text(FX + 84, cy + 15, f"{seen} → {what}", 13, fill="#b00020" if mark else "#444", weight="bold" if mark else "normal")
+text(QX, QB + 30, "Для C2 показано кольори жил, які видно на фото, а не їх кількість (крім колодки 9).", 13, fill="#666")
+text(QX, QB + 50, "За схемою KDE16STA у модуля з дисплеєм 16 ліній — трьох колодок на 9 + 9 + 6 місць для них вистачає; решта — АВР.", 13, fill="#666")
+
+# --- блок АВР S2
+SX, ST_, SW = 1300, CY0 + 112, 270
+SROW = 104
+SB_ = ST_ + 4 * SROW + 70
+block(SX, ST_, SW, SB_ - ST_, "#5b3f8c", "#2f1d52", 12)
+text(SX + 20, ST_ + 32, "БЛОК АВР", 17, fill="#fff", weight="bold")
+text(SX + 20, ST_ + 54, "KI-MB-ATS-S2", 17, fill="#fff", weight="bold")
+text(SX + 20, ST_ + 76, "4 колодки, 16–17 жил на 18 місць", 12, fill="#d9cdf0")
+S2CON = [
+    ("слабкострумова частина", "2 × 2 · штирі чи гніздо — не видно", (2, 2, "m", None), ["grey", "grey", "black", "red"], "2 сірі, чорна, червона",
+     "Controlling signal — зв'язок із модулем C2", False),
+    ("радіатор, випрямляч", "2 × 3, штирі", (3, 2, "m", 5), ["black", "red", "red", "green", "blue"], "чорна, 2 червоні, зелена, синя (5–6 жил)",
+     "зарядка АКБ: DC charging output і AC charging input ~15 В", False),
+    ("трансформатор", "2 × 2, штирі, три контакти", (2, 2, "m", 3), ["blue", "blue", "red"], "2 сині, червона",
+     "вхід 230 В: Citizen AC input або Generator AC signal", False),
+    ("два реле й запобіжник", "2 × 2 · штирі чи гніздо — не видно", (2, 2, "f", None), ["green", "green", "grey", "grey"], "2 зелені, 2 сірі",
+     "котушки KM1 і KM2: Citizen / Generator supplying output", True),
+]
+SFX = SX + SW + 170
+for i, (zone, form, (cc, rr, kind, nn), cols_, seen, what, sure) in enumerate(S2CON):
+    cy = ST_ + 110 + i * SROW
+    pigtail(SX + SW, SFX, cy, cols_)
+    conn_face(SFX, cy, cc, rr, kind, nn)
+    text(SX + SW - 16, cy - 2, "на платі:", 11, "end", "#d9cdf0")
+    text(SX + SW - 16, cy + 15, zone, 13, "end", "#fff", "bold")
+    text(SFX + 84, cy - 22, form, 14, weight="bold")
+    text(SFX + 84, cy - 3, seen, 13, fill="#444")
+    text(SFX + 84, cy + 17, "→ " + what, 13, fill="#5b3f8c", weight="bold")
+    text(SFX + 84, cy + 35, "найпевніше: дві пари біля двох реле" if sure else "за місцем на платі", 12, fill="#1e8a4c" if sure else "#888")
+NX2, NY2 = SX, SB_ + 34
+text(NX2, NY2, "Що з цього випливає", 16, weight="bold")
+for i, (t_, col) in enumerate([
+        ("• За схемою KDE11000E/EA у блока АВР 12 ліній і сигнал керування на панель; якщо сигнал керування — 4 жили, виходить 16. Сходиться.", "#333"),
+        ("• Колодка 9 модуля C2: окремий чорно-синій пучок, два трансформатори, панель показує ELE.VOLT — схоже, мережу міряє сам модуль C2.", "#333"),
+        ("• Тоді вхід контролю мережі на ATS I/O — первинна обмотка малого трансформатора: між двома жилами сотні Ом — одиниці кОм, до корпусу — обрив.", "#b00020"),
+        ("• Не перевірено: це фото чужих блоків; контакти, кольори й те, де блок АВР стоїть у KDE12STA, треба звіряти на нашому генераторі.", "#b00020")]):
+    text(NX2, NY2 + 26 + i * 22, t_, 13, fill=col)
+
 
 # ---------------------------------------------------------------- збирання
 o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="DejaVu Sans, Arial, sans-serif">',
