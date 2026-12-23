@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2500 4530" width="2500" height="4530" font-family="DejaVu Sans, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2500 4520" width="2500" height="4520" font-family="DejaVu Sans, Arial, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
-<rect x="1580" y="3874" width="460" height="477" rx="14" fill="#fff" stroke="#1f6f43" stroke-width="2" stroke-dasharray="8 6"/>
-<rect x="1330" y="3888" width="230" height="449" rx="14" fill="#f1f1f1" stroke="#999" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="1760" y="3874" width="300" height="390" rx="14" fill="#fff" stroke="#1f6f43" stroke-width="2" stroke-dasharray="8 6"/>
+<rect x="1580" y="3880" width="160" height="348" rx="14" fill="#f1f1f1" stroke="#999" stroke-width="2" stroke-dasharray="8 6"/>
 <path d="M 360 180 L 980 180" fill="none" stroke="#222" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 360 180 L 980 180" fill="none" stroke="#d62f2f" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 1040 180 L 1505 180" fill="none" stroke="#222" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
@@ -318,28 +318,49 @@
 <path d="M 1570 3388.5 L 1740 3388.5" fill="none" stroke="#9a9a9a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 1570 3397.5 L 1740 3397.5" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 1570 3397.5 L 1740 3397.5" fill="none" stroke="#9a9a9a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 70 4035 L 215 4035" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 70 4035 L 215 4035" fill="none" stroke="#d62f2f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 285 4035 L 612 4035" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 285 4035 L 612 4035" fill="none" stroke="#f4f4f4" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 768 4035 L 960 4035" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 768 4035 L 960 4035" fill="none" stroke="#f08a24" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 690 4065 L 690 4225 L 960 4225" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 690 4065 L 690 4225 L 960 4225" fill="none" stroke="#f29bbd" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 430 4035 L 430 3920 L 565 3920" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 430 4035 L 430 3920 L 565 3920" fill="none" stroke="#f4f4f4" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 635 3920 L 1870 3920" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 635 3920 L 1870 3920" fill="none" stroke="#f4f4f4" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 860 4035 L 860 3965 L 1040 3965" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 860 4035 L 860 3965 L 1040 3965" fill="none" stroke="#f08a24" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 1100 3965 L 1980 3965 L 1980 3920 L 1930 3920" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 1100 3965 L 1980 3965 L 1980 3920 L 1930 3920" fill="none" stroke="#f08a24" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 860 4225 L 860 4305 L 1640 4305" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 860 4225 L 860 4305 L 1640 4305" fill="none" stroke="#f29bbd" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 1640 3965 L 1640 4100" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 1640 3965 L 1640 4100" fill="none" stroke="#f08a24" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 1640 4150 L 1640 4305" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 1640 4150 L 1640 4305" fill="none" stroke="#f29bbd" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 70 4020 L 215 4020" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 70 4020 L 215 4020" fill="none" stroke="#d62f2f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 285 4020 L 612 4020" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 285 4020 L 612 4020" fill="none" stroke="#f4f4f4" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 768 4020 L 1010 4020" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 768 4020 L 1010 4020" fill="none" stroke="#f08a24" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 430 4020 L 430 3940 L 620 3940" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 430 4020 L 430 3940 L 620 3940" fill="none" stroke="#f4f4f4" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 680 3940 L 870 3940 L 870 4020" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 680 3940 L 870 3940 L 870 4020" fill="none" stroke="#f08a24" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 690 4050 L 690 4220 L 1010 4220" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 690 4050 L 690 4220 L 1010 4220" fill="none" stroke="#f29bbd" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 940 4020 L 940 4100" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 940 4020 L 940 4100" fill="none" stroke="#f08a24" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 940 4150 L 940 4220" fill="none" stroke="#222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 940 4150 L 940 4220" fill="none" stroke="#f29bbd" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1420 4002 L 1440 4002" fill="none" stroke="#222" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1420 4002 L 1440 4002" fill="none" stroke="#4a5560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1420 4062 L 1440 4062" fill="none" stroke="#222" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1420 4062 L 1440 4062" fill="none" stroke="#4a5560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 340 4020 L 340 4315 L 485 4315" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 340 4020 L 340 4315 L 485 4315" fill="none" stroke="#f4f4f4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 555 4315 L 700 4315" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 555 4315 L 700 4315" fill="none" stroke="#f4f4f4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 760 4315 L 1330 4315 L 1330 4105" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 760 4315 L 1330 4315 L 1330 4105" fill="none" stroke="#f4f4f4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1290 4070 L 1268 4070" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1290 4070 L 1268 4070" fill="none" stroke="#2e9e4f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1290 4070 L 1268 4070" fill="none" stroke="#f4d21f" stroke-width="4" stroke-linejoin="round" stroke-dasharray="9 11"/>
+<path d="M 1330 4175 L 1400 4175" fill="none" stroke="#222" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 8"/>
+<path d="M 1330 4175 L 1400 4175" fill="none" stroke="#f4f4f4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 8"/>
+<path d="M 1560 3997 L 1850 3997" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1560 3997 L 1850 3997" fill="none" stroke="#4a5560" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1560 4007 L 1850 4007" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1560 4007 L 1850 4007" fill="none" stroke="#4a5560" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1560 4057 L 1850 4057" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1560 4057 L 1850 4057" fill="none" stroke="#4a5560" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1560 4067 L 1850 4067" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1560 4067 L 1850 4067" fill="none" stroke="#4a5560" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1560 4170 L 1850 4170" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 8"/>
+<path d="M 1560 4170 L 1850 4170" fill="none" stroke="#4a5560" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 8"/>
+<path d="M 1560 4180 L 1850 4180" fill="none" stroke="#222" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 8"/>
+<path d="M 1560 4180 L 1850 4180" fill="none" stroke="#4a5560" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 8"/>
 <rect x="60" y="110" width="300" height="235" rx="10" fill="#1c4fa0" stroke="#0d2c5e" stroke-width="2"/>
 <rect x="85" y="170" width="80" height="150" rx="6" fill="#e9eef8" stroke="#0d2c5e" stroke-width="2"/>
 <path d="M 700 180 a 15 17 0 0 1 30 0 a 15 17 0 0 1 30 0" fill="none" stroke="#222" stroke-width="4"/>
@@ -707,31 +728,39 @@
 <rect x="1749.5" y="3387.5" width="9" height="9" fill="#555" stroke="#222" stroke-width="1"/>
 <rect x="1765.5" y="3387.5" width="9" height="9" fill="#555" stroke="#222" stroke-width="1"/>
 <path d="M 40 3770 H 2460" stroke="#ccc" stroke-width="2" stroke-dasharray="6 6"/>
-<rect x="215.0" y="4024.0" width="70" height="22" rx="5" fill="#e9e9e9" stroke="#222" stroke-width="2.5"/>
-<circle cx="430" cy="4035" r="7" fill="#222"/>
-<rect x="590" y="4005" width="200" height="60" rx="12" fill="#fff5f5" stroke="#b00020" stroke-width="3"/>
-<circle cx="612" cy="4035" r="6.5" fill="#fff" stroke="#b00020" stroke-width="3"/>
-<circle cx="768" cy="4035" r="6.5" fill="#fff" stroke="#b00020" stroke-width="3"/>
-<circle cx="690" cy="4065" r="6.5" fill="#fff" stroke="#b00020" stroke-width="3"/>
-<circle cx="860" cy="4035" r="7" fill="#222"/>
-<circle cx="860" cy="4225" r="7" fill="#222"/>
-<rect x="960" y="3998" width="240" height="272" rx="12" fill="#16305f" stroke="#0b1b3a" stroke-width="2"/>
-<circle cx="960" cy="4035" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
-<circle cx="960" cy="4225" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
-<rect x="565.0" y="3909.0" width="70" height="22" rx="5" fill="#e9e9e9" stroke="#222" stroke-width="2.5"/>
-<rect x="1040" y="3956" width="60" height="18" fill="#fff"/>
-<path d="M 1040 3965 L 1097 3965" stroke="#222" stroke-width="4" stroke-linecap="round"/>
-<circle cx="1040" cy="3965" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/><circle cx="1100" cy="3965" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/>
-<rect x="1870" y="3911" width="60" height="18" fill="#fff"/>
-<path d="M 1870 3920 L 1927 3903" stroke="#222" stroke-width="4" stroke-linecap="round"/>
-<circle cx="1870" cy="3920" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/><circle cx="1930" cy="3920" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/>
-<circle cx="1640" cy="3965" r="7" fill="#222"/>
-<rect x="1631" y="4100" width="18" height="50" fill="#fff"/>
-<path d="M 1640 4150 L 1623 4103" stroke="#222" stroke-width="4" stroke-linecap="round"/>
-<circle cx="1640" cy="4100" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/><circle cx="1640" cy="4150" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/>
-<rect x="1790" y="4020" width="230" height="250" rx="12" fill="#1f6f43" stroke="#0e3b23" stroke-width="2"/>
-<path d="M 1900 3934 V 4020" stroke="#666" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
-<path d="M 1660 4125 H 1790" stroke="#666" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
+<rect x="215.0" y="4009.0" width="70" height="22" rx="5" fill="#e9e9e9" stroke="#222" stroke-width="2.5"/>
+<circle cx="340" cy="4020" r="7" fill="#222"/>
+<circle cx="430" cy="4020" r="7" fill="#222"/>
+<rect x="590" y="3990" width="200" height="60" rx="12" fill="#fff5f5" stroke="#b00020" stroke-width="3"/>
+<circle cx="612" cy="4020" r="6.5" fill="#fff" stroke="#b00020" stroke-width="3"/>
+<circle cx="768" cy="4020" r="6.5" fill="#fff" stroke="#b00020" stroke-width="3"/>
+<circle cx="690" cy="4050" r="6.5" fill="#fff" stroke="#b00020" stroke-width="3"/>
+<circle cx="870" cy="4020" r="7" fill="#222"/>
+<circle cx="940" cy="4020" r="7" fill="#222"/>
+<rect x="620" y="3931" width="60" height="18" fill="#fff"/>
+<path d="M 620 3940 L 677 3923" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<circle cx="620" cy="3940" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/><circle cx="680" cy="3940" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="931" y="4100" width="18" height="50" fill="#fff"/>
+<path d="M 940 4150 L 923 4103" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<circle cx="940" cy="4100" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/><circle cx="940" cy="4150" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="940" cy="4220" r="7" fill="#222"/>
+<rect x="1010" y="3975" width="220" height="295" rx="12" fill="#16305f" stroke="#0b1b3a" stroke-width="2"/>
+<circle cx="1010" cy="4020" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
+<circle cx="1010" cy="4220" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
+<rect x="1290" y="3900" width="130" height="205" rx="12" fill="#7a4a12" stroke="#3d2508" stroke-width="2"/>
+<rect x="1440" y="3900" width="120" height="205" rx="12" fill="#5b3a8c" stroke="#2e1b4d" stroke-width="2"/>
+<circle cx="1560" cy="4002" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
+<circle cx="1560" cy="4062" r="7" fill="#e7c65a" stroke="#7a6212" stroke-width="1.5"/>
+<rect x="485.0" y="4304.0" width="70" height="22" rx="5" fill="#e9e9e9" stroke="#222" stroke-width="2.5"/>
+<rect x="700" y="4306" width="60" height="18" fill="#fff"/>
+<path d="M 700 4315 L 757 4315" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+<circle cx="700" cy="4315" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/><circle cx="760" cy="4315" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<path d="M 1268 4070 v 14 M 1248 4084 h 40 M 1255 4092 h 26 M 1262 4100 h 12" stroke="#222" stroke-width="4" fill="none" stroke-linecap="round"/>
+<rect x="1400" y="4143" width="160" height="64" rx="10" fill="#fff" stroke="#888" stroke-width="2" stroke-dasharray="8 6"/>
+<circle cx="1330" cy="4175" r="5" fill="#222"/>
+<rect x="1788" y="3989" width="38" height="16" rx="3" fill="#e9e9e9" stroke="#222" stroke-width="2"/>
+<rect x="1788" y="4049" width="38" height="16" rx="3" fill="#e9e9e9" stroke="#222" stroke-width="2"/>
+<rect x="1850" y="3930" width="195" height="300" rx="12" fill="#1f6f43" stroke="#0e3b23" stroke-width="2"/>
 <text x="40" y="44" text-anchor="start" font-size="24" fill="#111" font-weight="bold" >Kipor KDE12STA — робоча схема за KDE16STA / KDE19STA (той самий модуль KI-MB(ATS)-C2) і роз'єм ATS I/O</text>
 <text x="40" y="72" text-anchor="start" font-size="15" fill="#555" font-weight="normal" >Ліворуч — будова за схемою KDE16STA / KDE19STA (kde16ea.pdf, с. 33): модуль A0, дисплей A1, реле KA1–KA3. Кольорів дротів там немає — вони з KDE11000E/EA (document.pdf, с. 25). Праворуч — вилка кабелю ATS I/O із замірами.</text>
 <text x="210" y="138" text-anchor="middle" font-size="17" fill="#fff" font-weight="bold" >Генератор</text>
@@ -1186,60 +1215,83 @@
 <text x="1300" y="3552" text-anchor="start" font-size="13" fill="#b00020" font-weight="normal" >• Тоді вхід контролю мережі на ATS I/O — первинна обмотка малого трансформатора: між двома жилами сотні Ом — одиниці кОм, до корпусу — обрив.</text>
 <text x="1300" y="3574" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• Дисплей має окрему колодку на 2 контакти; за схемою KDE16STA у дисплея рівно дві зовнішні лінії — сигнал «пуск» від ключа й корпус.</text>
 <text x="1300" y="3596" text-anchor="start" font-size="13" fill="#b00020" font-weight="normal" >• Не перевірено: це фото чужих блоків; контакти, кольори й те, де блок АВР стоїть у KDE12STA, треба звіряти на нашому генераторі.</text>
-<text x="40" y="3814" text-anchor="start" font-size="22" fill="#111" font-weight="bold" >Основний план: пристрій у будинку, до генератора три жили — вхід 12 В, вихід 12 В, старт</text>
-<text x="40" y="3840" text-anchor="start" font-size="15" fill="#555" font-weight="normal" >У будинку ESP32-C6 і два реле замикають жили між собою, як ключ. Біля генератора лише запобіжник і тумблер: там спека, вібрація й волога, а металевий кожух глушить радіо.</text>
-<text x="40" y="3862" text-anchor="start" font-size="15" fill="#555" font-weight="normal" >Ключ лишається на місці в положенні OFF; поки K1 розімкнене, панель знеструмлена й акумулятор не садить. Кольори дротів — зі схеми KDE11000E/EA, на нашому ключі їх треба звірити.</text>
-<text x="70" y="4019" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >+ АКБ</text>
-<text x="250" y="4017" text-anchor="middle" font-size="12" fill="#333" font-weight="bold" >FU1</text>
-<text x="330" y="4057" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >White 18#</text>
-<text x="690" y="4097" text-anchor="end" font-size="13" fill="#b00020" font-weight="bold" >КЛЮЧ SA —</text>
-<text x="676" y="4115" text-anchor="end" font-size="13" fill="#b00020" font-weight="bold" >лишається в OFF</text>
-<text x="630" y="4040" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >1</text>
-<text x="750" y="4040" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >2</text>
-<text x="690" y="4053" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >3</text>
-<text x="905" y="4057" text-anchor="middle" font-size="12" fill="#555" font-weight="normal" >Orange 18#</text>
-<text x="775" y="4213" text-anchor="middle" font-size="12" fill="#555" font-weight="normal" >Pink 20#</text>
-<text x="978" y="4040" text-anchor="start" font-size="14" fill="#fff" font-weight="bold" >ON / +12 В</text>
-<text x="978" y="4058" text-anchor="start" font-size="12" fill="#c9d6f2" font-weight="normal" >вхід модуля A0</text>
-<text x="978" y="4230" text-anchor="start" font-size="14" fill="#fff" font-weight="bold" >Start Signal Input</text>
-<text x="978" y="4248" text-anchor="start" font-size="12" fill="#c9d6f2" font-weight="normal" >дисплей A1, колодка D</text>
-<text x="978" y="4122" text-anchor="start" font-size="13" fill="#c9d6f2" font-weight="normal" >KI-MB(ATS)-C2 + D2-1</text>
-<text x="978" y="4140" text-anchor="start" font-size="12" fill="#c9d6f2" font-weight="normal" >підігрів і стартер</text>
-<text x="978" y="4157" text-anchor="start" font-size="12" fill="#c9d6f2" font-weight="normal" >вмикає сам модуль</text>
-<text x="600" y="3902" text-anchor="middle" font-size="12" fill="#333" font-weight="bold" >F · 1–2 А</text>
-<text x="1070" y="3949" text-anchor="middle" font-size="13" fill="#b00020" font-weight="bold" >S1 — блокування</text>
-<text x="1070" y="3987" text-anchor="middle" font-size="12" fill="#b00020" font-weight="normal" >на час обслуговування</text>
-<text x="1445.0" y="4100" text-anchor="middle" font-size="16" fill="#555" font-weight="bold" >КАБЕЛЬ</text>
-<text x="1445.0" y="4122" text-anchor="middle" font-size="13" fill="#555" font-weight="normal" >до будинку, три жили</text>
-<text x="1445.0" y="3908" text-anchor="middle" font-size="13" fill="#111" font-weight="bold" >вхід 12 В</text>
-<text x="1445.0" y="3987" text-anchor="middle" font-size="13" fill="#111" font-weight="bold" >вихід 12 В</text>
-<text x="1445.0" y="4293" text-anchor="middle" font-size="13" fill="#111" font-weight="bold" >старт</text>
-<text x="2024" y="4339" text-anchor="end" font-size="14" fill="#1f6f43" font-weight="bold" >У БУДИНКУ</text>
-<text x="1900" y="3898" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >K1 «запалювання»</text>
-<text x="1662" y="4162" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >K2 «пуск»</text>
-<text x="1905.0" y="4054" text-anchor="middle" font-size="19" fill="#fff" font-weight="bold" >ESP32-C6</text>
-<text x="1905.0" y="4076" text-anchor="middle" font-size="13" fill="#cdebd8" font-weight="normal" >Home Assistant</text>
-<text x="1806" y="4120" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >виходи: реле K1 і K2</text>
-<text x="1806" y="4158" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >вхід: генератор працює</text>
-<text x="1806" y="4176" text-anchor="start" font-size="11" fill="#cdebd8" font-weight="normal" >(напруга на GEN-порту Deye)</text>
-<text x="1806" y="4216" text-anchor="start" font-size="12" fill="#cdebd8" font-weight="normal" >логіка пуску — в самій платі</text>
-<text x="1806" y="4234" text-anchor="start" font-size="12" fill="#cdebd8" font-weight="normal" >живлення — домашнє</text>
-<text x="2075" y="3920" text-anchor="start" font-size="16" fill="#111" font-weight="bold" >Послідовність</text>
-<text x="2075" y="3948" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >1. Команда «пуск» (HA або G-start Deye):</text>
-<text x="2075" y="3969" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >    замкнути K1.</text>
-<text x="2075" y="3990" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >2. Зачекати 3–5 с — панель увімкнулась.</text>
-<text x="2075" y="4011" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >3. Замкнути K2, доки не з'явиться напруга</text>
-<text x="2075" y="4032" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >    генератора, але не довше 5–10 с.</text>
-<text x="2075" y="4053" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >4. Не завівся — пауза 30 с; до 3 спроб,</text>
-<text x="2075" y="4074" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >    далі аварія в HA.</text>
-<text x="2075" y="4095" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >5. Двигун працює — K2 не вмикати.</text>
-<text x="2075" y="4116" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >6. Зупинка: зняти навантаження, 1–2 хв</text>
-<text x="2075" y="4137" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >    холостого ходу, розімкнути K1.</text>
-<text x="2075" y="4170" text-anchor="start" font-size="13" fill="#b00020" font-weight="normal" >Тривалості орієнтовні — перевірити на</text>
-<text x="2075" y="4191" text-anchor="start" font-size="13" fill="#b00020" font-weight="normal" >генераторі.</text>
-<text x="60" y="4392" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• Реле в будинку лише замикають жили між собою, як ключ: «вхід» із «виходом» — запалювання (K1), «вихід» зі «стартом» — пуск (K2). Без K1 подати пуск неможливо.</text>
-<text x="60" y="4414" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• F — запобіжник 1–2 А біля генератора: без нього довгий тонкий дріт захищає лише FU1. S1 — тумблер у жилі «вихід 12 В»: вимкнений — з дому генератор не завести.</text>
-<text x="60" y="4436" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• Кабель мідний, вуличний: вита пара з жилами паралельно (3 + 3 + 2) або 3 × 0,75–1,5 мм². Переріз вибрати після заміру струму через контакти 1–2 і за довжиною траси.</text>
-<text x="60" y="4458" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• Час прокрутки й лічбу спроб тримає сама плата, а не Home Assistant: якщо зв'язок зникне, стартер не лишиться ввімкненим. Після перезавантаження обидва реле розімкнені.</text>
-<text x="60" y="4480" text-anchor="start" font-size="13" fill="#b00020" font-weight="normal" >• Не перевірено: нумерація й кольори дротів на нашому ключі; струм через контакти 1–2; чи досить короткого імпульсу «пуск»; чи робить модуль підігрів сам.</text>
+<text x="40" y="3814" text-anchor="start" font-size="22" fill="#111" font-weight="bold" >Основний план: два реле біля ключа, керування з будинку через оптрони</text>
+<text x="40" y="3840" text-anchor="start" font-size="15" fill="#555" font-weight="normal" >Реле замикають контакти ключа на місці: K1 «запалювання» — 1–2, K2 «пуск» — 2–3. По кабелю йде лише струм світлодіодів оптронів; ESP32-C6 стоїть у будинку. Ключ лишається в OFF.</text>
+<text x="40" y="3862" text-anchor="start" font-size="15" fill="#555" font-weight="normal" >Поки K1 розімкнене, панель знеструмлена й акумулятор не садить. Кольори дротів — зі схеми KDE11000E/EA, на нашому ключі їх треба звірити.</text>
+<text x="70" y="4004" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >+ АКБ</text>
+<text x="250" y="4002" text-anchor="middle" font-size="12" fill="#333" font-weight="bold" >FU1</text>
+<text x="520" y="4042" text-anchor="middle" font-size="12" fill="#555" font-weight="normal" >White 18#</text>
+<text x="690" y="3980" text-anchor="middle" font-size="13" fill="#b00020" font-weight="bold" >КЛЮЧ SA — лишається в OFF</text>
+<text x="630" y="4025" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >1</text>
+<text x="750" y="4025" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >2</text>
+<text x="690" y="4038" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >3</text>
+<text x="905" y="4008" text-anchor="middle" font-size="12" fill="#555" font-weight="normal" >Orange 18#</text>
+<text x="650" y="3914" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >K1 «запалювання»</text>
+<text x="730" y="3914" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >паралельно 1–2</text>
+<text x="800" y="4208" text-anchor="middle" font-size="12" fill="#555" font-weight="normal" >Pink 20#</text>
+<text x="918" y="4120" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >K2 «пуск»</text>
+<text x="918" y="4138" text-anchor="end" font-size="12" fill="#555" font-weight="normal" >між 2 і 3</text>
+<text x="1028" y="4025" text-anchor="start" font-size="14" fill="#fff" font-weight="bold" >ON / +12 В</text>
+<text x="1028" y="4043" text-anchor="start" font-size="12" fill="#c9d6f2" font-weight="normal" >вхід модуля A0</text>
+<text x="1028" y="4225" text-anchor="start" font-size="14" fill="#fff" font-weight="bold" >Start Signal Input</text>
+<text x="1028" y="4243" text-anchor="start" font-size="12" fill="#c9d6f2" font-weight="normal" >дисплей A1, колодка D</text>
+<text x="1028" y="4110" text-anchor="start" font-size="13" fill="#c9d6f2" font-weight="normal" >KI-MB(ATS)-C2 + D2-1</text>
+<text x="1028" y="4128" text-anchor="start" font-size="12" fill="#c9d6f2" font-weight="normal" >підігрів і стартер</text>
+<text x="1028" y="4145" text-anchor="start" font-size="12" fill="#c9d6f2" font-weight="normal" >вмикає сам модуль</text>
+<text x="1425.0" y="3890" text-anchor="middle" font-size="13" fill="#7a4a12" font-weight="bold" >БІЛЯ КЛЮЧА</text>
+<text x="1302" y="3928" text-anchor="start" font-size="14" fill="#fff" font-weight="bold" >РЕЛЕ × 2</text>
+<text x="1302" y="3947" text-anchor="start" font-size="12" fill="#f1dfc4" font-weight="normal" >модуль 12 В</text>
+<text x="1302" y="3963" text-anchor="start" font-size="12" fill="#f1dfc4" font-weight="normal" >з транзисторами</text>
+<text x="1302" y="4007" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >K1</text>
+<text x="1302" y="4067" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >K2</text>
+<text x="1452" y="3928" text-anchor="start" font-size="14" fill="#fff" font-weight="bold" >PC817 × 4</text>
+<text x="1452" y="3947" text-anchor="start" font-size="12" fill="#e3d7f5" font-weight="normal" >плата оптронів</text>
+<text x="1452" y="3963" text-anchor="start" font-size="12" fill="#e3d7f5" font-weight="normal" >вхід 3,6–24 В</text>
+<text x="1452" y="4091" text-anchor="start" font-size="12" fill="#e3d7f5" font-weight="normal" >3, 4 — вільні</text>
+<text x="1544" y="4007" text-anchor="end" font-size="13" fill="#fff" font-weight="bold" >канал 1</text>
+<text x="1544" y="4067" text-anchor="end" font-size="13" fill="#fff" font-weight="bold" >канал 2</text>
+<text x="520" y="4297" text-anchor="middle" font-size="12" fill="#333" font-weight="bold" >F · 1–2 А</text>
+<text x="730" y="4297" text-anchor="middle" font-size="13" fill="#b00020" font-weight="bold" >S1 — блокування на час обслуговування</text>
+<text x="1070" y="4303" text-anchor="middle" font-size="12" fill="#555" font-weight="normal" >живлення модуля реле: +12 В від акумулятора</text>
+<text x="1480" y="4167" text-anchor="middle" font-size="13" fill="#111" font-weight="bold" >монітор АКБ</text>
+<text x="1480" y="4185" text-anchor="middle" font-size="12" fill="#555" font-weight="normal" >опція · 2 × 100 кОм</text>
+<text x="1660.0" y="3906" text-anchor="middle" font-size="14" fill="#555" font-weight="bold" >КАБЕЛЬ</text>
+<text x="1660.0" y="3924" text-anchor="middle" font-size="13" fill="#555" font-weight="normal" >вита пара</text>
+<text x="2044" y="4252" text-anchor="end" font-size="14" fill="#1f6f43" font-weight="bold" >У БУДИНКУ</text>
+<text x="1774" y="4252" text-anchor="start" font-size="12" fill="#555" font-weight="normal" >+12 В — домашній блок</text>
+<text x="1660.0" y="3988" text-anchor="middle" font-size="12" fill="#111" font-weight="bold" >пара 1 — K1</text>
+<text x="1807" y="3983" text-anchor="middle" font-size="11" fill="#333" font-weight="bold" >ключ+R</text>
+<text x="1660.0" y="4048" text-anchor="middle" font-size="12" fill="#111" font-weight="bold" >пара 2 — K2</text>
+<text x="1807" y="4043" text-anchor="middle" font-size="11" fill="#333" font-weight="bold" >ключ+R</text>
+<text x="1660.0" y="4161" text-anchor="middle" font-size="12" fill="#555" font-weight="normal" >пара 3 — АКБ (опція)</text>
+<text x="1947" y="3962" text-anchor="middle" font-size="18" fill="#fff" font-weight="bold" >ESP32-C6</text>
+<text x="1947" y="3981" text-anchor="middle" font-size="12" fill="#cdebd8" font-weight="normal" >Home Assistant</text>
+<text x="1864" y="4007" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >вихід K1</text>
+<text x="1864" y="4067" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >вихід K2</text>
+<text x="1864" y="4102" text-anchor="start" font-size="12" fill="#fff" font-weight="bold" >вхід: генератор працює</text>
+<text x="1864" y="4118" text-anchor="start" font-size="11" fill="#cdebd8" font-weight="normal" >(GEN-порт Deye, з HA)</text>
+<text x="1864" y="4180" text-anchor="start" font-size="12" fill="#fff" font-weight="bold" >АЦП: напруга АКБ</text>
+<text x="1864" y="4196" text-anchor="start" font-size="11" fill="#cdebd8" font-weight="normal" >(опція)</text>
+<text x="1864" y="4218" text-anchor="start" font-size="11" fill="#cdebd8" font-weight="normal" >логіка пуску — в платі</text>
+<text x="2090" y="3920" text-anchor="start" font-size="16" fill="#111" font-weight="bold" >Послідовність</text>
+<text x="2090" y="3948" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >1. Команда «пуск» (HA або G-start Deye):</text>
+<text x="2090" y="3969" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >    замкнути K1.</text>
+<text x="2090" y="3990" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >2. Зачекати 3–5 с — панель увімкнулась.</text>
+<text x="2090" y="4011" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >3. Замкнути K2, доки не з'явиться</text>
+<text x="2090" y="4032" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >    напруга генератора, але не довше</text>
+<text x="2090" y="4053" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >    5–10 с.</text>
+<text x="2090" y="4074" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >4. Не завівся — пауза 30 с; до 3 спроб,</text>
+<text x="2090" y="4095" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >    далі аварія в HA.</text>
+<text x="2090" y="4116" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >5. Двигун працює — K2 не вмикати.</text>
+<text x="2090" y="4137" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >6. Зупинка: зняти навантаження,</text>
+<text x="2090" y="4158" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >    1–2 хв холостого ходу,</text>
+<text x="2090" y="4179" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >    розімкнути K1.</text>
+<text x="2090" y="4212" text-anchor="start" font-size="13" fill="#b00020" font-weight="normal" >Тривалості орієнтовні —</text>
+<text x="2090" y="4233" text-anchor="start" font-size="13" fill="#b00020" font-weight="normal" >перевірити на генераторі.</text>
+<text x="60" y="4370" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• Модуль реле й плата PC817 стоять біля ключа, тож контакти 1–2 і 2–3 замикаються на місці й довжина кабелю на них не впливає. У спокої обидві майже нічого не споживають; S1 розриває їхнє живлення.</text>
+<text x="60" y="4392" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• PC817 × 4 — лише розв'язка: її вихід — транзистор оптрона, до 50 мА за даташитом, котушку реле напряму він надійно не тягне. Тому після неї — модуль реле на 12 В з власними транзисторами. Канали 3 і 4 вільні.</text>
+<text x="60" y="4414" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• Кабель — вита пара, окрема пара на кожне реле. Вхід плати за описом — 3,6–24 В, вихід ESP — 3,3 В, тож у лінію подається 12 В домашнього блока через ключ (транзистор або мале реле) і захисний резистор. Обрив чи замикання пари — реле розімкнене.</text>
+<text x="60" y="4436" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• Монітор АКБ (опція): третя пара через два резистори по 100 кОм біля генератора. Довжина кабелю на точність не впливає, але гальванічної розв'язки тоді вже немає. Можна не робити.</text>
+<text x="60" y="4458" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• K2 взято від контакту 2: без «запалювання» пуск неможливий. Час прокрутки й лічбу спроб тримає сама плата ESP; після її перезавантаження обидва реле розімкнені.</text>
+<text x="60" y="4480" text-anchor="start" font-size="13" fill="#b00020" font-weight="normal" >• Не перевірено: нумерація й кольори дротів на ключі; на нашій платі PC817 — вхідні резистори, полярність виходу, перемичка (сторінка магазину не відкрилась, дані — з описів такої самої плати в інших продавців); чи досить імпульсу «пуск».</text>
 </svg>
