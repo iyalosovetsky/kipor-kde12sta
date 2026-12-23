@@ -1242,9 +1242,10 @@
 <text x="1028" y="4128" text-anchor="start" font-size="12" fill="#c9d6f2" font-weight="normal" >підігрів і стартер</text>
 <text x="1028" y="4145" text-anchor="start" font-size="12" fill="#c9d6f2" font-weight="normal" >вмикає сам модуль</text>
 <text x="1425.0" y="3890" text-anchor="middle" font-size="13" fill="#7a4a12" font-weight="bold" >БІЛЯ КЛЮЧА</text>
-<text x="1302" y="3928" text-anchor="start" font-size="14" fill="#fff" font-weight="bold" >РЕЛЕ × 2</text>
+<text x="1302" y="3928" text-anchor="start" font-size="14" fill="#fff" font-weight="bold" >РЕЛЕ × 8</text>
 <text x="1302" y="3947" text-anchor="start" font-size="12" fill="#f1dfc4" font-weight="normal" >модуль 5 В</text>
-<text x="1302" y="3963" text-anchor="start" font-size="12" fill="#f1dfc4" font-weight="normal" >з транзисторами</text>
+<text x="1302" y="3963" text-anchor="start" font-size="12" fill="#f1dfc4" font-weight="normal" >з оптронами</text>
+<text x="1302" y="4091" text-anchor="start" font-size="12" fill="#f1dfc4" font-weight="normal" >3–8 — вільні</text>
 <text x="1302" y="4007" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >K1</text>
 <text x="1302" y="4067" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >K2</text>
 <text x="1452" y="3928" text-anchor="start" font-size="14" fill="#fff" font-weight="bold" >PC817 × 4</text>
@@ -1294,9 +1295,10 @@
 <text x="2090" y="4233" text-anchor="start" font-size="13" fill="#b00020" font-weight="normal" >перевірити на генераторі.</text>
 <text x="60" y="4370" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• Модуль реле й плата PC817 стоять біля ключа, тож контакти 1–2 і 2–3 замикаються на місці й довжина кабелю на них не впливає. S1 розриває їхнє живлення.</text>
 <text x="60" y="4392" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• Реле — на 5 В, тому біля ключа знижувач 12 → 5 В. Він під напругою постійно: узяти з малим струмом спокою й заміряти його (5 мА — це близько 3,6 А·год на місяць).</text>
-<text x="60" y="4414" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• PC817 × 4 — лише розв'язка: її вихід — транзистор оптрона, до 50 мА за даташитом, котушку реле напряму він надійно не тягне. Тому після неї — модуль реле (наявний, на 5 В) з власними транзисторами. Канали 3 і 4 вільні.</text>
-<text x="60" y="4436" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• Кабель — вита пара, окрема пара на кожне реле. Вхід плати за описом — 3,6–24 В, вихід ESP — 3,3 В, тож у лінію подається 12 В домашнього блока через ключ (транзистор або мале реле) і захисний резистор. Обрив чи замикання пари — реле розімкнене.</text>
-<text x="60" y="4458" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• Монітор АКБ (опція): третя пара через два резистори по 100 кОм біля генератора. Довжина кабелю на точність не впливає, але гальванічної розв'язки тоді вже немає. Можна не робити.</text>
-<text x="60" y="4480" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• K2 взято від контакту 2: без «запалювання» пуск неможливий. Час прокрутки й лічбу спроб тримає сама плата ESP; після її перезавантаження обидва реле розімкнені.</text>
-<text x="60" y="4502" text-anchor="start" font-size="13" fill="#b00020" font-weight="normal" >• Не перевірено: нумерація й кольори дротів на ключі; на нашій платі PC817 — вхідні резистори, полярність виходу, перемичка (сторінка магазину не відкрилась, дані — з описів такої самої плати в інших продавців); чи досить імпульсу «пуск».</text>
+<text x="60" y="4414" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• PC817 × 4 — лише розв'язка: її вихід — транзистор оптрона, до 50 мА за даташитом, котушку реле напряму він надійно не тягне. Тому після неї — модуль реле (наявний: 8 каналів, 5 В; потрібні два). Канали 3 і 4 вільні.</text>
+<text x="60" y="4436" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• Якщо на модулі реле є перемичка JD-VCC (окреме живлення оптронів і котушок), плата PC817 зайва: оптрони модуля можна живити з будинку напряму. Подивитись на самій платі.</text>
+<text x="60" y="4458" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• Кабель — вита пара, окрема пара на кожне реле. Вхід плати за описом — 3,6–24 В, вихід ESP — 3,3 В, тож у лінію подається 12 В домашнього блока через ключ (транзистор або мале реле) і захисний резистор. Обрив чи замикання пари — реле розімкнене.</text>
+<text x="60" y="4480" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• Монітор АКБ (опція): третя пара через два резистори по 100 кОм біля генератора. Довжина кабелю на точність не впливає, але гальванічної розв'язки тоді вже немає. Можна не робити.</text>
+<text x="60" y="4502" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• K2 взято від контакту 2: без «запалювання» пуск неможливий. Час прокрутки й лічбу спроб тримає сама плата ESP; після її перезавантаження обидва реле розімкнені.</text>
+<text x="60" y="4524" text-anchor="start" font-size="13" fill="#b00020" font-weight="normal" >• Не перевірено: нумерація й кольори дротів на ключі; рівень спрацювання входів модуля реле; на платі PC817 — вхідні резистори, полярність виходу, перемичка (сторінка магазину не відкрилась, дані — з описів такої самої плати в інших продавців); чи досить імпульсу «пуск».</text>
 </svg>
