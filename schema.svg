@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2500 4520" width="2500" height="4520" font-family="DejaVu Sans, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2500 4545" width="2500" height="4545" font-family="DejaVu Sans, Arial, sans-serif">
 <rect width="100%" height="100%" fill="#fff"/>
 <rect x="1760" y="3874" width="300" height="390" rx="14" fill="#fff" stroke="#1f6f43" stroke-width="2" stroke-dasharray="8 6"/>
 <rect x="1580" y="3880" width="160" height="348" rx="14" fill="#f1f1f1" stroke="#999" stroke-width="2" stroke-dasharray="8 6"/>
@@ -342,8 +342,10 @@
 <path d="M 340 4020 L 340 4315 L 485 4315" fill="none" stroke="#f4f4f4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 555 4315 L 700 4315" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 555 4315 L 700 4315" fill="none" stroke="#f4f4f4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 760 4315 L 1330 4315 L 1330 4105" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 760 4315 L 1330 4315 L 1330 4105" fill="none" stroke="#f4f4f4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 760 4315 L 1330 4315 L 1330 4141" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 760 4315 L 1330 4315 L 1330 4141" fill="none" stroke="#f4f4f4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1330 4115 L 1330 4105" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 1330 4115 L 1330 4105" fill="none" stroke="#d62f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 1290 4070 L 1268 4070" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 1290 4070 L 1268 4070" fill="none" stroke="#2e9e4f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 1290 4070 L 1268 4070" fill="none" stroke="#f4d21f" stroke-width="4" stroke-linejoin="round" stroke-dasharray="9 11"/>
@@ -755,6 +757,7 @@
 <rect x="700" y="4306" width="60" height="18" fill="#fff"/>
 <path d="M 700 4315 L 757 4315" stroke="#222" stroke-width="4" stroke-linecap="round"/>
 <circle cx="700" cy="4315" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/><circle cx="760" cy="4315" r="4.5" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="1292" y="4115" width="76" height="26" rx="5" fill="#fff" stroke="#222" stroke-width="2"/>
 <path d="M 1268 4070 v 14 M 1248 4084 h 40 M 1255 4092 h 26 M 1262 4100 h 12" stroke="#222" stroke-width="4" fill="none" stroke-linecap="round"/>
 <rect x="1400" y="4143" width="160" height="64" rx="10" fill="#fff" stroke="#888" stroke-width="2" stroke-dasharray="8 6"/>
 <circle cx="1330" cy="4175" r="5" fill="#222"/>
@@ -1240,7 +1243,7 @@
 <text x="1028" y="4145" text-anchor="start" font-size="12" fill="#c9d6f2" font-weight="normal" >вмикає сам модуль</text>
 <text x="1425.0" y="3890" text-anchor="middle" font-size="13" fill="#7a4a12" font-weight="bold" >БІЛЯ КЛЮЧА</text>
 <text x="1302" y="3928" text-anchor="start" font-size="14" fill="#fff" font-weight="bold" >РЕЛЕ × 2</text>
-<text x="1302" y="3947" text-anchor="start" font-size="12" fill="#f1dfc4" font-weight="normal" >модуль 12 В</text>
+<text x="1302" y="3947" text-anchor="start" font-size="12" fill="#f1dfc4" font-weight="normal" >модуль 5 В</text>
 <text x="1302" y="3963" text-anchor="start" font-size="12" fill="#f1dfc4" font-weight="normal" >з транзисторами</text>
 <text x="1302" y="4007" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >K1</text>
 <text x="1302" y="4067" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >K2</text>
@@ -1252,7 +1255,8 @@
 <text x="1544" y="4067" text-anchor="end" font-size="13" fill="#fff" font-weight="bold" >канал 2</text>
 <text x="520" y="4297" text-anchor="middle" font-size="12" fill="#333" font-weight="bold" >F · 1–2 А</text>
 <text x="730" y="4297" text-anchor="middle" font-size="13" fill="#b00020" font-weight="bold" >S1 — блокування на час обслуговування</text>
-<text x="1070" y="4303" text-anchor="middle" font-size="12" fill="#555" font-weight="normal" >живлення модуля реле: +12 В від акумулятора</text>
+<text x="1330" y="4133" text-anchor="middle" font-size="12" fill="#111" font-weight="bold" >12 → 5 В</text>
+<text x="1070" y="4303" text-anchor="middle" font-size="12" fill="#555" font-weight="normal" >живлення плат біля ключа: +12 В від акумулятора</text>
 <text x="1480" y="4167" text-anchor="middle" font-size="13" fill="#111" font-weight="bold" >монітор АКБ</text>
 <text x="1480" y="4185" text-anchor="middle" font-size="12" fill="#555" font-weight="normal" >опція · 2 × 100 кОм</text>
 <text x="1660.0" y="3906" text-anchor="middle" font-size="14" fill="#555" font-weight="bold" >КАБЕЛЬ</text>
@@ -1288,10 +1292,11 @@
 <text x="2090" y="4179" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >    розімкнути K1.</text>
 <text x="2090" y="4212" text-anchor="start" font-size="13" fill="#b00020" font-weight="normal" >Тривалості орієнтовні —</text>
 <text x="2090" y="4233" text-anchor="start" font-size="13" fill="#b00020" font-weight="normal" >перевірити на генераторі.</text>
-<text x="60" y="4370" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• Модуль реле й плата PC817 стоять біля ключа, тож контакти 1–2 і 2–3 замикаються на місці й довжина кабелю на них не впливає. У спокої обидві майже нічого не споживають; S1 розриває їхнє живлення.</text>
-<text x="60" y="4392" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• PC817 × 4 — лише розв'язка: її вихід — транзистор оптрона, до 50 мА за даташитом, котушку реле напряму він надійно не тягне. Тому після неї — модуль реле на 12 В з власними транзисторами. Канали 3 і 4 вільні.</text>
-<text x="60" y="4414" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• Кабель — вита пара, окрема пара на кожне реле. Вхід плати за описом — 3,6–24 В, вихід ESP — 3,3 В, тож у лінію подається 12 В домашнього блока через ключ (транзистор або мале реле) і захисний резистор. Обрив чи замикання пари — реле розімкнене.</text>
-<text x="60" y="4436" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• Монітор АКБ (опція): третя пара через два резистори по 100 кОм біля генератора. Довжина кабелю на точність не впливає, але гальванічної розв'язки тоді вже немає. Можна не робити.</text>
-<text x="60" y="4458" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• K2 взято від контакту 2: без «запалювання» пуск неможливий. Час прокрутки й лічбу спроб тримає сама плата ESP; після її перезавантаження обидва реле розімкнені.</text>
-<text x="60" y="4480" text-anchor="start" font-size="13" fill="#b00020" font-weight="normal" >• Не перевірено: нумерація й кольори дротів на ключі; на нашій платі PC817 — вхідні резистори, полярність виходу, перемичка (сторінка магазину не відкрилась, дані — з описів такої самої плати в інших продавців); чи досить імпульсу «пуск».</text>
+<text x="60" y="4370" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• Модуль реле й плата PC817 стоять біля ключа, тож контакти 1–2 і 2–3 замикаються на місці й довжина кабелю на них не впливає. S1 розриває їхнє живлення.</text>
+<text x="60" y="4392" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• Реле — на 5 В, тому біля ключа знижувач 12 → 5 В. Він під напругою постійно: узяти з малим струмом спокою й заміряти його (5 мА — це близько 3,6 А·год на місяць).</text>
+<text x="60" y="4414" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• PC817 × 4 — лише розв'язка: її вихід — транзистор оптрона, до 50 мА за даташитом, котушку реле напряму він надійно не тягне. Тому після неї — модуль реле (наявний, на 5 В) з власними транзисторами. Канали 3 і 4 вільні.</text>
+<text x="60" y="4436" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• Кабель — вита пара, окрема пара на кожне реле. Вхід плати за описом — 3,6–24 В, вихід ESP — 3,3 В, тож у лінію подається 12 В домашнього блока через ключ (транзистор або мале реле) і захисний резистор. Обрив чи замикання пари — реле розімкнене.</text>
+<text x="60" y="4458" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• Монітор АКБ (опція): третя пара через два резистори по 100 кОм біля генератора. Довжина кабелю на точність не впливає, але гальванічної розв'язки тоді вже немає. Можна не робити.</text>
+<text x="60" y="4480" text-anchor="start" font-size="13" fill="#333" font-weight="normal" >• K2 взято від контакту 2: без «запалювання» пуск неможливий. Час прокрутки й лічбу спроб тримає сама плата ESP; після її перезавантаження обидва реле розімкнені.</text>
+<text x="60" y="4502" text-anchor="start" font-size="13" fill="#b00020" font-weight="normal" >• Не перевірено: нумерація й кольори дротів на ключі; на нашій платі PC817 — вхідні резистори, полярність виходу, перемичка (сторінка магазину не відкрилась, дані — з описів такої самої плати в інших продавців); чи досить імпульсу «пуск».</text>
 </svg>
