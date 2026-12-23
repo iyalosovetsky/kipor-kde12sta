@@ -941,7 +941,7 @@ dot(1640, YOUT)
 wire([(1640, YOUT), (1640, KY + 330)], "orange", 5)
 wire([(1640, KY + 380), (1640, YSTL)], "pink", 5)
 contact_v(1640, KY + 330, KY + 380)
-text(1612, KY + 352, "K2", 14, "end", weight="bold"); text(1612, KY + 370, "«пуск»", 13, "end", weight="bold")
+text(1662, KY + 392, "K2 «пуск»", 14, weight="bold")
 EX, ET, EW, EH = 1790, KY + 250, 230, 250
 block(EX, ET, EW, EH, "#1f6f43", "#0e3b23", 12)
 text(EX + EW / 2, ET + 34, "ESP32-C6", 19, "middle", "#fff", "bold")

@@ -1216,8 +1216,7 @@
 <text x="1445.0" y="4293" text-anchor="middle" font-size="13" fill="#111" font-weight="bold" >старт</text>
 <text x="2024" y="4339" text-anchor="end" font-size="14" fill="#1f6f43" font-weight="bold" >У БУДИНКУ</text>
 <text x="1900" y="3898" text-anchor="middle" font-size="14" fill="#111" font-weight="bold" >K1 «запалювання»</text>
-<text x="1612" y="4122" text-anchor="end" font-size="14" fill="#111" font-weight="bold" >K2</text>
-<text x="1612" y="4140" text-anchor="end" font-size="13" fill="#111" font-weight="bold" >«пуск»</text>
+<text x="1662" y="4162" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >K2 «пуск»</text>
 <text x="1905.0" y="4054" text-anchor="middle" font-size="19" fill="#fff" font-weight="bold" >ESP32-C6</text>
 <text x="1905.0" y="4076" text-anchor="middle" font-size="13" fill="#cdebd8" font-weight="normal" >Home Assistant</text>
 <text x="1806" y="4120" text-anchor="start" font-size="13" fill="#fff" font-weight="bold" >виходи: реле K1 і K2</text>
