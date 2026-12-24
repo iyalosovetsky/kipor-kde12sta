@@ -236,44 +236,36 @@
 <path d="M 290 3006.0 L 440 3006.0" fill="none" stroke="#3a3a3a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 290 3015.0 L 440 3015.0" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 290 3015.0 L 440 3015.0" fill="none" stroke="#1e8a4c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3063.5 L 440 3063.5" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3063.5 L 440 3063.5" fill="none" stroke="#3a3a3a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3072.5 L 440 3072.5" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3072.5 L 440 3072.5" fill="none" stroke="#3a3a3a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 290 3068 L 440 3068" fill="none" stroke="#222" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 8"/>
+<path d="M 290 3068 L 440 3068" fill="none" stroke="#4a5560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 8"/>
 <path d="M 290 3130 L 440 3130" fill="none" stroke="#222" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 8"/>
 <path d="M 290 3130 L 440 3130" fill="none" stroke="#4a5560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 8"/>
 <path d="M 290 3192 L 440 3192" fill="none" stroke="#222" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 8"/>
 <path d="M 290 3192 L 440 3192" fill="none" stroke="#4a5560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 8"/>
-<path d="M 290 3231.5 L 440 3231.5" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3231.5 L 440 3231.5" fill="none" stroke="#2456c8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3240.5 L 440 3240.5" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3240.5 L 440 3240.5" fill="none" stroke="#d62f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3249.5 L 440 3249.5" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3249.5 L 440 3249.5" fill="none" stroke="#d62f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3258.5 L 440 3258.5" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3258.5 L 440 3258.5" fill="none" stroke="#3a3a3a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3267.5 L 440 3267.5" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3267.5 L 440 3267.5" fill="none" stroke="#1e8a4c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3276.5 L 440 3276.5" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3276.5 L 440 3276.5" fill="none" stroke="#f08a24" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3307.0 L 440 3307.0" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3307.0 L 440 3307.0" fill="none" stroke="#2456c8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3316.0 L 440 3316.0" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3316.0 L 440 3316.0" fill="none" stroke="#1e8a4c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3325.0 L 440 3325.0" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3325.0 L 440 3325.0" fill="none" stroke="#d62f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 290 3228.0 L 440 3228.0" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 290 3228.0 L 440 3228.0" fill="none" stroke="#2456c8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 290 3234.5 L 440 3234.5" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 290 3234.5 L 440 3234.5" fill="none" stroke="#d62f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 290 3241.0 L 440 3241.0" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 290 3241.0 L 440 3241.0" fill="none" stroke="#3a3a3a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 290 3247.5 L 440 3247.5" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 290 3247.5 L 440 3247.5" fill="none" stroke="#8b4a2b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 290 3254.0 L 440 3254.0" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 290 3254.0 L 440 3254.0" fill="none" stroke="#d62f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 290 3260.5 L 440 3260.5" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 290 3260.5 L 440 3260.5" fill="none" stroke="#3a3a3a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 290 3267.0 L 440 3267.0" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 290 3267.0 L 440 3267.0" fill="none" stroke="#1e8a4c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 290 3273.5 L 440 3273.5" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 290 3273.5 L 440 3273.5" fill="none" stroke="#d62f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 290 3280.0 L 440 3280.0" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 290 3280.0 L 440 3280.0" fill="none" stroke="#3a3a3a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 290 3316 L 440 3316" fill="none" stroke="#222" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 8"/>
+<path d="M 290 3316 L 440 3316" fill="none" stroke="#4a5560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 8"/>
 <path d="M 290 3378 L 440 3378" fill="none" stroke="#222" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 8"/>
 <path d="M 290 3378 L 440 3378" fill="none" stroke="#4a5560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 8"/>
-<path d="M 290 3422.0 L 440 3422.0" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3422.0 L 440 3422.0" fill="none" stroke="#1e8a4c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3431.0 L 440 3431.0" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3431.0 L 440 3431.0" fill="none" stroke="#d62f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3440.0 L 440 3440.0" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3440.0 L 440 3440.0" fill="none" stroke="#8b4a2b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3449.0 L 440 3449.0" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3449.0 L 440 3449.0" fill="none" stroke="#2456c8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3458.0 L 440 3458.0" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 290 3458.0 L 440 3458.0" fill="none" stroke="#8e44ad" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 290 3440 L 440 3440" fill="none" stroke="#222" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 8"/>
+<path d="M 290 3440 L 440 3440" fill="none" stroke="#4a5560" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 8"/>
 <path d="M 290 3488.5 L 440 3488.5" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 290 3488.5 L 440 3488.5" fill="none" stroke="#2456c8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M 290 3497.5 L 440 3497.5" fill="none" stroke="#222" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
@@ -1201,7 +1193,7 @@
 <text x="524" y="3021" text-anchor="start" font-size="13" fill="#b00020" font-weight="bold" >2 чорні, зелена — від двох трансформаторів → вимір напруги й струму генератора (за KDE16STA)</text>
 <text x="324" y="3073" text-anchor="middle" font-size="14" fill="#16305f" font-weight="bold" >2</text>
 <text x="524" y="3064" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >2 × 2, гніздо</text>
-<text x="524" y="3083" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >темні (чорні або коричневі) → не визначено</text>
+<text x="524" y="3083" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >жили не простежити → не визначено</text>
 <text x="324" y="3135" text-anchor="middle" font-size="14" fill="#16305f" font-weight="bold" >3</text>
 <text x="524" y="3126" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >2 × 2, штирі, з паперовою биркою</text>
 <text x="524" y="3145" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >жили не видно → не визначено; напис на бирці від руки, не читається</text>
@@ -1210,16 +1202,16 @@
 <text x="524" y="3207" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >жили не видно → пара: вимір струму або аварійна кнопка</text>
 <text x="324" y="3259" text-anchor="middle" font-size="14" fill="#16305f" font-weight="bold" >5</text>
 <text x="524" y="3250" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >3 × 3, штирі</text>
-<text x="524" y="3269" text-anchor="start" font-size="13" fill="#b00020" font-weight="bold" >синя, 2 червоні, чорна, зелена, помаранчева → найближча до нашої колодки ATS I/O</text>
+<text x="524" y="3269" text-anchor="start" font-size="13" fill="#b00020" font-weight="bold" >наша ATS I/O — 9 жил: синя, коричнева, зелена, 3 червоні, 3 чорні → 5 чи 8 — не перевірено</text>
 <text x="324" y="3321" text-anchor="middle" font-size="14" fill="#16305f" font-weight="bold" >6</text>
 <text x="524" y="3312" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >2 × 3, гніздо</text>
-<text x="524" y="3331" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >синя, зелена, червона → основний джгут генератора</text>
+<text x="524" y="3331" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >жили не простежити → основний джгут генератора (за формою)</text>
 <text x="324" y="3383" text-anchor="middle" font-size="14" fill="#16305f" font-weight="bold" >7</text>
 <text x="524" y="3374" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >3 контакти (2 + 1), гніздо</text>
 <text x="524" y="3393" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >жили не видно → така сама форма, як у колодки 1; не визначено</text>
 <text x="324" y="3445" text-anchor="middle" font-size="14" fill="#16305f" font-weight="bold" >8</text>
 <text x="524" y="3436" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >3 × 3, гніздо</text>
-<text x="524" y="3455" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >зелена, червона, темна, синя, фіолетова → основний джгут; фіолетові — аварійна кнопка (Purple 20#)</text>
+<text x="524" y="3455" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >жили не простежити → друга колодка 3 × 3: основний джгут або ATS I/O</text>
 <text x="324" y="3507" text-anchor="middle" font-size="14" fill="#16305f" font-weight="bold" >9</text>
 <text x="524" y="3498" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >2 × 2, штирі, окремий пучок</text>
 <text x="524" y="3517" text-anchor="start" font-size="13" fill="#444" font-weight="normal" >сині й чорні, 4 жили — від малого реле → контакти реле; куди — не визначено</text>
@@ -1228,11 +1220,11 @@
 <text x="324" y="3600" text-anchor="middle" font-size="14" fill="#16305f" font-weight="bold" >D</text>
 <text x="524" y="3591" text-anchor="start" font-size="14" fill="#111" font-weight="bold" >2 контакти — окрема колодка на самому дисплеї</text>
 <text x="524" y="3610" text-anchor="start" font-size="13" fill="#b00020" font-weight="bold" >червона + чорна → Start Signal Input (контакт 3 ключа) і корпус</text>
-<text x="60" y="3658" text-anchor="start" font-size="13" fill="#666" font-weight="normal" >Для C2 показано кольори жил, які видно на фото й відео; кількість точна лише для колодок 1, 9 і дисплея.</text>
+<text x="60" y="3658" text-anchor="start" font-size="13" fill="#666" font-weight="normal" >Кольори показано лише там, де жили простежуються до колодки: 1, 9 і дисплей. Колодка 3 × 3 — за записом власника про наш генератор (9 жил).</text>
 <text x="60" y="3678" text-anchor="start" font-size="13" fill="#666" font-weight="normal" >За схемою KDE16STA у модуля з дисплеєм 16 ліній — трьох колодок на 9 + 9 + 6 місць для них вистачає; решта — АВР.</text>
 <text x="60" y="3706" text-anchor="start" font-size="13" fill="#1e8a4c" font-weight="normal" >Кольори, що збігаються зі схемою KDE11000E/EA: дві фіолетові — аварійна кнопка (Purple 20# × 2); одна помаранчева — ON від ключа (Orange 18#);</text>
 <text x="60" y="3726" text-anchor="start" font-size="13" fill="#1e8a4c" font-weight="normal" >одна біла (є в одному з двох екземплярів) — +12 В (White 18#). Синіх жил у панелі на схемі немає — на C2 вони йдуть від реле, тобто це лінії АВР.</text>
-<text x="60" y="3746" text-anchor="start" font-size="13" fill="#666" font-weight="normal" >Червоних, чорних, зелених і сіро-коричневих жил більше, ніж ліній цих кольорів на схемі, — їх однозначно не зіставити.</text>
+<text x="60" y="3746" text-anchor="start" font-size="13" fill="#666" font-weight="normal" >Палітра джгута на всіх фото — чорні, коричневі, червоні, зелені, сині: та сама, що в нашій колодці 3 × 3. Кольори колодок 2, 5, 6, 8, намальовані тут раніше, були помилкою розпізнавання.</text>
 <text x="1320" y="2994" text-anchor="start" font-size="17" fill="#fff" font-weight="bold" >БЛОК АВР</text>
 <text x="1320" y="3016" text-anchor="start" font-size="17" fill="#fff" font-weight="bold" >KI-MB-ATS-S2</text>
 <text x="1320" y="3038" text-anchor="start" font-size="12" fill="#d9cdf0" font-weight="normal" >4 колодки, 16–17 жил на 18 місць</text>
